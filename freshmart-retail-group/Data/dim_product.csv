@@ -1,0 +1,1501 @@
+product_id,product_name,category,brand,unit_price,unit_cost,is_premium,is_seasonal,popularity_weight,margin_pct,status
+PRD00001,Pepsi Mixed 2000ml,Beverages,Pepsi,2850,2350,No,Yes,1.3,17.94,Active
+PRD00002,Vita Juice Mixed Can 250ml,Beverages,Vita Juice,2800,2050,No,No,0.981,26.38,Active
+PRD00003,Sprite Lemon 100ml,Beverages,Sprite,3550,2700,No,Yes,1.508,23.35,Active
+PRD00004,Red Bull 200ml Orange,Beverages,Red Bull,2650,2000,No,No,0.904,24.15,Active
+PRD00005,Azam 330ml Bottle,Beverages,Azam,6200,4800,No,No,1.308,22.26,Active
+PRD00006,Minute Maid 400ml Cola,Beverages,Minute Maid,3650,2800,Yes,Yes,0.292,23.72,Active
+PRD00007,Vita Juice 200ml Mango,Beverages,Vita Juice,3600,2650,No,No,0.999,26.15,Active
+PRD00008,Pepsi Lemon 1000ml,Beverages,Pepsi,4000,2950,Yes,Yes,0.238,25.68,Active
+PRD00009,Pepsi Zero 500ml,Beverages,Pepsi,3800,2800,No,Yes,0.962,26.7,Active
+PRD00010,Coca-Cola 1000ml Bottle,Beverages,Coca-Cola,4400,3250,No,Yes,1.132,26.03,Active
+PRD00011,Sprite 1500ml Bottle,Beverages,Sprite,2850,2150,No,Yes,1.508,24.15,Active
+PRD00012,Sayona 100ml Sparkling,Beverages,Sayona,2200,1650,No,No,1.367,24.88,Active
+PRD00013,Sprite 1500ml Pineapple,Beverages,Sprite,5900,4600,No,Yes,1.026,22.06,Active
+PRD00014,Azam Orange Can 2000ml,Beverages,Azam,2650,2150,No,No,1.433,19.75,Active
+PRD00015,Sprite 300ml Bottle,Beverages,Sprite,3950,3150,No,No,1.448,19.69,Active
+PRD00016,Azam 400ml Cola,Beverages,Azam,4650,3550,No,Yes,1.175,24.01,Active
+PRD00017,Fanta 750ml Original,Beverages,Fanta,2550,1950,No,No,0.895,23.5,Active
+PRD00018,Sayona Lemon Can 330ml,Beverages,Sayona,1900,1500,No,No,1.453,20.1,Active
+PRD00019,Fanta 400ml Bottle,Beverages,Fanta,2200,1800,No,Yes,1.006,17.83,Active
+PRD00020,Sayona 350ml Mango,Beverages,Sayona,5000,3750,Yes,No,0.397,25.05,Active
+PRD00021,Red Bull Cola 1000ml,Beverages,Red Bull,2900,2250,No,No,0.913,21.58,Active
+PRD00022,Azam Mixed Can 500ml,Beverages,Azam,3600,2800,No,Yes,1.026,22.74,Active
+PRD00023,Minute Maid 300ml Diet,Beverages,Minute Maid,2300,1750,No,Yes,0.983,23.65,Active
+PRD00024,Pepsi Original Can 200ml,Beverages,Pepsi,4850,3700,No,No,1.368,23.64,Active
+PRD00025,Sayona 250ml Bottle,Beverages,Sayona,1650,1300,No,Yes,1.417,22.06,Active
+PRD00026,Minute Maid Zero Can 1000ml,Beverages,Minute Maid,4100,3100,No,No,1.499,23.97,Active
+PRD00027,Pepsi 1000ml Bottle,Beverages,Pepsi,1650,1250,No,Yes,1.387,22.92,Active
+PRD00028,Sayona Mango Can 2000ml,Beverages,Sayona,5250,4050,No,No,1.543,23.12,Active
+PRD00029,Minute Maid 350ml Bottle,Beverages,Minute Maid,3700,2700,No,Yes,1.475,26.91,Active
+PRD00030,Fanta Mixed Can 500ml,Beverages,Fanta,3650,2750,No,Yes,0.928,24.69,Active
+PRD00031,Azam 2000ml Bottle,Beverages,Azam,3200,2650,No,Yes,0.905,17.77,Active
+PRD00032,Azam Sparkling Can 100ml,Beverages,Azam,1400,1150,No,No,1.244,18.81,Active
+PRD00033,Minute Maid Cola Can 250ml,Beverages,Minute Maid,3450,2750,No,Yes,1.288,21.0,Active
+PRD00034,Sayona Diet Can 250ml,Beverages,Sayona,4250,3350,Yes,Yes,0.387,20.67,Active
+PRD00035,Coca-Cola 350ml Bottle,Beverages,Coca-Cola,3200,2650,No,Yes,1.267,17.82,Active
+PRD00036,Red Bull Lemon 100ml,Beverages,Red Bull,3400,2600,No,Yes,1.483,24.25,Active
+PRD00037,Sprite Mixed Can 250ml,Beverages,Sprite,2800,2150,No,Yes,1.229,22.43,Active
+PRD00038,Red Bull 1500ml Mixed,Beverages,Red Bull,4400,3300,No,Yes,1.005,24.8,Active
+PRD00039,Vita Juice 300ml Bottle,Beverages,Vita Juice,1700,1350,No,Yes,1.196,20.52,Active
+PRD00040,Pepsi Original 200ml,Beverages,Pepsi,3000,2350,No,Yes,1.455,21.23,Active
+PRD00041,Pepsi Pineapple Can 100ml,Beverages,Pepsi,3200,2600,No,Yes,1.407,18.6,Discontinued
+PRD00042,Sprite Mango 750ml,Beverages,Sprite,5050,3950,No,Yes,1.401,21.38,Active
+PRD00043,Minute Maid 1000ml Sparkling,Beverages,Minute Maid,2850,2300,No,Yes,1.382,20.14,Active
+PRD00044,Sayona 250ml Sparkling,Beverages,Sayona,2600,2050,No,No,1.349,21.09,Active
+PRD00045,Fanta 750ml Bottle,Beverages,Fanta,1900,1450,No,No,1.115,23.49,Discontinued
+PRD00046,Coca-Cola Original 2000ml,Beverages,Coca-Cola,2900,2250,No,Yes,1.159,21.87,Active
+PRD00047,Coca-Cola 200ml Zero,Beverages,Coca-Cola,4500,3600,No,No,1.169,19.63,Active
+PRD00048,Sprite Zero 400ml,Beverages,Sprite,2900,2150,No,Yes,1.515,25.56,Active
+PRD00049,Coca-Cola Mango Can 750ml,Beverages,Coca-Cola,2750,2050,No,Yes,0.97,25.79,Active
+PRD00050,Sprite Lemon 200ml,Beverages,Sprite,2700,2150,No,No,1.002,20.71,Discontinued
+PRD00051,Red Bull 330ml Diet,Beverages,Red Bull,3000,2450,No,Yes,1.393,18.02,Active
+PRD00052,Fanta Pineapple 1000ml,Beverages,Fanta,2250,1700,No,No,1.03,24.61,Active
+PRD00053,Sprite 1000ml Bottle,Beverages,Sprite,4350,3550,No,Yes,0.928,18.86,Active
+PRD00054,Minute Maid Diet Can 750ml,Beverages,Minute Maid,3900,3000,No,Yes,1.523,23.43,Active
+PRD00055,Coca-Cola Cola Can 250ml,Beverages,Coca-Cola,3800,3100,No,Yes,1.198,17.97,Active
+PRD00056,Azam Sparkling Can 750ml,Beverages,Azam,4800,3600,No,Yes,1.521,25.02,Active
+PRD00057,Minute Maid 350ml Orange,Beverages,Minute Maid,2850,2350,No,No,1.185,18.24,Active
+PRD00058,Pepsi Zero 300ml,Beverages,Pepsi,2750,2000,No,No,1.554,26.55,Active
+PRD00059,Azam Pineapple 1000ml,Beverages,Azam,3150,2600,No,No,1.204,17.53,Active
+PRD00060,Pepsi Zero 100ml,Beverages,Pepsi,2400,1950,No,No,0.895,18.69,Active
+PRD00061,Coca-Cola 2000ml Diet,Beverages,Coca-Cola,2300,1850,No,Yes,1.493,19.15,Active
+PRD00062,Fanta 750ml Sparkling,Beverages,Fanta,1600,1200,No,Yes,1.172,24.31,Active
+PRD00063,Red Bull 100ml Bottle,Beverages,Red Bull,2800,2100,No,Yes,1.211,25.41,Active
+PRD00064,Sprite 250ml Bottle,Beverages,Sprite,3950,3150,No,No,1.14,19.67,Discontinued
+PRD00065,Fanta 750ml Mango,Beverages,Fanta,2350,1750,No,No,1.419,26.18,Active
+PRD00066,Azam 330ml Bottle (Premium),Beverages,Azam,2050,1650,No,No,1.097,20.65,Active
+PRD00067,Red Bull Mango Can 1500ml,Beverages,Red Bull,4300,3500,No,No,1.466,18.52,Active
+PRD00068,Minute Maid Mixed Can 200ml,Beverages,Minute Maid,2050,1650,No,No,1.459,20.38,Active
+PRD00069,Minute Maid 1500ml Diet,Beverages,Minute Maid,4350,3450,No,No,1.097,20.94,Active
+PRD00070,Azam Original 400ml,Beverages,Azam,4950,3650,No,No,1.183,26.35,Active
+PRD00071,Sayona Lemon Can 100ml,Beverages,Sayona,2400,1900,No,Yes,0.862,20.51,Active
+PRD00072,Sprite 1500ml Bottle (Value),Beverages,Sprite,2800,2150,No,No,1.204,22.81,Active
+PRD00073,Coca-Cola 1000ml Bottle (Original),Beverages,Coca-Cola,1450,1100,No,No,1.558,25.62,Discontinued
+PRD00074,Sayona 2000ml Orange,Beverages,Sayona,3400,2800,No,Yes,1.126,17.7,Active
+PRD00075,Azam 350ml Bottle,Beverages,Azam,1950,1500,No,No,1.255,24.25,Active
+PRD00076,Sayona 200ml Sparkling,Beverages,Sayona,3000,2250,No,No,1.058,24.99,Discontinued
+PRD00077,Red Bull 100ml Bottle (Mini),Beverages,Red Bull,5350,4300,No,Yes,0.888,19.59,Active
+PRD00078,Sayona 200ml Zero,Beverages,Sayona,2550,2050,No,Yes,0.939,20.52,Active
+PRD00079,Vita Juice 350ml Pineapple,Beverages,Vita Juice,3450,2550,No,No,1.213,25.93,Active
+PRD00080,Fanta 350ml Lemon,Beverages,Fanta,3200,2650,No,Yes,1.385,17.52,Active
+PRD00081,Azam Pineapple Can 300ml,Beverages,Azam,2650,2100,No,Yes,1.412,21.37,Active
+PRD00082,Sprite 350ml Zero,Beverages,Sprite,4750,3800,No,Yes,1.499,19.74,Active
+PRD00083,Vita Juice 300ml Orange,Beverages,Vita Juice,6700,5250,No,Yes,0.921,21.58,Active
+PRD00084,Vita Juice 330ml Bottle,Beverages,Vita Juice,3250,2450,No,Yes,1.211,25.11,Active
+PRD00085,Minute Maid Lemon 200ml,Beverages,Minute Maid,1700,1350,No,No,1.051,20.34,Discontinued
+PRD00086,Fanta 330ml Bottle,Beverages,Fanta,3200,2350,No,Yes,1.167,26.02,Active
+PRD00087,Vita Juice Diet 350ml,Beverages,Vita Juice,3400,2750,No,No,1.162,19.64,Active
+PRD00088,Azam Mixed 1000ml,Beverages,Azam,2250,1800,No,Yes,1.35,20.75,Active
+PRD00089,Pepsi Cola 750ml,Beverages,Pepsi,4600,3750,No,No,1.522,18.8,Active
+PRD00090,Minute Maid Mango Can 330ml,Beverages,Minute Maid,3450,2800,No,No,0.934,18.21,Active
+PRD00091,Sprite Pineapple 250ml,Beverages,Sprite,3450,2600,No,No,1.012,24.15,Active
+PRD00092,Minute Maid 750ml Diet,Beverages,Minute Maid,3800,2750,No,Yes,1.451,27.05,Active
+PRD00093,Fanta Mango Can 330ml,Beverages,Fanta,1800,1450,No,No,1.08,18.25,Active
+PRD00094,Minute Maid 330ml Zero,Beverages,Minute Maid,3900,3150,No,No,1.016,18.74,Active
+PRD00095,Coca-Cola 400ml Bottle,Beverages,Coca-Cola,4950,3600,No,Yes,1.305,26.92,Discontinued
+PRD00096,Vita Juice 1000ml Diet,Beverages,Vita Juice,5550,4450,No,Yes,1.405,19.54,Active
+PRD00097,Sayona Sparkling 400ml,Beverages,Sayona,5950,4500,No,No,0.987,24.64,Active
+PRD00098,Azam 100ml Bottle,Beverages,Azam,950,700,No,No,1.246,25.04,Active
+PRD00099,Azam 300ml Diet,Beverages,Azam,4350,3200,No,No,1.468,26.19,Active
+PRD00100,Coca-Cola Zero 400ml,Beverages,Coca-Cola,2850,2250,No,Yes,1.359,20.54,Active
+PRD00101,Azam Sparkling Can 300ml,Beverages,Azam,3300,2700,No,Yes,1.544,17.99,Active
+PRD00102,Sprite Sparkling 1000ml,Beverages,Sprite,1300,1050,No,Yes,1.051,18.36,Active
+PRD00103,Pepsi 330ml Bottle,Beverages,Pepsi,1200,900,No,Yes,1.273,24.7,Active
+PRD00104,Vita Juice 500ml Bottle,Beverages,Vita Juice,3150,2450,No,Yes,0.862,22.82,Active
+PRD00105,Vita Juice 500ml Bottle (Single),Beverages,Vita Juice,2900,2300,No,Yes,0.904,20.02,Active
+PRD00106,Sprite 350ml Bottle,Beverages,Sprite,3950,2950,No,No,1.314,25.0,Active
+PRD00107,Fanta Orange Can 750ml,Beverages,Fanta,1200,900,No,No,1.349,23.84,Active
+PRD00108,Azam 200ml Bottle,Beverages,Azam,4000,3150,No,No,1.18,21.1,Active
+PRD00109,Sprite Mixed Can 200ml,Beverages,Sprite,1650,1300,No,No,0.986,22.67,Active
+PRD00110,Vita Juice 2000ml Pineapple,Beverages,Vita Juice,5500,4300,No,Yes,1.027,22.22,Active
+PRD00111,Sayona 330ml Bottle,Beverages,Sayona,3900,3150,No,No,1.213,19.02,Discontinued
+PRD00112,Minute Maid Lemon Can 1000ml,Beverages,Minute Maid,4100,3250,No,No,1.266,20.46,Active
+PRD00113,Pepsi 400ml Bottle,Beverages,Pepsi,2750,2250,No,No,1.376,18.34,Active
+PRD00114,Coca-Cola 350ml Mango,Beverages,Coca-Cola,1650,1200,No,Yes,1.232,26.88,Active
+PRD00115,Pepsi Original Can 500ml,Beverages,Pepsi,4200,3250,No,Yes,0.991,22.39,Active
+PRD00116,Minute Maid 750ml Bottle,Beverages,Minute Maid,1450,1150,No,Yes,1.467,19.78,Active
+PRD00117,Vita Juice Cola 750ml,Beverages,Vita Juice,4550,3500,No,No,1.24,23.41,Active
+PRD00118,Sayona 1000ml Lemon,Beverages,Sayona,4700,3500,No,No,1.251,25.54,Discontinued
+PRD00119,Azam 350ml Mango,Beverages,Azam,1600,1200,No,Yes,1.359,25.11,Active
+PRD00120,Minute Maid Diet 350ml,Beverages,Minute Maid,1350,1000,No,Yes,0.954,26.11,Active
+PRD00121,Red Bull Mango Can 2000ml,Beverages,Red Bull,2550,1950,No,Yes,0.957,24.25,Active
+PRD00122,Pepsi Lemon Can 200ml,Beverages,Pepsi,1450,1100,No,Yes,1.141,23.68,Active
+PRD00123,Azam Original Can 2000ml,Beverages,Azam,2650,2000,No,No,1.001,24.54,Active
+PRD00124,Vita Juice 400ml Cola,Beverages,Vita Juice,2950,2300,No,No,1.276,21.29,Active
+PRD00125,Coca-Cola 500ml Bottle,Beverages,Coca-Cola,6350,4750,No,No,1.223,25.42,Active
+PRD00126,Pepsi Lemon Can 250ml,Beverages,Pepsi,2000,1450,No,No,0.873,27.0,Active
+PRD00127,Sayona 300ml Bottle,Beverages,Sayona,2800,2150,No,Yes,1.368,23.87,Active
+PRD00128,Pepsi Zero Can 400ml,Beverages,Pepsi,3400,2750,No,Yes,1.23,18.96,Active
+PRD00129,Red Bull 1000ml Mango,Beverages,Red Bull,3500,2750,No,Yes,1.064,21.49,Active
+PRD00130,Fanta 330ml Mixed,Beverages,Fanta,4750,3500,No,Yes,1.308,25.97,Active
+PRD00131,Minute Maid 400ml Bottle,Beverages,Minute Maid,2600,2150,No,No,1.549,17.68,Active
+PRD00132,Fanta 350ml Original,Beverages,Fanta,2850,2100,No,Yes,1.045,26.52,Active
+PRD00133,Red Bull 2000ml Bottle,Beverages,Red Bull,4400,3450,No,Yes,1.192,21.32,Active
+PRD00134,Red Bull 400ml Bottle,Beverages,Red Bull,4650,3650,No,No,0.948,21.96,Active
+PRD00135,Vita Juice 1500ml Cola,Beverages,Vita Juice,3250,2500,No,Yes,1.31,23.44,Active
+PRD00136,Fanta 2000ml Original,Beverages,Fanta,1950,1550,No,Yes,0.89,20.41,Active
+PRD00137,Sprite 500ml Mixed,Beverages,Sprite,3650,2750,No,Yes,0.889,24.51,Active
+PRD00138,Fanta 2000ml Bottle,Beverages,Fanta,2650,2150,No,Yes,1.406,18.09,Active
+PRD00139,Sayona 250ml Original,Beverages,Sayona,4050,3000,No,Yes,1.437,25.64,Active
+PRD00140,Coca-Cola 350ml Bottle (Premium),Beverages,Coca-Cola,10600,7750,Yes,Yes,0.325,26.76,Active
+PRD00141,Sayona 200ml Sparkling (Single),Beverages,Sayona,2500,1800,No,Yes,1.492,27.06,Active
+PRD00142,Fanta Sparkling Can 750ml,Beverages,Fanta,4850,3850,No,No,1.026,20.85,Active
+PRD00143,Fanta 200ml Pineapple,Beverages,Fanta,2350,1750,No,Yes,1.405,25.89,Active
+PRD00144,Red Bull 350ml Bottle,Beverages,Red Bull,2150,1750,No,No,1.51,18.59,Active
+PRD00145,Fanta 300ml Original,Beverages,Fanta,2650,2150,No,Yes,1.337,18.11,Active
+PRD00146,Fanta Mixed 500ml,Beverages,Fanta,3400,2550,No,Yes,1.404,25.36,Active
+PRD00147,Sayona 250ml Bottle (Max),Beverages,Sayona,1150,900,No,No,0.979,22.19,Active
+PRD00148,Fanta 200ml Bottle,Beverages,Fanta,2100,1700,No,Yes,1.246,20.19,Active
+PRD00149,Sprite Original Can 330ml,Beverages,Sprite,1850,1500,No,Yes,1.282,19.67,Active
+PRD00150,Azam Cola Can 200ml,Beverages,Azam,2700,2050,No,Yes,0.851,24.97,Active
+PRD00151,Sprite 2000ml Sparkling,Beverages,Sprite,5450,4000,No,Yes,1.091,26.6,Active
+PRD00152,Fanta 1500ml Bottle,Beverages,Fanta,3750,3000,No,Yes,0.908,19.5,Active
+PRD00153,Sprite 330ml Pineapple,Beverages,Sprite,6200,4850,No,Yes,1.028,21.94,Active
+PRD00154,Vita Juice 1500ml Bottle,Beverages,Vita Juice,4500,3600,No,Yes,1.146,20.23,Active
+PRD00155,Pepsi 2000ml Sparkling,Beverages,Pepsi,3900,3050,No,No,1.349,21.9,Active
+PRD00156,Minute Maid 2000ml Cola,Beverages,Minute Maid,2450,1850,No,Yes,1.095,24.03,Active
+PRD00157,Minute Maid 250ml Bottle,Beverages,Minute Maid,3900,2850,No,No,1.188,26.54,Discontinued
+PRD00158,Sprite 100ml Bottle,Beverages,Sprite,4500,3350,Yes,Yes,0.249,25.13,Active
+PRD00159,Sprite 2000ml Cola,Beverages,Sprite,4300,3350,No,Yes,1.524,21.55,Active
+PRD00160,Sprite Original 2000ml,Beverages,Sprite,1900,1500,No,Yes,1.397,22.06,Active
+PRD00161,Minute Maid 500ml Mango,Beverages,Minute Maid,3150,2400,No,No,1.333,23.38,Active
+PRD00162,Azam 330ml Sparkling,Beverages,Azam,5600,4500,Yes,Yes,0.373,19.3,Active
+PRD00163,Sayona 330ml Bottle (Single),Beverages,Sayona,1250,1000,No,Yes,1.448,21.35,Active
+PRD00164,Fanta Zero 400ml,Beverages,Fanta,10450,8250,Yes,Yes,0.311,21.24,Active
+PRD00165,Sprite Sparkling 500ml,Beverages,Sprite,4450,3500,No,Yes,1.118,21.46,Active
+PRD00166,Fanta 1000ml Lemon,Beverages,Fanta,7050,5450,Yes,Yes,0.255,22.76,Active
+PRD00167,Vita Juice Zero 1000ml,Beverages,Vita Juice,6800,5000,No,No,1.098,26.19,Active
+PRD00168,Vita Juice Mango 2000ml,Beverages,Vita Juice,5200,4100,No,No,1.033,21.22,Active
+PRD00169,Pepsi Mango Can 400ml,Beverages,Pepsi,3650,2800,No,Yes,1.218,23.82,Discontinued
+PRD00170,Azam Cola 350ml,Beverages,Azam,2850,2300,No,Yes,1.146,20.11,Active
+PRD00171,Fanta Lemon Can 250ml,Beverages,Fanta,1400,1100,No,Yes,1.028,20.64,Active
+PRD00172,Vita Juice Sparkling 300ml,Beverages,Vita Juice,4850,3850,No,No,0.846,20.37,Active
+PRD00173,Minute Maid 250ml Orange,Beverages,Minute Maid,1550,1250,No,Yes,1.184,20.86,Active
+PRD00174,Fanta Mango Can 100ml,Beverages,Fanta,2750,2200,No,No,1.065,19.59,Active
+PRD00175,Asas Sour Milk Tub 250g,Dairy,Asas,4550,3200,No,No,1.369,29.2,Active
+PRD00176,Lato Cream 300ml,Dairy,Lato,6500,4850,No,No,1.407,25.12,Active
+PRD00177,Highland Butter 1500g,Dairy,Highland,8850,6600,No,No,1.357,25.32,Discontinued
+PRD00178,TanDairy Sour Milk 500ml,Dairy,TanDairy,7350,5300,No,No,0.953,28.19,Active
+PRD00179,Highland Butter 300g,Dairy,Highland,9250,7300,No,No,1.355,21.33,Active
+PRD00180,Shambani Yoghurt 400g,Dairy,Shambani,20450,15150,Yes,No,0.204,25.96,Active
+PRD00181,Highland Sour Milk 330ml,Dairy,Highland,10250,7550,No,No,1.096,26.22,Active
+PRD00182,TanDairy Sour Milk Tub 300g,Dairy,TanDairy,3450,2750,No,No,0.938,20.34,Active
+PRD00183,Land O'Lakes Cheese Tub 500g,Dairy,Land O'Lakes,7850,6250,No,No,1.073,20.52,Active
+PRD00184,Highland Yoghurt 100g,Dairy,Highland,12200,9550,Yes,No,0.387,21.88,Active
+PRD00185,Lato Ghee 500ml,Dairy,Lato,5200,4050,No,No,1.162,22.5,Active
+PRD00186,Shambani Yoghurt 350g,Dairy,Shambani,6750,4950,No,No,1.41,26.72,Active
+PRD00187,Land O'Lakes Cheese Tub 1500g,Dairy,Land O'Lakes,8250,6600,No,No,1.015,20.06,Active
+PRD00188,Tanga Fresh Ghee 400ml,Dairy,Tanga Fresh,9850,7850,No,No,1.11,20.17,Active
+PRD00189,Land O'Lakes Fresh Milk Tub 500g,Dairy,Land O'Lakes,7800,6100,No,No,0.912,22.08,Active
+PRD00190,Fresho Yoghurt 300ml,Dairy,Fresho,6850,5000,No,No,1.305,27.02,Active
+PRD00191,TanDairy Cheese Tub 750g,Dairy,TanDairy,3250,2350,No,No,1.138,27.76,Active
+PRD00192,TanDairy Fresh Milk 100g,Dairy,TanDairy,4550,3500,No,No,1.096,23.43,Active
+PRD00193,Asas Fresh Milk Tub 2000g,Dairy,Asas,5700,4500,No,No,0.907,21.08,Active
+PRD00194,TanDairy Sour Milk Tub 200g,Dairy,TanDairy,9300,7000,No,No,0.983,24.81,Active
+PRD00195,Shambani Cream 400g,Dairy,Shambani,20450,15800,Yes,No,0.361,22.75,Active
+PRD00196,Shambani Cheese Tub 500g,Dairy,Shambani,4500,3300,No,No,0.917,26.33,Active
+PRD00197,Asas Fresh Milk 100g,Dairy,Asas,6050,4650,No,No,1.429,23.44,Active
+PRD00198,Highland Ghee 2000ml,Dairy,Highland,3000,2200,No,No,1.227,26.92,Active
+PRD00199,Tanga Fresh Sour Milk 330g,Dairy,Tanga Fresh,5450,4200,No,No,1.46,22.49,Active
+PRD00200,Tanga Fresh Butter 300g,Dairy,Tanga Fresh,4200,3000,No,No,0.995,28.13,Active
+PRD00201,Land O'Lakes Butter 330ml,Dairy,Land O'Lakes,6400,4550,No,No,1.056,28.65,Active
+PRD00202,Highland Fresh Milk Tub 350g,Dairy,Highland,5300,4000,No,No,0.927,24.35,Active
+PRD00203,Land O'Lakes Ghee 500ml,Dairy,Land O'Lakes,9900,7750,No,No,1.372,21.48,Active
+PRD00204,TanDairy Butter 330ml,Dairy,TanDairy,4300,3300,No,No,0.956,22.7,Active
+PRD00205,Asas Fresh Milk Tub 250g,Dairy,Asas,5250,3800,No,No,1.23,27.94,Active
+PRD00206,Land O'Lakes Sour Milk 300g,Dairy,Land O'Lakes,8500,6450,No,No,0.813,24.17,Active
+PRD00207,Highland Cheese 300ml,Dairy,Highland,7150,5050,No,No,0.988,29.09,Active
+PRD00208,Land O'Lakes Butter 100ml,Dairy,Land O'Lakes,5150,3750,No,No,1.309,27.59,Active
+PRD00209,Land O'Lakes Ghee 500ml (Premium),Dairy,Land O'Lakes,7550,5900,No,No,1.406,22.12,Active
+PRD00210,Land O'Lakes Ghee 1500ml,Dairy,Land O'Lakes,9000,7200,No,No,0.879,20.08,Active
+PRD00211,Fresho Fresh Milk 1000ml,Dairy,Fresho,3400,2600,No,No,1.299,23.67,Active
+PRD00212,Tanga Fresh Yoghurt Tub 100g,Dairy,Tanga Fresh,8750,6600,No,No,1.148,24.55,Active
+PRD00213,Lato Ghee Tub 330g,Dairy,Lato,8000,6350,No,No,1.119,20.59,Active
+PRD00214,Shambani Ghee 2000ml,Dairy,Shambani,6000,4800,No,No,1.449,20.23,Active
+PRD00215,Tanga Fresh Fresh Milk 400g,Dairy,Tanga Fresh,5150,3650,No,No,0.83,29.3,Active
+PRD00216,Tanga Fresh Cheese 100ml,Dairy,Tanga Fresh,5350,4050,No,No,0.921,24.39,Active
+PRD00217,Land O'Lakes Fresh Milk 400g,Dairy,Land O'Lakes,6450,5100,No,No,0.867,20.86,Active
+PRD00218,Tanga Fresh Cheese 400g,Dairy,Tanga Fresh,6350,4900,No,No,1.129,22.63,Active
+PRD00219,Tanga Fresh Cream Tub 1000g,Dairy,Tanga Fresh,6750,5250,No,No,1.174,22.26,Active
+PRD00220,TanDairy Ghee 750g,Dairy,TanDairy,4800,3550,No,No,1.194,26.55,Active
+PRD00221,Asas Cheese Tub 250g,Dairy,Asas,6600,4800,No,No,1.234,27.6,Active
+PRD00222,Highland Yoghurt 1000ml,Dairy,Highland,4950,3650,No,No,1.12,26.22,Active
+PRD00223,Fresho Fresh Milk 1500g,Dairy,Fresho,7700,5650,No,No,1.142,26.5,Active
+PRD00224,Lato Fresh Milk Tub 1500g,Dairy,Lato,14050,10100,Yes,No,0.402,28.14,Active
+PRD00225,Fresho Fresh Milk Tub 100g,Dairy,Fresho,7350,5800,No,No,1.056,20.77,Active
+PRD00226,Fresho Cream 200g,Dairy,Fresho,3050,2150,No,No,0.865,29.05,Active
+PRD00227,Shambani Sour Milk 100g,Dairy,Shambani,9050,6550,No,No,0.895,27.46,Active
+PRD00228,Shambani Sour Milk 350ml,Dairy,Shambani,11550,8900,No,No,1.353,22.85,Active
+PRD00229,Land O'Lakes Sour Milk Tub 750g,Dairy,Land O'Lakes,8850,6650,No,No,1.154,24.78,Active
+PRD00230,Tanga Fresh Yoghurt 330g,Dairy,Tanga Fresh,5600,4150,No,No,1.241,26.29,Active
+PRD00231,Land O'Lakes Butter 100ml (Family),Dairy,Land O'Lakes,9550,7450,No,No,0.93,21.98,Active
+PRD00232,Shambani Sour Milk 100g (Max),Dairy,Shambani,5900,4300,No,No,1.437,26.79,Active
+PRD00233,Fresho Ghee Tub 1500g,Dairy,Fresho,3500,2800,No,No,0.931,20.39,Active
+PRD00234,Fresho Butter 330g,Dairy,Fresho,1950,1450,No,No,1.165,26.7,Active
+PRD00235,Fresho Sour Milk Tub 100g,Dairy,Fresho,4700,3350,No,No,1.288,28.24,Active
+PRD00236,Shambani Fresh Milk 2000g,Dairy,Shambani,12350,8850,No,No,0.962,28.51,Active
+PRD00237,Tanga Fresh Cheese Tub 250g,Dairy,Tanga Fresh,3800,2750,No,No,1.253,28.06,Active
+PRD00238,Lato Sour Milk 750ml,Dairy,Lato,21800,15450,Yes,No,0.28,29.18,Discontinued
+PRD00239,Lato Fresh Milk 500ml,Dairy,Lato,10600,7900,No,No,0.845,25.39,Active
+PRD00240,TanDairy Cream 250g,Dairy,TanDairy,9900,7200,No,No,1.035,27.27,Active
+PRD00241,Tanga Fresh Cheese 300g,Dairy,Tanga Fresh,2950,2150,No,No,1.345,26.64,Active
+PRD00242,Tanga Fresh Fresh Milk 100ml,Dairy,Tanga Fresh,4200,3350,No,No,0.948,19.95,Active
+PRD00243,Lato Cheese 250ml,Dairy,Lato,7050,5550,Yes,No,0.331,21.02,Active
+PRD00244,Asas Sour Milk 400ml,Dairy,Asas,6300,5050,No,No,1.044,19.59,Active
+PRD00245,Highland Cheese 350g,Dairy,Highland,10650,7850,No,No,0.981,26.17,Active
+PRD00246,Land O'Lakes Butter 1000ml,Dairy,Land O'Lakes,6100,4400,No,No,1.11,28.17,Active
+PRD00247,Asas Cheese 1500g,Dairy,Asas,4250,3200,No,No,1.431,24.77,Active
+PRD00248,Fresho Cream Tub 100g,Dairy,Fresho,8150,6100,No,No,1.061,24.91,Active
+PRD00249,Highland Cheese Tub 750g,Dairy,Highland,4800,3600,No,No,0.954,24.83,Active
+PRD00250,Fresho Sour Milk 2000ml,Dairy,Fresho,6300,4600,No,No,0.908,27.0,Active
+PRD00251,Highland Sour Milk 300g,Dairy,Highland,3050,2300,No,No,1.1,24.15,Active
+PRD00252,Land O'Lakes Fresh Milk Tub 300g,Dairy,Land O'Lakes,7350,5500,No,No,0.957,25.02,Active
+PRD00253,Tanga Fresh Ghee 1500ml,Dairy,Tanga Fresh,6600,5050,Yes,No,0.277,23.8,Active
+PRD00254,Fresho Cream Tub 100g (Mini),Dairy,Fresho,7300,5400,No,No,1.181,25.91,Active
+PRD00255,Asas Cream Tub 200g,Dairy,Asas,3800,2900,No,No,0.867,23.83,Active
+PRD00256,Land O'Lakes Cream 2000g,Dairy,Land O'Lakes,7350,5600,No,No,0.9,23.82,Active
+PRD00257,Lato Butter 330ml,Dairy,Lato,5600,4400,No,No,1.019,21.33,Active
+PRD00258,Tanga Fresh Sour Milk 250ml,Dairy,Tanga Fresh,4300,3200,No,No,1.467,25.52,Active
+PRD00259,Fresho Yoghurt 350g,Dairy,Fresho,10900,8200,No,No,0.934,24.82,Active
+PRD00260,Tanga Fresh Sour Milk Tub 2000g,Dairy,Tanga Fresh,4250,3300,No,No,1.434,22.7,Active
+PRD00261,Tanga Fresh Ghee 100ml,Dairy,Tanga Fresh,7700,5750,No,No,0.873,25.23,Active
+PRD00262,Lato Cream 2000g,Dairy,Lato,2150,1600,No,No,1.084,26.74,Active
+PRD00263,Fresho Cheese Tub 400g,Dairy,Fresho,4400,3500,No,No,1.12,21.0,Active
+PRD00264,Tanga Fresh Butter 2000g,Dairy,Tanga Fresh,3250,2550,No,No,0.851,22.02,Active
+PRD00265,Highland Sour Milk 400g,Dairy,Highland,6300,4650,No,No,1.009,25.99,Active
+PRD00266,Lato Cheese 300ml,Dairy,Lato,8950,6350,No,No,1.398,28.92,Active
+PRD00267,Land O'Lakes Butter Tub 200g,Dairy,Land O'Lakes,4200,3100,No,No,1.391,25.85,Active
+PRD00268,Fresho Ghee Tub 400g,Dairy,Fresho,6850,5450,No,No,0.901,20.21,Active
+PRD00269,Asas Fresh Milk 400ml,Dairy,Asas,9600,6950,No,No,1.069,27.42,Active
+PRD00270,Land O'Lakes Cheese 300ml,Dairy,Land O'Lakes,6800,4900,No,No,0.851,28.02,Active
+PRD00271,Asas Yoghurt 300ml,Dairy,Asas,7100,5650,No,No,0.901,20.63,Active
+PRD00272,TanDairy Cheese Tub 1000g,Dairy,TanDairy,11000,8000,No,No,1.268,27.27,Active
+PRD00273,Shambani Butter Tub 500g,Dairy,Shambani,5650,4200,No,No,1.13,25.39,Active
+PRD00274,Highland Cheese 330g,Dairy,Highland,3350,2550,No,No,1.276,23.94,Active
+PRD00275,Fresho Butter 1500g,Dairy,Fresho,4300,3300,No,No,1.072,23.58,Active
+PRD00276,TanDairy Fresh Milk 350ml,Dairy,TanDairy,6000,4300,No,No,1.033,27.97,Active
+PRD00277,Land O'Lakes Fresh Milk 1500ml,Dairy,Land O'Lakes,3100,2250,No,No,1.384,27.4,Active
+PRD00278,Lato Butter 1000ml,Dairy,Lato,4400,3300,No,No,1.447,25.52,Active
+PRD00279,Asas Yoghurt 2000g,Dairy,Asas,15950,11400,Yes,No,0.388,28.46,Active
+PRD00280,Lato Ghee 500g,Dairy,Lato,2400,1750,No,No,1.215,27.55,Active
+PRD00281,TanDairy Butter Tub 200g,Dairy,TanDairy,5000,4000,No,No,1.411,20.09,Active
+PRD00282,Asas Sour Milk 250ml,Dairy,Asas,7000,5300,No,No,1.269,24.33,Active
+PRD00283,Lato Butter Tub 250g,Dairy,Lato,3850,2800,No,No,1.363,26.76,Active
+PRD00284,Land O'Lakes Yoghurt 500g,Dairy,Land O'Lakes,4000,3100,No,No,0.883,22.57,Active
+PRD00285,Asas Cream Tub 300g,Dairy,Asas,6100,4450,No,No,1.286,26.75,Active
+PRD00286,TanDairy Yoghurt 330ml,Dairy,TanDairy,4050,2950,No,No,1.266,27.64,Active
+PRD00287,Highland Cheese Tub 250g,Dairy,Highland,7700,5950,No,No,1.39,22.87,Active
+PRD00288,Shambani Fresh Milk Tub 300g,Dairy,Shambani,5900,4500,No,No,1.213,24.06,Active
+PRD00289,TanDairy Yoghurt 750ml,Dairy,TanDairy,4150,3250,No,No,0.956,21.29,Active
+PRD00290,Shambani Cheese 1500g,Dairy,Shambani,8000,6250,No,No,1.347,21.59,Active
+PRD00291,Lato Butter 400ml,Dairy,Lato,2500,1850,No,No,1.225,25.33,Active
+PRD00292,Lato Cheese 500g,Dairy,Lato,7900,5900,No,No,1.01,25.32,Active
+PRD00293,Tanga Fresh Sour Milk 350g,Dairy,Tanga Fresh,3900,3050,No,No,0.885,21.89,Active
+PRD00294,Asas Cheese 330ml,Dairy,Asas,8450,6350,Yes,No,0.244,24.92,Active
+PRD00295,Fresho Cream 2000ml,Dairy,Fresho,10000,7600,No,No,1.343,23.81,Active
+PRD00296,Highland Butter 330g,Dairy,Highland,13350,10450,Yes,No,0.339,21.66,Active
+PRD00297,TanDairy Yoghurt Tub 250g,Dairy,TanDairy,6950,5500,No,No,0.862,20.53,Active
+PRD00298,Highland Yoghurt 500ml,Dairy,Highland,3800,2900,No,No,1.195,23.48,Active
+PRD00299,Tanga Fresh Ghee 1000g,Dairy,Tanga Fresh,3000,2250,No,No,1.488,24.73,Active
+PRD00300,Tanga Fresh Ghee 750ml,Dairy,Tanga Fresh,3400,2550,No,No,1.095,24.55,Active
+PRD00301,Land O'Lakes Cheese Tub 330g,Dairy,Land O'Lakes,8100,6300,No,No,1.184,22.05,Active
+PRD00302,TanDairy Butter 1500g,Dairy,TanDairy,6350,4650,No,No,1.472,26.53,Active
+PRD00303,TanDairy Yoghurt 100g,Dairy,TanDairy,3900,2950,No,No,1.467,24.96,Active
+PRD00304,Tanga Fresh Sour Milk Tub 330g,Dairy,Tanga Fresh,6700,4950,No,No,1.0,26.43,Active
+PRD00305,TanDairy Sour Milk Tub 350g,Dairy,TanDairy,9000,6600,No,No,0.908,26.54,Active
+PRD00306,Lato Yoghurt 1000ml,Dairy,Lato,6650,5250,No,No,1.111,20.72,Active
+PRD00307,Fresho Sour Milk 330g,Dairy,Fresho,3650,2700,No,No,1.021,26.1,Active
+PRD00308,Asas Fresh Milk 100ml,Dairy,Asas,3300,2450,No,No,1.181,25.24,Active
+PRD00309,Tanga Fresh Ghee Tub 330g,Dairy,Tanga Fresh,5350,4100,No,No,0.884,22.97,Active
+PRD00310,Fresho Ghee Tub 1000g,Dairy,Fresho,5250,4200,No,No,0.996,19.89,Active
+PRD00311,Shambani Yoghurt 250g,Dairy,Shambani,6000,4350,No,No,1.399,27.56,Active
+PRD00312,Shambani Ghee Tub 300g,Dairy,Shambani,3550,2650,No,No,1.136,25.39,Active
+PRD00313,Land O'Lakes Fresh Milk 750g,Dairy,Land O'Lakes,7150,5550,Yes,No,0.291,22.31,Active
+PRD00314,TanDairy Cream 300g,Dairy,TanDairy,9550,7600,No,No,1.317,20.53,Active
+PRD00315,Fresho Ghee 750ml,Dairy,Fresho,8300,6650,No,No,0.871,20.1,Active
+PRD00316,Shambani Ghee 350g,Dairy,Shambani,2250,1750,No,No,1.413,22.72,Active
+PRD00317,TanDairy Yoghurt Tub 350g,Dairy,TanDairy,3000,2200,No,No,1.049,27.2,Active
+PRD00318,TanDairy Cream 330ml,Dairy,TanDairy,8350,6550,No,No,1.324,21.56,Active
+PRD00319,Fresho Sour Milk 330ml,Dairy,Fresho,1750,1400,No,No,1.225,20.18,Active
+PRD00320,Lato Butter 2000g,Dairy,Lato,3500,2550,No,No,1.235,27.27,Active
+PRD00321,Shambani Butter 300g,Dairy,Shambani,10700,8500,No,No,1.145,20.75,Active
+PRD00322,Highland Sour Milk 2000g,Dairy,Highland,5450,4350,No,No,0.898,20.35,Discontinued
+PRD00323,TanDairy Butter 100g,Dairy,TanDairy,7150,5350,No,No,1.097,25.45,Active
+PRD00324,Fresho Fresh Milk 750g,Dairy,Fresho,10000,7650,No,No,0.898,23.57,Active
+PRD00325,Tanga Fresh Cheese 500g,Dairy,Tanga Fresh,4250,3000,No,No,0.985,29.31,Active
+PRD00326,Asas Ghee Tub 750g,Dairy,Asas,4700,3450,No,No,0.977,26.63,Active
+PRD00327,Highland Sour Milk 350ml,Dairy,Highland,2850,2150,No,No,1.289,24.76,Active
+PRD00328,Tanga Fresh Sour Milk Tub 1500g,Dairy,Tanga Fresh,4050,3050,No,No,1.417,25.14,Active
+PRD00329,Asas Yoghurt 200g,Dairy,Asas,5800,4100,No,No,1.387,29.26,Active
+PRD00330,Shambani Yoghurt 250ml,Dairy,Shambani,11750,9400,No,No,0.849,19.91,Active
+PRD00331,Land O'Lakes Sour Milk 750ml,Dairy,Land O'Lakes,4000,2850,No,No,1.141,28.69,Active
+PRD00332,Lato Fresh Milk 330ml,Dairy,Lato,2650,1950,No,No,1.119,26.18,Active
+PRD00333,Asas Butter 100ml,Dairy,Asas,8050,5750,No,No,0.866,28.6,Active
+PRD00334,TanDairy Ghee 250g,Dairy,TanDairy,9200,6600,No,No,1.327,28.33,Active
+PRD00335,Lato Fresh Milk 250g,Dairy,Lato,9900,7600,Yes,No,0.295,23.1,Active
+PRD00336,Asas Butter Tub 400g,Dairy,Asas,10850,7850,No,No,1.406,27.45,Active
+PRD00337,Land O'Lakes Cheese 250g,Dairy,Land O'Lakes,8050,5950,No,No,1.062,25.78,Active
+PRD00338,Land O'Lakes Ghee Tub 1000g,Dairy,Land O'Lakes,6000,4300,No,No,1.322,28.49,Active
+PRD00339,Asas Fresh Milk 100ml (Value),Dairy,Asas,3700,2800,No,No,0.953,23.65,Active
+PRD00340,Tanga Fresh Butter 400ml,Dairy,Tanga Fresh,4450,3300,No,No,1.034,25.45,Active
+PRD00341,Tanga Fresh Ghee Tub 100g,Dairy,Tanga Fresh,4900,3750,No,No,1.037,23.45,Active
+PRD00342,SuperDough Brown Bread Loaf 100g,Bakery,SuperDough,5050,3250,No,Yes,1.163,35.57,Active
+PRD00343,HotLoaf Rolls 400g,Bakery,HotLoaf,5550,3500,No,No,1.028,36.64,Active
+PRD00344,Bakhresa White Bread Loaf 300g,Bakery,Bakhresa,4500,2700,No,No,0.79,40.25,Active
+PRD00345,SuperDough Cake Loaf 750g,Bakery,SuperDough,4650,3150,No,No,1.23,32.51,Active
+PRD00346,Wanji Pastry Loaf 1500g,Bakery,Wanji,5000,3050,No,No,1.216,39.06,Active
+PRD00347,DailyBread White Bread Loaf 400g,Bakery,DailyBread,4450,2700,No,No,1.086,39.41,Active
+PRD00348,Wanji Rolls Loaf 300g,Bakery,Wanji,2900,1850,No,No,0.806,35.78,Active
+PRD00349,SuperDough Pastry 400g,Bakery,SuperDough,4950,3300,No,No,1.323,33.63,Active
+PRD00350,SuperDough Brown Bread Loaf 500g,Bakery,SuperDough,7150,4700,No,Yes,1.179,34.04,Active
+PRD00351,Family Bakery Rolls Loaf 100g,Bakery,Family Bakery,8400,5450,No,Yes,1.291,35.26,Discontinued
+PRD00352,Family Bakery Doughnut Loaf 250g,Bakery,Family Bakery,7050,4500,No,No,1.129,36.1,Active
+PRD00353,Wanji White Bread 1500g,Bakery,Wanji,3250,2250,No,No,1.353,31.25,Active
+PRD00354,HotLoaf Pastry Loaf 300g,Bakery,HotLoaf,5650,3400,No,Yes,1.324,40.15,Active
+PRD00355,HotLoaf Cake Loaf 330g,Bakery,HotLoaf,1050,700,No,Yes,0.848,34.92,Active
+PRD00356,SuperDough Cake 100g,Bakery,SuperDough,5200,3100,No,Yes,1.109,40.5,Active
+PRD00357,Bakhresa White Bread 350g,Bakery,Bakhresa,6850,4550,No,Yes,0.883,33.33,Active
+PRD00358,Azam Pastry 500g,Bakery,Azam,3400,2200,No,Yes,1.347,35.86,Active
+PRD00359,SuperDough Buns Loaf 1000g,Bakery,SuperDough,3750,2250,No,Yes,1.21,39.6,Active
+PRD00360,Family Bakery White Bread Loaf 400g,Bakery,Family Bakery,6450,4250,No,Yes,0.77,34.42,Active
+PRD00361,HotLoaf Cake Loaf 350g,Bakery,HotLoaf,4800,3350,No,Yes,1.097,29.84,Active
+PRD00362,DailyBread White Bread 100g,Bakery,DailyBread,2950,2050,No,Yes,0.798,30.62,Active
+PRD00363,Bakhresa Rolls 300g,Bakery,Bakhresa,5200,3500,No,Yes,0.811,32.48,Active
+PRD00364,Azam Buns 330g,Bakery,Azam,6250,4250,No,Yes,0.816,32.14,Active
+PRD00365,Bakhresa Brown Bread 100g,Bakery,Bakhresa,7150,4950,No,Yes,1.018,30.89,Active
+PRD00366,Bakhresa White Bread Loaf 330g,Bakery,Bakhresa,2650,1600,No,Yes,1.201,39.84,Active
+PRD00367,HotLoaf Buns 300g,Bakery,HotLoaf,3900,2550,No,No,0.901,34.5,Active
+PRD00368,Family Bakery Pastry Loaf 1000g,Bakery,Family Bakery,7250,5000,No,Yes,0.987,30.94,Active
+PRD00369,Family Bakery Croissant 330g,Bakery,Family Bakery,7600,5100,Yes,Yes,0.345,32.67,Active
+PRD00370,DailyBread Rolls Loaf 250g,Bakery,DailyBread,4200,2750,No,No,1.145,34.76,Active
+PRD00371,HotLoaf Brown Bread 2000g,Bakery,HotLoaf,5050,3050,No,Yes,1.34,39.89,Active
+PRD00372,Family Bakery Brown Bread Loaf 1500g,Bakery,Family Bakery,2000,1200,No,Yes,1.261,39.59,Active
+PRD00373,Family Bakery Doughnut 1000g,Bakery,Family Bakery,4050,2750,No,No,0.941,31.76,Discontinued
+PRD00374,DailyBread Cake Loaf 500g,Bakery,DailyBread,6950,4750,No,No,1.05,31.39,Active
+PRD00375,SuperDough Brown Bread 1000g,Bakery,SuperDough,6600,4050,No,Yes,1.194,39.0,Discontinued
+PRD00376,HotLoaf Buns 300g (Family),Bakery,HotLoaf,13250,9250,Yes,No,0.347,30.24,Active
+PRD00377,Family Bakery Croissant Loaf 2000g,Bakery,Family Bakery,1550,1100,No,Yes,0.898,29.98,Active
+PRD00378,Azam Brown Bread 1000g,Bakery,Azam,4350,2850,No,Yes,0.943,34.27,Active
+PRD00379,Wanji Croissant Loaf 250g,Bakery,Wanji,16550,10650,Yes,Yes,0.357,35.64,Active
+PRD00380,Family Bakery Doughnut Loaf 300g,Bakery,Family Bakery,4800,3100,No,Yes,1.108,35.16,Active
+PRD00381,DailyBread Buns Loaf 300g,Bakery,DailyBread,5700,3550,No,Yes,0.778,37.47,Active
+PRD00382,Bakhresa Buns 200g,Bakery,Bakhresa,14700,9000,Yes,No,0.19,38.78,Active
+PRD00383,Azam Croissant 1500g,Bakery,Azam,4750,3300,No,No,1.183,30.79,Active
+PRD00384,DailyBread Rolls Loaf 330g,Bakery,DailyBread,1550,950,No,No,1.356,38.5,Active
+PRD00385,Family Bakery Buns 350g,Bakery,Family Bakery,3750,2500,No,Yes,0.847,33.33,Active
+PRD00386,HotLoaf Pastry Loaf 400g,Bakery,HotLoaf,5500,3300,No,Yes,0.741,39.69,Active
+PRD00387,Bakhresa Pastry 350g,Bakery,Bakhresa,4650,3000,No,Yes,1.243,35.68,Active
+PRD00388,Family Bakery Croissant 500g,Bakery,Family Bakery,6450,4500,No,No,1.179,30.39,Active
+PRD00389,SuperDough Croissant Loaf 200g,Bakery,SuperDough,4750,3250,No,No,0.959,31.08,Active
+PRD00390,HotLoaf White Bread Loaf 330g,Bakery,HotLoaf,7400,4550,No,Yes,1.252,38.56,Active
+PRD00391,Azam Cake Loaf 750g,Bakery,Azam,3250,2100,No,Yes,1.114,35.76,Active
+PRD00392,Wanji Croissant 200g,Bakery,Wanji,4850,3050,No,Yes,0.958,36.62,Active
+PRD00393,Bakhresa Cake Loaf 1500g,Bakery,Bakhresa,4800,3150,No,No,0.974,34.82,Active
+PRD00394,DailyBread Pastry 2000g,Bakery,DailyBread,3050,1800,No,Yes,0.8,40.36,Active
+PRD00395,Family Bakery Brown Bread 1000g,Bakery,Family Bakery,5950,3950,No,Yes,1.296,33.89,Active
+PRD00396,HotLoaf Doughnut Loaf 400g,Bakery,HotLoaf,5950,3650,No,Yes,1.284,38.73,Active
+PRD00397,Azam White Bread 1000g,Bakery,Azam,5900,3500,No,Yes,1.036,40.87,Active
+PRD00398,DailyBread Pastry 330g,Bakery,DailyBread,3350,2250,No,Yes,1.075,32.4,Active
+PRD00399,HotLoaf Croissant Loaf 750g,Bakery,HotLoaf,6350,4400,No,Yes,1.112,30.44,Active
+PRD00400,SuperDough Rolls Loaf 750g,Bakery,SuperDough,5950,3800,No,No,1.149,36.3,Active
+PRD00401,Family Bakery Rolls 250g,Bakery,Family Bakery,3450,2350,No,No,0.874,31.51,Active
+PRD00402,SuperDough Cake Loaf 2000g,Bakery,SuperDough,5250,3400,No,No,1.304,35.33,Active
+PRD00403,Family Bakery Buns 750g,Bakery,Family Bakery,5300,3150,No,Yes,0.981,40.24,Active
+PRD00404,SuperDough Brown Bread 500g,Bakery,SuperDough,2650,1750,No,No,1.115,33.04,Active
+PRD00405,SuperDough Pastry Loaf 750g,Bakery,SuperDough,5650,3650,No,No,1.074,35.7,Active
+PRD00406,Bakhresa White Bread 330g,Bakery,Bakhresa,4250,2900,No,Yes,1.141,31.29,Active
+PRD00407,Azam White Bread 350g,Bakery,Azam,4950,3150,No,Yes,1.018,36.69,Active
+PRD00408,Bakhresa Doughnut Loaf 1000g,Bakery,Bakhresa,2250,1350,No,Yes,1.256,38.91,Active
+PRD00409,SuperDough Rolls 330g,Bakery,SuperDough,3550,2450,No,Yes,1.193,31.55,Active
+PRD00410,SuperDough Pastry Loaf 500g,Bakery,SuperDough,2900,2000,No,Yes,1.025,31.05,Active
+PRD00411,HotLoaf White Bread 400g,Bakery,HotLoaf,5900,4050,No,Yes,1.016,31.74,Active
+PRD00412,SuperDough Buns 400g,Bakery,SuperDough,3900,2500,No,No,1.207,35.71,Active
+PRD00413,Wanji Croissant 1500g,Bakery,Wanji,1950,1250,No,Yes,1.145,36.36,Active
+PRD00414,SuperDough Brown Bread 2000g,Bakery,SuperDough,3500,2350,No,No,0.744,32.78,Active
+PRD00415,HotLoaf Rolls Loaf 300g,Bakery,HotLoaf,5450,3400,No,No,0.745,37.17,Active
+PRD00416,Family Bakery Rolls Loaf 300g,Bakery,Family Bakery,2700,1650,No,No,1.248,38.79,Active
+PRD00417,DailyBread Cake 200g,Bakery,DailyBread,7100,4500,No,No,1.018,36.97,Active
+PRD00418,DailyBread Doughnut 300g,Bakery,DailyBread,5950,3650,No,Yes,1.313,38.99,Active
+PRD00419,SuperDough Rolls 400g,Bakery,SuperDough,1900,1350,No,Yes,1.216,29.88,Active
+PRD00420,Azam Rolls Loaf 350g,Bakery,Azam,1150,700,No,Yes,0.766,39.77,Active
+PRD00421,DailyBread Doughnut Loaf 2000g,Bakery,DailyBread,3900,2600,Yes,Yes,0.239,33.26,Active
+PRD00422,Wanji Rolls Loaf 1500g,Bakery,Wanji,7350,4900,No,No,1.201,33.08,Active
+PRD00423,Family Bakery Rolls 100g,Bakery,Family Bakery,6200,3600,No,Yes,0.896,41.65,Active
+PRD00424,Azam Croissant Loaf 350g,Bakery,Azam,4800,3250,No,Yes,1.165,32.78,Active
+PRD00425,DailyBread White Bread 250g,Bakery,DailyBread,4100,2650,No,No,0.791,35.74,Active
+PRD00426,SuperDough Buns Loaf 2000g,Bakery,SuperDough,4050,2800,No,No,0.965,31.22,Active
+PRD00427,Wanji Rolls Loaf 1500g (New),Bakery,Wanji,4200,2900,No,Yes,1.232,30.93,Active
+PRD00428,DailyBread Croissant 300g,Bakery,DailyBread,5150,3550,No,No,1.293,31.35,Active
+PRD00429,Family Bakery Buns Loaf 250g,Bakery,Family Bakery,5600,3550,No,Yes,1.278,36.25,Active
+PRD00430,Wanji Buns 750g,Bakery,Wanji,9900,5900,No,No,0.966,40.35,Active
+PRD00431,Azam Cake 1000g,Bakery,Azam,14200,8450,Yes,Yes,0.251,40.37,Active
+PRD00432,Wanji Rolls Loaf 330g,Bakery,Wanji,5950,3500,No,No,0.735,41.56,Active
+PRD00433,Azam Croissant 1500g (Premium),Bakery,Azam,5400,3650,No,Yes,0.781,32.6,Active
+PRD00434,HotLoaf Brown Bread 200g,Bakery,HotLoaf,3100,2100,No,Yes,0.74,32.23,Active
+PRD00435,SuperDough Cake Loaf 1500g,Bakery,SuperDough,2850,1900,No,No,0.918,33.53,Active
+PRD00436,Family Bakery Buns Loaf 200g,Bakery,Family Bakery,3900,2650,No,Yes,0.751,31.76,Active
+PRD00437,Family Bakery Rolls 350g,Bakery,Family Bakery,7100,4850,No,Yes,1.364,31.62,Active
+PRD00438,Bakhresa White Bread 2000g,Bakery,Bakhresa,3800,2650,No,Yes,0.815,30.55,Active
+PRD00439,HotLoaf Rolls Loaf 250g,Bakery,HotLoaf,7400,4700,No,Yes,1.139,36.19,Active
+PRD00440,Azam Brown Bread Loaf 2000g,Bakery,Azam,2100,1250,No,Yes,0.79,40.56,Active
+PRD00441,DailyBread White Bread Loaf 1000g,Bakery,DailyBread,4600,2950,No,No,1.059,35.85,Active
+PRD00442,Wanji Pastry 1500g,Bakery,Wanji,5500,3750,No,No,1.136,31.95,Active
+PRD00443,Bakhresa Cake Loaf 500g,Bakery,Bakhresa,1450,900,No,Yes,1.006,38.97,Active
+PRD00444,Wanji Buns Loaf 300g,Bakery,Wanji,1850,1300,No,No,0.895,30.54,Active
+PRD00445,Wanji Buns Loaf 200g,Bakery,Wanji,4350,2700,No,Yes,1.003,38.39,Active
+PRD00446,DailyBread Cake 750g,Bakery,DailyBread,3100,2150,No,Yes,0.909,30.95,Active
+PRD00447,DailyBread Cake Loaf 750g,Bakery,DailyBread,6450,3850,No,Yes,1.221,40.42,Active
+PRD00448,Azam White Bread Loaf 400g,Bakery,Azam,5700,3550,No,Yes,1.193,37.6,Active
+PRD00449,SuperDough Buns 200g,Bakery,SuperDough,3250,2300,No,No,1.103,29.92,Active
+PRD00450,Wanji White Bread Loaf 400g,Bakery,Wanji,2900,1700,No,No,1.03,41.35,Active
+PRD00451,SuperDough Doughnut Loaf 500g,Bakery,SuperDough,7300,4300,No,Yes,1.2,41.01,Active
+PRD00452,Bakhresa Croissant Loaf 1500g,Bakery,Bakhresa,4000,2650,No,Yes,1.102,33.28,Active
+PRD00453,Bakhresa Pastry Loaf 500g,Bakery,Bakhresa,9350,6200,No,Yes,0.895,33.78,Active
+PRD00454,Family Bakery Cake Loaf 1000g,Bakery,Family Bakery,7550,4800,No,No,1.001,36.53,Active
+PRD00455,Azam Pastry Loaf 300g,Bakery,Azam,5800,3700,No,No,1.041,36.43,Active
+PRD00456,SuperDough White Bread Loaf 2000g,Bakery,SuperDough,6950,4150,Yes,No,0.204,40.34,Active
+PRD00457,HotLoaf Brown Bread Loaf 350g,Bakery,HotLoaf,6600,4400,No,Yes,1.066,33.15,Active
+PRD00458,DailyBread White Bread Loaf 350g,Bakery,DailyBread,2500,1500,No,Yes,0.804,40.45,Active
+PRD00459,Wanji Brown Bread Loaf 1000g,Bakery,Wanji,2600,1600,No,Yes,0.778,39.02,Active
+PRD00460,Azam White Bread Loaf 100g,Bakery,Azam,3250,1950,No,No,1.241,39.76,Active
+PRD00461,Family Bakery White Bread Loaf 100g,Bakery,Family Bakery,4050,2700,No,No,1.16,33.48,Active
+PRD00462,Bakhresa White Bread 500g,Bakery,Bakhresa,2050,1350,No,No,0.738,34.87,Active
+PRD00463,Bakhresa Doughnut Loaf 200g,Bakery,Bakhresa,4600,2750,No,Yes,0.973,40.09,Active
+PRD00464,DailyBread Doughnut Loaf 1500g,Bakery,DailyBread,4600,2750,No,No,0.809,39.7,Active
+PRD00465,HotLoaf Croissant 330g,Bakery,HotLoaf,3850,2550,No,Yes,0.951,33.65,Active
+PRD00466,Wanji Croissant Loaf 500g,Bakery,Wanji,6700,4450,No,Yes,1.326,33.76,Active
+PRD00467,DailyBread Buns 1500g,Bakery,DailyBread,3950,2650,No,No,0.868,33.11,Active
+PRD00468,Azam Rolls Loaf 1500g,Bakery,Azam,4550,3200,No,No,0.754,29.89,Active
+PRD00469,SuperDough Brown Bread Loaf 200g,Bakery,SuperDough,6050,4100,No,No,0.74,31.85,Active
+PRD00470,Family Bakery Croissant Loaf 250g,Bakery,Family Bakery,3300,2100,No,No,1.053,36.51,Active
+PRD00471,Family Bakery Croissant 750g,Bakery,Family Bakery,4000,2650,No,Yes,0.993,33.76,Active
+PRD00472,HotLoaf Croissant Loaf 350g,Bakery,HotLoaf,7400,5200,No,Yes,1.254,30.05,Active
+PRD00473,Azam Cake 300g,Bakery,Azam,5050,3000,No,No,1.118,40.85,Active
+PRD00474,Bakhresa Croissant 2000g,Bakery,Bakhresa,3900,2500,No,Yes,1.025,35.88,Discontinued
+PRD00475,SuperDough Cake 750g,Bakery,SuperDough,7600,4950,No,Yes,1.284,34.63,Active
+PRD00476,HotLoaf Croissant 330g (Twin),Bakery,HotLoaf,8350,5200,No,No,1.188,37.67,Active
+PRD00477,Bakhresa Buns 1500g,Bakery,Bakhresa,4900,3300,No,Yes,0.737,33.14,Active
+PRD00478,Family Bakery Pastry 350g,Bakery,Family Bakery,5000,3150,No,Yes,0.839,36.89,Active
+PRD00479,Family Bakery Doughnut 250g,Bakery,Family Bakery,2100,1300,No,No,0.778,37.64,Active
+PRD00480,Wanji Croissant Loaf 750g,Bakery,Wanji,6300,3750,No,Yes,1.249,40.17,Active
+PRD00481,Wanji Buns 1000g,Bakery,Wanji,7150,4350,No,Yes,1.008,39.4,Active
+PRD00482,SuperDough Brown Bread Loaf 1000g,Bakery,SuperDough,6200,4250,No,Yes,1.177,31.39,Active
+PRD00483,Azam Doughnut 750g,Bakery,Azam,7000,4250,No,No,1.232,39.43,Active
+PRD00484,Family Bakery Doughnut Loaf 400g,Bakery,Family Bakery,5350,3400,No,No,1.185,36.69,Active
+PRD00485,SuperDough White Bread 500g,Bakery,SuperDough,6100,3600,No,Yes,1.156,40.7,Active
+PRD00486,DailyBread Brown Bread Loaf 1000g,Bakery,DailyBread,4250,2500,No,No,1.077,41.29,Active
+PRD00487,HotLoaf Doughnut 200g,Bakery,HotLoaf,7400,5200,Yes,Yes,0.187,29.84,Active
+PRD00488,Azam Cake Loaf 750g (Twin),Bakery,Azam,2650,1600,No,Yes,1.281,39.14,Active
+PRD00489,Wanji White Bread 100g,Bakery,Wanji,3100,2150,No,Yes,1.325,30.42,Active
+PRD00490,SuperDough Croissant 750g,Bakery,SuperDough,6000,3600,No,No,0.769,39.68,Active
+PRD00491,Wanji Buns Loaf 100g,Bakery,Wanji,6550,4350,No,No,1.011,33.81,Active
+PRD00492,SuperDough Doughnut 500g,Bakery,SuperDough,6250,3700,No,Yes,0.776,41.11,Active
+PRD00493,Bakhresa Brown Bread 250g,Bakery,Bakhresa,2150,1300,No,No,0.871,38.77,Active
+PRD00494,KukuPoA Beef 1000g,Meat,KukuPoA,15850,12850,No,No,1.098,19.0,Active
+PRD00495,FreshCut Mutton 2000g,Meat,FreshCut,5950,5000,No,No,1.158,15.68,Active
+PRD00496,PrimeBeef Steak Cut 200g,Meat,PrimeBeef,11550,9250,No,No,0.781,19.77,Active
+PRD00497,Mogul Beef 200g,Meat,Mogul,15500,12900,No,No,0.89,16.76,Active
+PRD00498,Mogul Beef Cut 250g,Meat,Mogul,24000,19800,No,Yes,0.937,17.5,Active
+PRD00499,Mogul Beef Cut 100g,Meat,Mogul,22200,16700,No,No,0.918,24.7,Active
+PRD00500,PorkPlace Mutton Cut 500g,Meat,PorkPlace,9000,7550,No,Yes,1.07,15.88,Active
+PRD00501,TanMeat Steak 300g,Meat,TanMeat,19450,15700,No,Yes,1.149,19.33,Discontinued
+PRD00502,KukuPoA Minced 1000g,Meat,KukuPoA,22700,17500,No,Yes,0.988,22.84,Discontinued
+PRD00503,PrimeBeef Steak 500g,Meat,PrimeBeef,6700,5100,No,Yes,0.88,23.83,Active
+PRD00504,ChickenHub Pork 750g,Meat,ChickenHub,19350,16250,No,No,1.118,16.04,Active
+PRD00505,Mogul Beef Cut 750g,Meat,Mogul,40200,32400,Yes,Yes,0.179,19.43,Active
+PRD00506,FreshCut Chicken Cut 500g,Meat,FreshCut,18050,13950,No,Yes,0.951,22.73,Active
+PRD00507,PorkPlace Mutton 500g,Meat,PorkPlace,28250,21450,Yes,Yes,0.16,24.07,Active
+PRD00508,PrimeBeef Mutton Cut 250g,Meat,PrimeBeef,15100,12600,No,No,0.835,16.52,Active
+PRD00509,Mogul Goat Cut 1000g,Meat,Mogul,21350,17950,No,Yes,0.892,15.92,Active
+PRD00510,PorkPlace Minced 330g,Meat,PorkPlace,41600,32800,Yes,No,0.157,21.12,Active
+PRD00511,PrimeBeef Sausage Cut 100g,Meat,PrimeBeef,11300,9550,No,No,1.205,15.3,Active
+PRD00512,KukuPoA Sausage Cut 2000g,Meat,KukuPoA,14000,10500,No,No,0.803,25.11,Active
+PRD00513,FreshCut Goat Cut 330g,Meat,FreshCut,19000,15650,No,Yes,0.755,17.74,Active
+PRD00514,ChickenHub Beef Cut 330g,Meat,ChickenHub,7250,5900,No,No,0.837,18.56,Active
+PRD00515,FreshCut Mutton 750g,Meat,FreshCut,24850,20400,No,Yes,0.93,17.83,Active
+PRD00516,KukuPoA Minced Cut 1000g,Meat,KukuPoA,17450,14800,No,No,1.008,15.31,Active
+PRD00517,KukuPoA Goat 750g,Meat,KukuPoA,9600,7750,No,Yes,0.984,19.26,Active
+PRD00518,PorkPlace Chicken Cut 1500g,Meat,PorkPlace,14650,11200,No,Yes,1.171,23.51,Active
+PRD00519,PorkPlace Goat Cut 500g,Meat,PorkPlace,8300,6300,No,Yes,0.688,24.02,Active
+PRD00520,PrimeBeef Sausage 750g,Meat,PrimeBeef,7450,5850,No,No,0.761,21.3,Active
+PRD00521,TanMeat Sausage Cut 2000g,Meat,TanMeat,29750,24900,Yes,No,0.147,16.23,Active
+PRD00522,TanMeat Sausage 400g,Meat,TanMeat,6350,5150,No,Yes,0.838,18.54,Active
+PRD00523,PorkPlace Chicken 350g,Meat,PorkPlace,19600,16300,No,Yes,1.053,16.74,Active
+PRD00524,Mogul Pork Cut 500g,Meat,Mogul,21200,17250,Yes,Yes,0.167,18.58,Active
+PRD00525,TanMeat Beef Cut 1500g,Meat,TanMeat,9800,7950,No,Yes,0.948,18.63,Active
+PRD00526,TanMeat Steak Cut 400g,Meat,TanMeat,12100,10000,No,Yes,1.066,17.25,Active
+PRD00527,PorkPlace Chicken 350g (Value),Meat,PorkPlace,14300,11650,No,Yes,0.925,18.7,Active
+PRD00528,ChickenHub Sausage 2000g,Meat,ChickenHub,9950,7800,No,Yes,0.937,21.63,Active
+PRD00529,ChickenHub Beef 350g,Meat,ChickenHub,15850,13000,No,No,0.742,17.96,Active
+PRD00530,PrimeBeef Goat Cut 750g,Meat,PrimeBeef,14950,12300,No,No,0.915,17.73,Active
+PRD00531,TanMeat Steak Cut 200g,Meat,TanMeat,11300,8700,No,Yes,0.924,22.8,Active
+PRD00532,FreshCut Steak 1500g,Meat,FreshCut,21500,16450,No,Yes,0.919,23.39,Active
+PRD00533,KukuPoA Pork Cut 330g,Meat,KukuPoA,26350,22200,No,Yes,1.151,15.8,Active
+PRD00534,TanMeat Beef Cut 330g,Meat,TanMeat,24550,18650,No,Yes,0.825,24.07,Active
+PRD00535,PorkPlace Mutton Cut 100g,Meat,PorkPlace,18100,14700,No,Yes,0.689,18.86,Active
+PRD00536,KukuPoA Goat Cut 330g,Meat,KukuPoA,57450,48600,Yes,No,0.329,15.42,Active
+PRD00537,ChickenHub Minced 330g,Meat,ChickenHub,18300,14800,No,Yes,1.019,19.12,Active
+PRD00538,Mogul Mutton 500g,Meat,Mogul,22800,18600,No,Yes,1.173,18.39,Active
+PRD00539,KukuPoA Minced Cut 350g,Meat,KukuPoA,24000,18850,No,Yes,0.791,21.51,Active
+PRD00540,Mogul Chicken Cut 200g,Meat,Mogul,8250,6400,No,No,0.898,22.25,Discontinued
+PRD00541,PrimeBeef Minced Cut 350g,Meat,PrimeBeef,9950,7800,No,No,0.926,21.62,Active
+PRD00542,KukuPoA Sausage Cut 300g,Meat,KukuPoA,20800,16950,No,No,0.772,18.53,Active
+PRD00543,FreshCut Mutton 300g,Meat,FreshCut,9850,7550,No,No,0.988,23.17,Active
+PRD00544,Mogul Steak 200g,Meat,Mogul,14150,10850,No,Yes,0.706,23.23,Active
+PRD00545,Mogul Minced Cut 2000g,Meat,Mogul,9000,7150,No,Yes,1.133,20.68,Active
+PRD00546,FreshCut Pork 400g,Meat,FreshCut,15800,13150,No,No,1.089,16.71,Active
+PRD00547,PorkPlace Minced Cut 1000g,Meat,PorkPlace,9500,7550,No,Yes,0.822,20.66,Active
+PRD00548,TanMeat Goat 250g,Meat,TanMeat,12450,10000,No,No,0.978,19.83,Active
+PRD00549,ChickenHub Mutton Cut 200g,Meat,ChickenHub,9200,7250,No,Yes,0.927,21.41,Active
+PRD00550,TanMeat Chicken 330g,Meat,TanMeat,12500,9700,No,Yes,1.106,22.41,Active
+PRD00551,ChickenHub Pork Cut 2000g,Meat,ChickenHub,14900,12100,No,Yes,1.035,18.71,Active
+PRD00552,PorkPlace Beef Cut 400g,Meat,PorkPlace,12650,10300,No,No,0.843,18.62,Active
+PRD00553,PrimeBeef Goat Cut 300g,Meat,PrimeBeef,22300,18500,No,Yes,0.904,17.12,Active
+PRD00554,KukuPoA Chicken Cut 200g,Meat,KukuPoA,10400,8650,No,Yes,1.174,16.65,Active
+PRD00555,PorkPlace Pork Cut 330g,Meat,PorkPlace,23300,18600,Yes,Yes,0.249,20.13,Active
+PRD00556,Mogul Sausage Cut 1500g,Meat,Mogul,11550,9200,No,No,1.132,20.28,Active
+PRD00557,PorkPlace Minced 1000g,Meat,PorkPlace,16900,12850,No,Yes,0.867,23.92,Active
+PRD00558,TanMeat Chicken Cut 300g,Meat,TanMeat,15400,12900,No,No,0.784,16.35,Active
+PRD00559,TanMeat Goat 330g,Meat,TanMeat,21850,18200,No,Yes,1.098,16.82,Active
+PRD00560,PrimeBeef Goat Cut 2000g,Meat,PrimeBeef,13350,10150,No,Yes,0.972,23.86,Active
+PRD00561,Mogul Goat 750g,Meat,Mogul,18450,14650,No,Yes,0.824,20.52,Active
+PRD00562,PorkPlace Goat Cut 1500g,Meat,PorkPlace,13200,11100,No,No,0.936,15.89,Active
+PRD00563,KukuPoA Sausage 500g,Meat,KukuPoA,17900,15150,No,No,0.788,15.48,Active
+PRD00564,PrimeBeef Mutton 300g,Meat,PrimeBeef,16450,12600,No,No,0.893,23.51,Active
+PRD00565,PrimeBeef Minced 2000g,Meat,PrimeBeef,40150,30500,Yes,No,0.225,23.99,Active
+PRD00566,Mogul Steak 1000g,Meat,Mogul,21950,16950,No,Yes,1.204,22.7,Active
+PRD00567,PrimeBeef Chicken 100g,Meat,PrimeBeef,12600,9700,No,Yes,0.995,22.91,Active
+PRD00568,TanMeat Sausage Cut 250g,Meat,TanMeat,20700,17500,No,No,1.23,15.52,Active
+PRD00569,TanMeat Pork Cut 1000g,Meat,TanMeat,13650,10850,No,No,0.867,20.46,Active
+PRD00570,PrimeBeef Sausage Cut 330g,Meat,PrimeBeef,26000,20200,No,Yes,1.019,22.27,Active
+PRD00571,FreshCut Pork Cut 250g,Meat,FreshCut,23000,19300,No,No,0.827,16.0,Active
+PRD00572,FreshCut Chicken Cut 1000g,Meat,FreshCut,17250,13550,Yes,Yes,0.321,21.48,Active
+PRD00573,PrimeBeef Steak Cut 250g,Meat,PrimeBeef,7050,5350,No,No,1.016,24.46,Active
+PRD00574,PrimeBeef Minced 400g,Meat,PrimeBeef,13650,10850,No,Yes,1.126,20.48,Active
+PRD00575,PrimeBeef Steak 300g,Meat,PrimeBeef,20900,16050,No,Yes,0.909,23.15,Active
+PRD00576,FreshCut Chicken Cut 300g,Meat,FreshCut,15800,12350,No,Yes,1.077,21.75,Active
+PRD00577,Mogul Minced 350g,Meat,Mogul,19150,15350,No,Yes,1.235,19.83,Active
+PRD00578,PrimeBeef Sausage Cut 500g,Meat,PrimeBeef,12150,9450,No,Yes,1.086,22.11,Active
+PRD00579,FreshCut Minced Cut 300g,Meat,FreshCut,6150,5100,No,No,0.842,17.13,Active
+PRD00580,PorkPlace Goat Cut 300g,Meat,PorkPlace,19950,16700,Yes,No,0.265,16.37,Active
+PRD00581,PrimeBeef Goat Cut 100g,Meat,PrimeBeef,35000,29050,Yes,No,0.289,17.04,Active
+PRD00582,TanMeat Chicken 350g,Meat,TanMeat,13200,11050,No,Yes,1.08,16.37,Active
+PRD00583,ChickenHub Minced Cut 750g,Meat,ChickenHub,14550,12200,No,No,1.009,16.24,Active
+PRD00584,Mogul Minced Cut 2000g (Plus),Meat,Mogul,21000,17050,No,Yes,0.709,18.73,Active
+PRD00585,KukuPoA Minced Cut 750g,Meat,KukuPoA,7100,5800,No,Yes,1.135,18.56,Active
+PRD00586,PrimeBeef Mutton Cut 400g,Meat,PrimeBeef,12500,10250,No,Yes,0.749,18.16,Active
+PRD00587,TanMeat Mutton 100g,Meat,TanMeat,9050,6950,No,Yes,0.721,23.05,Active
+PRD00588,FreshCut Chicken Cut 330g,Meat,FreshCut,10200,7900,No,Yes,1.091,22.5,Active
+PRD00589,TanMeat Goat 100g,Meat,TanMeat,19150,15200,No,Yes,1.087,20.74,Active
+PRD00590,KukuPoA Beef 750g,Meat,KukuPoA,13500,11300,No,No,0.935,16.43,Active
+PRD00591,PorkPlace Beef Cut 300g,Meat,PorkPlace,23100,18050,Yes,Yes,0.316,21.87,Active
+PRD00592,KukuPoA Mutton 350g,Meat,KukuPoA,19050,15200,Yes,No,0.235,20.11,Active
+PRD00593,ChickenHub Pork 200g,Meat,ChickenHub,12500,9450,No,Yes,1.205,24.51,Active
+PRD00594,FreshCut Minced Cut 500g,Meat,FreshCut,30600,25800,Yes,Yes,0.307,15.71,Active
+PRD00595,KukuPoA Mutton 350g (Twin),Meat,KukuPoA,7500,6250,No,No,0.726,16.61,Active
+PRD00596,FreshCut Beef Cut 330g,Meat,FreshCut,26950,21650,Yes,No,0.294,19.7,Active
+PRD00597,PrimeBeef Steak 500g (Premium),Meat,PrimeBeef,34600,27150,Yes,Yes,0.162,21.55,Active
+PRD00598,Mogul Goat Cut 1500g,Meat,Mogul,20800,17350,Yes,Yes,0.182,16.49,Active
+PRD00599,Mogul Steak Cut 100g,Meat,Mogul,16250,13750,No,No,1.03,15.51,Discontinued
+PRD00600,PorkPlace Minced Cut 330g,Meat,PorkPlace,11650,9150,No,No,1.205,21.4,Active
+PRD00601,TanMeat Pork 200g,Meat,TanMeat,21350,18000,No,Yes,0.72,15.76,Active
+PRD00602,Mogul Steak Cut 2000g,Meat,Mogul,13750,11050,No,No,1.213,19.81,Active
+PRD00603,PorkPlace Mutton 330g,Meat,PorkPlace,9850,7900,No,Yes,1.044,20.02,Discontinued
+PRD00604,ChickenHub Minced 2000g,Meat,ChickenHub,39850,30050,Yes,No,0.311,24.53,Active
+PRD00605,PrimeBeef Sausage Cut 500g (Max),Meat,PrimeBeef,19100,15450,No,Yes,0.853,19.17,Active
+PRD00606,PorkPlace Chicken 250g,Meat,PorkPlace,20250,15500,No,Yes,1.146,23.54,Discontinued
+PRD00607,KukuPoA Goat 200g,Meat,KukuPoA,7700,5900,No,No,0.745,23.48,Active
+PRD00608,PrimeBeef Beef Cut 330g,Meat,PrimeBeef,5300,4050,No,No,1.03,23.83,Active
+PRD00609,KukuPoA Chicken 2000g,Meat,KukuPoA,10050,7700,No,Yes,1.057,23.48,Active
+PRD00610,PrimeBeef Chicken 250g,Meat,PrimeBeef,13350,10250,No,No,1.088,23.14,Active
+PRD00611,PorkPlace Steak 330g,Meat,PorkPlace,25550,20600,No,No,0.927,19.33,Active
+PRD00612,TanMeat Pork 400g,Meat,TanMeat,12450,9600,No,Yes,1.09,22.96,Discontinued
+PRD00613,TanMeat Goat 250g (Max),Meat,TanMeat,53950,40400,Yes,Yes,0.282,25.11,Active
+PRD00614,KukuPoA Goat 750g (Single),Meat,KukuPoA,16250,12750,No,No,0.755,21.61,Active
+PRD00615,KukuPoA Pork Cut 200g,Meat,KukuPoA,26000,21900,No,Yes,0.833,15.75,Active
+PRD00616,PorkPlace Steak Cut 250g,Meat,PorkPlace,15750,11950,No,No,0.711,24.2,Active
+PRD00617,PrimeBeef Mutton 2000g,Meat,PrimeBeef,17600,13500,No,Yes,1.168,23.23,Active
+PRD00618,PrimeBeef Mutton 330g,Meat,PrimeBeef,17700,13350,No,No,0.67,24.66,Active
+PRD00619,TanMeat Chicken 500g,Meat,TanMeat,31750,24950,No,Yes,0.976,21.44,Active
+PRD00620,ChickenHub Minced 1000g,Meat,ChickenHub,7050,5450,No,Yes,0.786,22.4,Discontinued
+PRD00621,PorkPlace Beef Cut 200g,Meat,PorkPlace,16500,13750,No,Yes,1.164,16.61,Active
+PRD00622,KukuPoA Mutton Cut 2000g,Meat,KukuPoA,11200,9300,No,No,1.093,16.83,Active
+PRD00623,FreshCut Pork Cut 200g,Meat,FreshCut,17500,13350,No,No,0.906,23.77,Discontinued
+PRD00624,ChickenHub Minced Cut 350g,Meat,ChickenHub,13600,10700,No,No,0.918,21.32,Active
+PRD00625,PorkPlace Minced 750g,Meat,PorkPlace,8200,6600,No,Yes,1.003,19.56,Active
+PRD00626,KukuPoA Minced 1000g (New),Meat,KukuPoA,10650,8050,No,No,0.955,24.27,Active
+PRD00627,Mogul Chicken 250g,Meat,Mogul,15200,12050,No,Yes,1.007,20.81,Active
+PRD00628,ChickenHub Sausage Cut 250g,Meat,ChickenHub,24700,20350,No,Yes,0.775,17.52,Active
+PRD00629,ChickenHub Mutton 1500g,Meat,ChickenHub,16900,13350,No,No,1.096,21.04,Active
+PRD00630,PorkPlace Beef Cut 250g,Meat,PorkPlace,19000,14600,No,Yes,0.937,23.12,Active
+PRD00631,FreshCut Pork Cut 200g (Mini),Meat,FreshCut,7000,5550,No,Yes,0.871,20.97,Active
+PRD00632,FrostyBite Fish Fingers 2000g,Frozen Foods,FrostyBite,14650,10800,No,Yes,1.124,26.17,Active
+PRD00633,IceKing Mixed Veg 2000g,Frozen Foods,IceKing,4500,3250,No,No,0.794,28.07,Active
+PRD00634,FrostyBite Mixed Veg Pack 2000g,Frozen Foods,FrostyBite,15300,11450,No,No,1.064,25.25,Active
+PRD00635,ColdChain Chicken Nuggets 1000g,Frozen Foods,ColdChain,15100,12300,No,Yes,0.737,18.55,Active
+PRD00636,FrostyBite Fish Fingers Pack 500g,Frozen Foods,FrostyBite,10050,7600,No,Yes,0.739,24.58,Active
+PRD00637,Azam Fish Fingers 100g,Frozen Foods,Azam,5350,3850,No,No,1.039,27.87,Active
+PRD00638,ColdChain Sausage Rolls Pack 750g,Frozen Foods,ColdChain,9250,7050,Yes,No,0.161,23.69,Active
+PRD00639,IceKing Chips Pack 500g,Frozen Foods,IceKing,7500,5500,No,Yes,0.661,26.41,Active
+PRD00640,ColdChain Pizza 250g,Frozen Foods,ColdChain,10250,8000,No,Yes,0.761,21.97,Active
+PRD00641,Azam Chips 500g,Frozen Foods,Azam,8200,6150,No,Yes,1.023,24.83,Active
+PRD00642,PolarPack Chips 350g,Frozen Foods,PolarPack,10850,8400,No,Yes,0.833,22.59,Active
+PRD00643,Azam Chips 350g,Frozen Foods,Azam,3750,3000,No,Yes,0.798,19.41,Active
+PRD00644,Bakhresa Peas Pack 750g,Frozen Foods,Bakhresa,11550,8650,No,Yes,0.875,25.03,Active
+PRD00645,Azam Sausage Rolls Pack 350g,Frozen Foods,Azam,20500,16250,Yes,Yes,0.284,20.78,Active
+PRD00646,FrostyBite Peas Pack 200g,Frozen Foods,FrostyBite,13300,10450,No,No,1.111,21.27,Active
+PRD00647,Bakhresa Peas 1500g,Frozen Foods,Bakhresa,8200,6500,No,Yes,1.069,20.5,Active
+PRD00648,IceKing Fish Fingers Pack 300g,Frozen Foods,IceKing,11250,9100,No,No,1.077,19.08,Active
+PRD00649,ColdChain Fish Fingers Pack 200g,Frozen Foods,ColdChain,12950,10400,No,No,0.686,19.55,Active
+PRD00650,Azam Chips 1500g,Frozen Foods,Azam,9400,6950,Yes,No,0.169,25.81,Active
+PRD00651,FrostyBite Peas 500g,Frozen Foods,FrostyBite,17700,14250,No,No,1.017,19.61,Active
+PRD00652,Bakhresa Chips 100g,Frozen Foods,Bakhresa,20400,15200,No,Yes,0.674,25.52,Active
+PRD00653,PolarPack Chips 250g,Frozen Foods,PolarPack,12700,10250,No,Yes,1.022,19.36,Active
+PRD00654,PolarPack Pizza Pack 2000g,Frozen Foods,PolarPack,9250,7250,No,Yes,0.788,21.56,Active
+PRD00655,PolarPack Mixed Veg Pack 1000g,Frozen Foods,PolarPack,10550,7800,No,Yes,0.688,26.08,Active
+PRD00656,PolarPack Pizza Pack 750g,Frozen Foods,PolarPack,10850,8400,No,No,0.781,22.51,Active
+PRD00657,IceKing Chips 350g,Frozen Foods,IceKing,13500,10400,Yes,Yes,0.183,22.8,Active
+PRD00658,Azam Pizza 100g,Frozen Foods,Azam,29050,23050,Yes,No,0.171,20.6,Active
+PRD00659,PolarPack Peas Pack 300g,Frozen Foods,PolarPack,21200,17000,No,No,1.008,19.92,Active
+PRD00660,Azam Chicken Nuggets 400g,Frozen Foods,Azam,5450,4300,No,Yes,0.825,20.72,Active
+PRD00661,Bakhresa Mixed Veg 100g,Frozen Foods,Bakhresa,7150,5200,No,No,1.082,26.98,Active
+PRD00662,ColdChain Fish Fingers 100g,Frozen Foods,ColdChain,12900,9450,No,Yes,1.15,26.86,Active
+PRD00663,Bakhresa Sausage Rolls 350g,Frozen Foods,Bakhresa,24700,19150,Yes,No,0.219,22.42,Active
+PRD00664,IceKing Sausage Rolls Pack 750g,Frozen Foods,IceKing,13100,10600,No,No,1.02,19.2,Active
+PRD00665,ColdChain Mixed Veg 400g,Frozen Foods,ColdChain,11000,8900,No,Yes,0.677,19.0,Discontinued
+PRD00666,ColdChain Pizza Pack 330g,Frozen Foods,ColdChain,21350,15550,Yes,No,0.264,27.17,Active
+PRD00667,Azam Pizza Pack 100g,Frozen Foods,Azam,13400,10600,No,Yes,1.108,20.89,Active
+PRD00668,FrostyBite Sausage Rolls Pack 2000g,Frozen Foods,FrostyBite,8400,6300,No,Yes,0.959,24.82,Active
+PRD00669,FrostyBite Fish Fingers Pack 400g,Frozen Foods,FrostyBite,3900,2850,No,Yes,1.121,26.3,Active
+PRD00670,IceKing Sausage Rolls 300g,Frozen Foods,IceKing,4000,2900,No,Yes,0.687,27.3,Discontinued
+PRD00671,IceKing Pizza 750g,Frozen Foods,IceKing,9200,6850,No,No,0.819,25.3,Active
+PRD00672,Bakhresa Pizza 250g,Frozen Foods,Bakhresa,6050,4550,No,Yes,0.931,25.04,Active
+PRD00673,FrostyBite Mixed Veg Pack 200g,Frozen Foods,FrostyBite,14750,11050,No,Yes,1.162,25.23,Active
+PRD00674,Bakhresa Sausage Rolls 330g,Frozen Foods,Bakhresa,9450,7250,No,Yes,0.67,23.25,Active
+PRD00675,Bakhresa Chips 1000g,Frozen Foods,Bakhresa,11300,9150,No,Yes,1.052,19.07,Active
+PRD00676,Bakhresa Peas Pack 330g,Frozen Foods,Bakhresa,10350,8000,No,No,1.054,22.88,Active
+PRD00677,FrostyBite Chips Pack 350g,Frozen Foods,FrostyBite,11600,8400,No,Yes,0.653,27.6,Active
+PRD00678,Azam Chips 300g,Frozen Foods,Azam,13000,9600,No,Yes,1.147,26.01,Active
+PRD00679,Bakhresa Peas Pack 750g (Single),Frozen Foods,Bakhresa,10050,7200,No,Yes,1.023,28.36,Active
+PRD00680,IceKing Fish Fingers Pack 400g,Frozen Foods,IceKing,13650,9950,No,Yes,0.656,26.99,Active
+PRD00681,PolarPack Chips 250g (Single),Frozen Foods,PolarPack,15700,12000,No,No,1.161,23.61,Discontinued
+PRD00682,PolarPack Sausage Rolls Pack 200g,Frozen Foods,PolarPack,14700,11100,No,Yes,0.85,24.36,Active
+PRD00683,FrostyBite Fish Fingers 2000g (Twin),Frozen Foods,FrostyBite,4700,3550,No,No,0.958,24.07,Active
+PRD00684,FrostyBite Fish Fingers 1500g,Frozen Foods,FrostyBite,10600,8150,No,No,0.805,23.02,Active
+PRD00685,ColdChain Chips Pack 300g,Frozen Foods,ColdChain,4300,3250,No,No,0.921,24.28,Active
+PRD00686,Bakhresa Pizza 2000g,Frozen Foods,Bakhresa,17200,13450,No,Yes,1.025,21.76,Active
+PRD00687,IceKing Chips Pack 100g,Frozen Foods,IceKing,8200,5900,No,No,0.638,27.8,Active
+PRD00688,IceKing Fish Fingers 2000g,Frozen Foods,IceKing,5650,4600,No,Yes,1.025,18.78,Active
+PRD00689,PolarPack Peas Pack 200g,Frozen Foods,PolarPack,5600,4450,No,No,0.861,20.7,Active
+PRD00690,PolarPack Chicken Nuggets Pack 250g,Frozen Foods,PolarPack,12100,9500,No,No,0.703,21.5,Active
+PRD00691,Azam Sausage Rolls 500g,Frozen Foods,Azam,28300,21750,Yes,Yes,0.153,23.12,Active
+PRD00692,PolarPack Chicken Nuggets 500g,Frozen Foods,PolarPack,8400,6350,No,No,1.039,24.2,Active
+PRD00693,ColdChain Fish Fingers 350g,Frozen Foods,ColdChain,13250,10450,No,No,0.772,21.19,Active
+PRD00694,PolarPack Peas Pack 330g,Frozen Foods,PolarPack,16400,12600,Yes,No,0.155,23.25,Active
+PRD00695,Bakhresa Pizza 1500g,Frozen Foods,Bakhresa,10250,8050,Yes,Yes,0.273,21.33,Active
+PRD00696,FrostyBite Chicken Nuggets Pack 350g,Frozen Foods,FrostyBite,27450,20150,Yes,Yes,0.149,26.55,Active
+PRD00697,FrostyBite Pizza 750g,Frozen Foods,FrostyBite,10650,7800,No,Yes,0.827,26.98,Active
+PRD00698,Azam Chips 1000g,Frozen Foods,Azam,9750,7350,No,Yes,0.985,24.84,Active
+PRD00699,PolarPack Pizza Pack 2000g (New),Frozen Foods,PolarPack,9950,7150,No,No,0.651,28.18,Active
+PRD00700,FrostyBite Chicken Nuggets 2000g,Frozen Foods,FrostyBite,7850,5800,No,Yes,0.684,25.86,Active
+PRD00701,Bakhresa Chips 400g,Frozen Foods,Bakhresa,23200,17650,Yes,No,0.224,23.92,Active
+PRD00702,ColdChain Chicken Nuggets Pack 400g,Frozen Foods,ColdChain,5650,4450,No,No,0.97,21.33,Active
+PRD00703,PolarPack Peas 500g,Frozen Foods,PolarPack,8450,6300,No,No,0.727,25.69,Active
+PRD00704,FrostyBite Mixed Veg Pack 400g,Frozen Foods,FrostyBite,10450,8200,No,Yes,0.871,21.31,Active
+PRD00705,FrostyBite Sausage Rolls Pack 500g,Frozen Foods,FrostyBite,17050,13700,Yes,Yes,0.301,19.6,Active
+PRD00706,PolarPack Mixed Veg 250g,Frozen Foods,PolarPack,18450,14100,Yes,Yes,0.171,23.66,Active
+PRD00707,Azam Pizza 300g,Frozen Foods,Azam,9600,7700,No,Yes,0.651,19.67,Active
+PRD00708,IceKing Sausage Rolls 1500g,Frozen Foods,IceKing,9400,6750,No,No,0.645,28.17,Active
+PRD00709,Azam Peas 400g,Frozen Foods,Azam,9650,7600,No,No,0.936,21.1,Active
+PRD00710,Azam Fish Fingers Pack 400g,Frozen Foods,Azam,9850,7700,No,Yes,1.034,21.74,Active
+PRD00711,IceKing Fish Fingers Pack 2000g,Frozen Foods,IceKing,7350,5500,No,No,1.029,25.36,Active
+PRD00712,PolarPack Peas 250g,Frozen Foods,PolarPack,11300,8950,No,Yes,0.932,20.78,Active
+PRD00713,Azam Chips 350g (Single),Frozen Foods,Azam,8800,6750,No,Yes,1.135,23.51,Active
+PRD00714,Azam Fish Fingers Pack 1000g,Frozen Foods,Azam,7550,5600,No,Yes,0.946,25.78,Active
+PRD00715,Azam Sausage Rolls Pack 100g,Frozen Foods,Azam,23350,18850,Yes,Yes,0.247,19.18,Active
+PRD00716,Azam Chips 2000g,Frozen Foods,Azam,9150,6850,No,No,1.156,25.4,Active
+PRD00717,ColdChain Pizza 2000g,Frozen Foods,ColdChain,10300,7750,No,Yes,0.758,24.64,Active
+PRD00718,IceKing Chips 300g,Frozen Foods,IceKing,12450,10000,No,Yes,0.912,19.66,Active
+PRD00719,IceKing Chips 100g,Frozen Foods,IceKing,10500,8400,No,Yes,0.99,19.77,Active
+PRD00720,ColdChain Fish Fingers Pack 400g,Frozen Foods,ColdChain,23000,18000,Yes,Yes,0.225,21.66,Active
+PRD00721,PolarPack Pizza Pack 300g,Frozen Foods,PolarPack,7500,5800,No,No,1.036,22.89,Active
+PRD00722,IceKing Mixed Veg 350g,Frozen Foods,IceKing,10700,8050,No,No,0.939,24.79,Active
+PRD00723,ColdChain Peas Pack 250g,Frozen Foods,ColdChain,22650,17400,Yes,Yes,0.248,23.26,Active
+PRD00724,FrostyBite Pizza 1000g,Frozen Foods,FrostyBite,9600,7250,No,No,0.865,24.43,Active
+PRD00725,ColdChain Chips 300g,Frozen Foods,ColdChain,10300,8200,No,Yes,0.816,20.34,Active
+PRD00726,FrostyBite Fish Fingers Pack 330g,Frozen Foods,FrostyBite,13100,10200,No,No,0.891,22.08,Active
+PRD00727,FrostyBite Sausage Rolls 350g,Frozen Foods,FrostyBite,15400,11050,Yes,Yes,0.199,28.1,Active
+PRD00728,PolarPack Peas Pack 330g (Original),Frozen Foods,PolarPack,10900,8600,No,No,0.645,21.11,Active
+PRD00729,PolarPack Pizza Pack 350g,Frozen Foods,PolarPack,15450,11250,Yes,Yes,0.27,27.2,Active
+PRD00730,PolarPack Chicken Nuggets 300g,Frozen Foods,PolarPack,8300,6000,No,No,0.666,27.86,Active
+PRD00731,IceKing Chips 300g (Premium),Frozen Foods,IceKing,27300,21800,Yes,No,0.282,20.17,Active
+PRD00732,ColdChain Chicken Nuggets 100g,Frozen Foods,ColdChain,11050,8400,No,Yes,1.163,23.85,Active
+PRD00733,IceKing Fish Fingers Pack 1000g,Frozen Foods,IceKing,21250,15900,Yes,Yes,0.216,25.2,Active
+PRD00734,IceKing Peas 250g,Frozen Foods,IceKing,7450,5850,No,Yes,1.05,21.76,Active
+PRD00735,PolarPack Chicken Nuggets Pack 500g,Frozen Foods,PolarPack,10650,7950,No,No,0.903,25.31,Active
+PRD00736,PolarPack Chicken Nuggets 300g (Max),Frozen Foods,PolarPack,5500,4150,No,Yes,0.984,24.78,Active
+PRD00737,IceKing Chicken Nuggets Pack 250g,Frozen Foods,IceKing,6400,5000,No,Yes,0.932,22.19,Active
+PRD00738,PolarPack Fish Fingers Pack 250g,Frozen Foods,PolarPack,6050,4600,No,Yes,0.904,24.27,Active
+PRD00739,Azam Fish Fingers 2000g,Frozen Foods,Azam,11100,8450,No,No,1.01,23.79,Active
+PRD00740,FrostyBite Fish Fingers 350g,Frozen Foods,FrostyBite,17000,13300,No,No,0.873,21.82,Active
+PRD00741,IceKing Sausage Rolls Pack 500g,Frozen Foods,IceKing,11650,8900,No,Yes,1.044,23.42,Active
+PRD00742,ColdChain Peas Pack 500g,Frozen Foods,ColdChain,10400,8150,No,Yes,0.754,21.5,Active
+PRD00743,IceKing Chicken Nuggets 200g,Frozen Foods,IceKing,13900,10850,No,Yes,0.698,22.01,Active
+PRD00744,Bakhresa Sausage Rolls Pack 200g,Frozen Foods,Bakhresa,15950,11900,No,Yes,1.142,25.51,Active
+PRD00745,ColdChain Sausage Rolls 750g,Frozen Foods,ColdChain,10700,7900,No,Yes,0.634,25.96,Active
+PRD00746,Azam Pizza Pack 750g,Frozen Foods,Azam,14800,11700,No,No,0.915,21.1,Active
+PRD00747,Azam Chicken Nuggets 500g,Frozen Foods,Azam,10350,7650,No,Yes,0.842,26.27,Active
+PRD00748,ColdChain Fish Fingers 250g,Frozen Foods,ColdChain,9150,7050,No,No,1.059,22.96,Active
+PRD00749,PolarPack Fish Fingers Pack 2000g,Frozen Foods,PolarPack,9200,7400,No,Yes,0.714,19.65,Active
+PRD00750,ColdChain Mixed Veg Pack 200g,Frozen Foods,ColdChain,4400,3350,No,No,0.686,24.1,Active
+PRD00751,PolarPack Chicken Nuggets Pack 250g (New),Frozen Foods,PolarPack,6500,4900,No,No,0.791,24.87,Active
+PRD00752,FrostyBite Mixed Veg Pack 1500g,Frozen Foods,FrostyBite,15150,11200,No,Yes,1.007,26.15,Active
+PRD00753,ColdChain Chicken Nuggets 2000g,Frozen Foods,ColdChain,15300,12200,No,Yes,0.723,20.15,Active
+PRD00754,ColdChain Pizza 300g,Frozen Foods,ColdChain,11750,8850,No,No,1.045,24.52,Active
+PRD00755,Bakhresa Sausage Rolls Pack 200g (New),Frozen Foods,Bakhresa,4600,3650,No,No,0.904,20.98,Active
+PRD00756,ColdChain Chicken Nuggets Pack 400g (Plus),Frozen Foods,ColdChain,18700,13600,No,Yes,1.09,27.26,Active
+PRD00757,ColdChain Mixed Veg Pack 750g,Frozen Foods,ColdChain,8250,6500,No,Yes,0.779,21.29,Active
+PRD00758,FrostyBite Mixed Veg Pack 350g,Frozen Foods,FrostyBite,9600,7250,No,Yes,0.638,24.31,Active
+PRD00759,ColdChain Sausage Rolls Pack 1500g,Frozen Foods,ColdChain,21200,15350,No,Yes,0.739,27.54,Active
+PRD00760,IceKing Sausage Rolls 1500g (Plus),Frozen Foods,IceKing,11750,9550,No,Yes,0.875,18.69,Active
+PRD00761,Bakhresa Pizza 500g,Frozen Foods,Bakhresa,9550,7250,No,Yes,0.779,24.34,Active
+PRD00762,Azam Mixed Veg 1500g,Frozen Foods,Azam,9600,7800,No,No,0.945,18.7,Active
+PRD00763,Omo Dish Soap 250ml,Household,Omo,3500,2650,No,Yes,0.669,24.61,Active
+PRD00764,Dettol Bleach 100ml,Household,Dettol,18550,13450,No,Yes,1.029,27.48,Active
+PRD00765,Colgate Air Freshener 250ml,Household,Colgate,13100,8850,No,No,0.917,32.56,Active
+PRD00766,Harpic Toilet Cleaner Bottle 500ml,Household,Harpic,11000,8400,No,Yes,0.766,23.82,Active
+PRD00767,Colgate Bleach 750g,Household,Colgate,4400,2900,No,Yes,0.903,34.29,Active
+PRD00768,Colgate Soap Bottle 1000ml,Household,Colgate,10350,7950,No,Yes,1.088,23.25,Active
+PRD00769,Omo Soap Bottle 400ml,Household,Omo,11250,8050,No,Yes,0.645,28.56,Active
+PRD00770,Dettol Air Freshener 1000ml,Household,Dettol,5500,3950,No,Yes,1.085,28.63,Active
+PRD00771,JIK Air Freshener 750ml,Household,JIK,14950,10400,No,Yes,0.995,30.6,Active
+PRD00772,Sunlight Air Freshener 1000g,Household,Sunlight,6750,4450,No,Yes,0.939,34.39,Active
+PRD00773,Sunlight Soap 350g,Household,Sunlight,11100,7300,No,No,0.73,34.19,Active
+PRD00774,Dettol Detergent Bottle 400ml,Household,Dettol,14550,10950,No,Yes,0.974,24.58,Active
+PRD00775,Colgate Toilet Cleaner 100ml,Household,Colgate,13900,9550,No,Yes,1.025,31.27,Active
+PRD00776,JIK Soap 350g,Household,JIK,7000,5300,No,Yes,0.685,24.32,Active
+PRD00777,Protex Soap Bottle 250ml,Household,Protex,32550,21300,Yes,No,0.146,34.56,Active
+PRD00778,Sunlight Floor Cleaner Bottle 2000ml,Household,Sunlight,9800,6900,No,Yes,1.0,29.73,Active
+PRD00779,Harpic Floor Cleaner 330ml,Household,Harpic,6500,4650,No,Yes,1.032,28.71,Active
+PRD00780,Sunlight Air Freshener 250g,Household,Sunlight,12900,9850,No,Yes,0.632,23.61,Active
+PRD00781,Unilever Dish Soap Bottle 100ml,Household,Unilever,5450,4200,No,Yes,0.887,22.51,Active
+PRD00782,Dettol Floor Cleaner 330g,Household,Dettol,13750,10250,No,No,0.598,25.35,Active
+PRD00783,Dettol Dish Soap Bottle 100ml,Household,Dettol,16800,12850,No,Yes,0.636,23.64,Active
+PRD00784,Domestos Dish Soap 300ml,Household,Domestos,9000,6300,No,Yes,0.705,29.73,Active
+PRD00785,Protex Toilet Cleaner Bottle 100ml,Household,Protex,7150,4750,No,No,1.073,33.43,Active
+PRD00786,Colgate Soap 300g,Household,Colgate,18300,11900,No,No,0.945,35.07,Active
+PRD00787,Domestos Bleach 100g,Household,Domestos,12750,9750,No,Yes,0.845,23.51,Active
+PRD00788,Domestos Dish Soap Bottle 1000ml,Household,Domestos,13300,10150,No,No,0.9,23.57,Active
+PRD00789,Colgate Soap 330g,Household,Colgate,16950,11450,No,No,0.622,32.43,Discontinued
+PRD00790,Harpic Dish Soap 1500ml,Household,Harpic,10550,7200,No,Yes,0.814,31.87,Active
+PRD00791,Unilever Toilet Cleaner 200ml,Household,Unilever,7900,5200,No,No,0.879,34.11,Active
+PRD00792,Harpic Dish Soap 1000g,Household,Harpic,13650,9050,No,Yes,0.89,33.59,Active
+PRD00793,Harpic Air Freshener 300g,Household,Harpic,21550,15900,No,Yes,0.777,26.1,Active
+PRD00794,Unilever Soap 1000ml,Household,Unilever,9700,7500,No,No,0.82,22.8,Active
+PRD00795,Unilever Bleach 1500ml,Household,Unilever,4750,3450,No,Yes,1.095,27.49,Active
+PRD00796,JIK Air Freshener Bottle 400ml,Household,JIK,5850,4050,No,Yes,0.702,31.13,Active
+PRD00797,PZ Cussons Air Freshener 350ml,Household,PZ Cussons,12650,9800,No,Yes,0.788,22.55,Active
+PRD00798,Protex Soap Bottle 100ml,Household,Protex,7850,5100,No,Yes,0.676,35.08,Discontinued
+PRD00799,Domestos Soap 400ml,Household,Domestos,7700,4950,No,No,0.984,35.45,Active
+PRD00800,Dettol Soap 300g,Household,Dettol,11600,8500,No,Yes,1.0,26.69,Active
+PRD00801,Unilever Bleach Bottle 200ml,Household,Unilever,13300,10100,No,Yes,0.79,23.97,Active
+PRD00802,Protex Toilet Cleaner 500ml,Household,Protex,14200,10900,No,Yes,0.888,23.11,Active
+PRD00803,Colgate Bleach Bottle 250ml,Household,Colgate,20200,15300,No,Yes,0.832,24.37,Active
+PRD00804,Unilever Floor Cleaner 500g,Household,Unilever,35400,26300,Yes,Yes,0.143,25.77,Active
+PRD00805,Omo Floor Cleaner 1500ml,Household,Omo,4050,2800,No,No,0.74,31.31,Active
+PRD00806,Colgate Floor Cleaner 1500ml,Household,Colgate,18350,13150,No,Yes,0.659,28.47,Active
+PRD00807,Harpic Floor Cleaner 250ml,Household,Harpic,4250,2950,No,No,0.998,31.09,Active
+PRD00808,Colgate Dish Soap Bottle 2000ml,Household,Colgate,13050,9400,No,Yes,0.749,28.06,Active
+PRD00809,PZ Cussons Detergent Bottle 1500ml,Household,PZ Cussons,6850,4750,No,Yes,1.07,30.49,Active
+PRD00810,Dettol Soap 300ml,Household,Dettol,8150,5950,No,No,0.888,27.29,Active
+PRD00811,Domestos Air Freshener 1500ml,Household,Domestos,9750,6400,No,Yes,0.979,34.23,Active
+PRD00812,JIK Toilet Cleaner 100ml,Household,JIK,22800,15900,No,Yes,1.074,30.36,Active
+PRD00813,JIK Detergent Bottle 250ml,Household,JIK,19500,14350,No,No,0.884,26.5,Active
+PRD00814,Omo Air Freshener Bottle 100ml,Household,Omo,9750,7300,No,Yes,1.079,25.13,Active
+PRD00815,Protex Air Freshener Bottle 100ml,Household,Protex,10050,7050,No,Yes,0.92,29.61,Active
+PRD00816,JIK Air Freshener 2000ml,Household,JIK,10350,7600,No,Yes,0.942,26.47,Active
+PRD00817,Unilever Toilet Cleaner 100ml,Household,Unilever,8400,5800,No,Yes,1.055,31.04,Active
+PRD00818,Protex Bleach Bottle 200ml,Household,Protex,9000,6900,No,Yes,0.993,23.06,Active
+PRD00819,Omo Dish Soap 350g,Household,Omo,26750,19750,Yes,Yes,0.2,26.08,Active
+PRD00820,Colgate Soap Bottle 750ml,Household,Colgate,6850,4800,No,Yes,0.967,30.27,Active
+PRD00821,PZ Cussons Air Freshener 1500g,Household,PZ Cussons,12350,8500,No,Yes,0.703,31.37,Active
+PRD00822,Unilever Air Freshener 2000g,Household,Unilever,13350,9200,No,Yes,1.086,31.19,Active
+PRD00823,Unilever Dish Soap 1000ml,Household,Unilever,12900,8800,No,No,0.798,31.72,Active
+PRD00824,Protex Toilet Cleaner 350ml,Household,Protex,23900,15900,No,No,0.666,33.51,Discontinued
+PRD00825,Dettol Detergent 100g,Household,Dettol,16750,12300,No,No,0.876,26.6,Active
+PRD00826,Dettol Bleach 100g,Household,Dettol,10600,7850,No,No,0.882,26.03,Active
+PRD00827,Colgate Air Freshener Bottle 330ml,Household,Colgate,8100,5550,Yes,No,0.132,31.44,Active
+PRD00828,JIK Bleach 330g,Household,JIK,8750,6650,No,Yes,0.659,23.81,Active
+PRD00829,Omo Bleach 2000g,Household,Omo,12500,9000,No,No,0.657,28.18,Active
+PRD00830,PZ Cussons Air Freshener 100ml,Household,PZ Cussons,6800,4450,No,Yes,0.706,34.28,Active
+PRD00831,Colgate Bleach 1500ml,Household,Colgate,4400,3100,No,No,1.013,29.85,Active
+PRD00832,Colgate Air Freshener Bottle 400ml,Household,Colgate,19350,14800,No,No,0.624,23.43,Active
+PRD00833,Domestos Air Freshener Bottle 200ml,Household,Domestos,35750,26550,Yes,Yes,0.281,25.71,Active
+PRD00834,PZ Cussons Soap 330g,Household,PZ Cussons,13250,9650,No,No,0.723,27.34,Active
+PRD00835,Domestos Soap Bottle 1000ml,Household,Domestos,9800,6300,No,Yes,0.784,35.62,Active
+PRD00836,JIK Dish Soap Bottle 200ml,Household,JIK,4200,3000,No,Yes,1.066,28.07,Active
+PRD00837,Omo Floor Cleaner 100ml,Household,Omo,8350,5500,No,Yes,0.918,33.92,Active
+PRD00838,JIK Detergent 350g,Household,JIK,9700,7150,No,Yes,0.889,26.51,Active
+PRD00839,Protex Air Freshener 350g,Household,Protex,11200,7850,No,No,1.041,29.73,Active
+PRD00840,PZ Cussons Toilet Cleaner Bottle 400ml,Household,PZ Cussons,6750,4650,No,No,0.824,30.83,Active
+PRD00841,Dettol Air Freshener 400g,Household,Dettol,10500,7100,No,Yes,0.648,32.6,Active
+PRD00842,Unilever Detergent Bottle 400ml,Household,Unilever,15600,11750,No,Yes,1.026,24.58,Active
+PRD00843,JIK Floor Cleaner Bottle 300ml,Household,JIK,20700,15250,No,Yes,1.057,26.43,Active
+PRD00844,Protex Dish Soap 250g,Household,Protex,17100,12050,No,Yes,0.607,29.43,Active
+PRD00845,PZ Cussons Floor Cleaner 200g,Household,PZ Cussons,36300,24050,Yes,No,0.186,33.75,Active
+PRD00846,Sunlight Bleach Bottle 1000ml,Household,Sunlight,5400,3500,No,Yes,0.823,34.99,Active
+PRD00847,Unilever Air Freshener 400ml,Household,Unilever,11600,7800,No,No,0.754,32.96,Active
+PRD00848,Harpic Detergent 350ml,Household,Harpic,9200,6250,No,No,0.96,32.31,Active
+PRD00849,Protex Bleach Bottle 500ml,Household,Protex,12600,8150,No,Yes,0.862,35.16,Discontinued
+PRD00850,PZ Cussons Detergent 300g,Household,PZ Cussons,17550,13150,No,No,0.772,25.04,Active
+PRD00851,Colgate Floor Cleaner 350g,Household,Colgate,10550,7800,No,No,1.102,26.22,Active
+PRD00852,Unilever Bleach 100ml,Household,Unilever,16050,10400,No,No,0.668,35.07,Active
+PRD00853,Unilever Air Freshener Bottle 250ml,Household,Unilever,14500,9350,No,Yes,0.945,35.5,Active
+PRD00854,Domestos Floor Cleaner 300ml,Household,Domestos,10200,6600,No,No,0.693,35.06,Active
+PRD00855,Omo Dish Soap 750g,Household,Omo,12950,9700,No,No,0.666,25.13,Active
+PRD00856,PZ Cussons Toilet Cleaner 100ml,Household,PZ Cussons,16050,11750,No,Yes,1.095,26.71,Active
+PRD00857,PZ Cussons Soap 300g,Household,PZ Cussons,2100,1400,No,No,0.79,33.73,Active
+PRD00858,Protex Detergent 100ml,Household,Protex,13450,8800,No,Yes,1.027,34.72,Active
+PRD00859,JIK Bleach 1500ml,Household,JIK,7000,5200,No,No,0.978,25.63,Active
+PRD00860,Unilever Bleach 400ml,Household,Unilever,6100,4000,No,Yes,0.741,34.32,Active
+PRD00861,Harpic Toilet Cleaner 250ml,Household,Harpic,17550,12300,No,Yes,1.047,29.9,Active
+PRD00862,Dettol Toilet Cleaner 500g,Household,Dettol,15800,11000,No,Yes,1.019,30.53,Active
+PRD00863,Protex Detergent Bottle 300ml,Household,Protex,10450,7300,No,Yes,0.811,30.17,Active
+PRD00864,JIK Dish Soap 200g,Household,JIK,18200,12200,No,Yes,1.007,32.97,Active
+PRD00865,Harpic Soap Bottle 350ml,Household,Harpic,51100,34850,Yes,Yes,0.292,31.78,Active
+PRD00866,PZ Cussons Toilet Cleaner Bottle 200ml,Household,PZ Cussons,10200,6600,No,Yes,0.762,35.41,Active
+PRD00867,Sunlight Soap 1500ml,Household,Sunlight,16900,12650,No,Yes,1.039,25.21,Active
+PRD00868,Colgate Floor Cleaner 250g,Household,Colgate,4650,3450,No,Yes,0.852,26.22,Active
+PRD00869,Domestos Toilet Cleaner 100g,Household,Domestos,7950,5350,No,Yes,1.087,32.46,Active
+PRD00870,Omo Toilet Cleaner Bottle 400ml,Household,Omo,14000,10650,No,Yes,0.608,23.81,Active
+PRD00871,Domestos Toilet Cleaner Bottle 100ml,Household,Domestos,14850,10600,No,Yes,0.774,28.62,Active
+PRD00872,Unilever Detergent 500g,Household,Unilever,11700,8600,No,No,0.948,26.63,Active
+PRD00873,Domestos Bleach 300ml,Household,Domestos,5250,3450,No,No,0.786,33.86,Active
+PRD00874,Omo Bleach Bottle 250ml,Household,Omo,11350,7550,No,No,0.696,33.67,Active
+PRD00875,Omo Floor Cleaner Bottle 250ml,Household,Omo,12000,7750,No,Yes,0.68,35.31,Active
+PRD00876,Harpic Toilet Cleaner 350g,Household,Harpic,9050,6050,No,No,1.03,33.02,Active
+PRD00877,Unilever Floor Cleaner 1000ml,Household,Unilever,8450,5700,No,Yes,0.837,32.57,Active
+PRD00878,Domestos Bleach 300g,Household,Domestos,8150,5950,No,Yes,1.065,27.13,Active
+PRD00879,Omo Soap 400ml,Household,Omo,11300,8700,No,No,1.065,23.23,Active
+PRD00880,Unilever Bleach 350g,Household,Unilever,10300,7700,No,Yes,0.692,25.11,Active
+PRD00881,Unilever Bleach 400ml (Single),Household,Unilever,25200,17700,Yes,Yes,0.286,29.85,Active
+PRD00882,Colgate Floor Cleaner 200ml,Household,Colgate,11700,8150,No,No,0.744,30.15,Discontinued
+PRD00883,Domestos Bleach 1000ml,Household,Domestos,4300,3200,No,Yes,0.682,25.01,Active
+PRD00884,Omo Bleach 1000g,Household,Omo,18750,14450,No,Yes,0.958,22.86,Active
+PRD00885,Omo Detergent 750g,Household,Omo,7650,5750,No,Yes,0.738,25.11,Active
+PRD00886,Colgate Soap Bar 400g,Personal Care,Colgate,13750,9900,No,Yes,0.944,28.07,Active
+PRD00887,Gillette Shampoo 400g,Personal Care,Gillette,4850,3550,No,Yes,0.817,26.72,Active
+PRD00888,Dettol Diapers Pack,Personal Care,Dettol,14650,10550,No,Yes,0.66,28.03,Active
+PRD00889,Old Spice Body Lotion 250g,Personal Care,Old Spice,6650,4100,No,Yes,0.565,38.05,Active
+PRD00890,Old Spice Deodorant 1000g,Personal Care,Old Spice,18650,11950,No,No,1.007,35.79,Active
+PRD00891,Pampers Deodorant 1000g,Personal Care,Pampers,7200,4600,No,No,0.903,35.89,Active
+PRD00892,Vaseline Shaving Foam 200g,Personal Care,Vaseline,10550,6550,No,Yes,0.892,37.99,Active
+PRD00893,Gillette Body Lotion 350g,Personal Care,Gillette,6500,3950,No,No,0.969,38.87,Active
+PRD00894,Nivea Diapers 200g,Personal Care,Nivea,10900,7900,No,Yes,0.644,27.34,Active
+PRD00895,Unilever Shampoo 350g,Personal Care,Unilever,12950,9300,No,Yes,0.573,28.02,Active
+PRD00896,Colgate Diapers 200ml,Personal Care,Colgate,14000,9800,Yes,No,0.231,29.96,Active
+PRD00897,Old Spice Soap Bar Pack,Personal Care,Old Spice,18500,12750,Yes,No,0.156,31.02,Active
+PRD00898,Gillette Soap Bar 200g,Personal Care,Gillette,18500,11450,No,Yes,0.622,38.04,Active
+PRD00899,Pampers Body Lotion 200g,Personal Care,Pampers,9800,6500,No,Yes,0.617,33.56,Active
+PRD00900,Colgate Body Lotion Pack,Personal Care,Colgate,11000,7500,No,No,0.738,32.01,Active
+PRD00901,Unilever Soap Bar 500g,Personal Care,Unilever,12750,9100,No,Yes,0.798,28.8,Active
+PRD00902,Dettol Deodorant Pack,Personal Care,Dettol,3950,2850,No,Yes,0.855,28.4,Active
+PRD00903,Pampers Shampoo 400g,Personal Care,Pampers,11600,7700,No,No,0.577,33.56,Active
+PRD00904,PZ Cussons Soap Bar Pack,Personal Care,PZ Cussons,9350,6550,Yes,No,0.169,29.98,Active
+PRD00905,PZ Cussons Shaving Foam 750ml,Personal Care,PZ Cussons,10750,7800,No,Yes,0.646,27.51,Active
+PRD00906,Vaseline Toothpaste 100g,Personal Care,Vaseline,15000,10200,No,Yes,0.709,31.91,Active
+PRD00907,Always Shaving Foam Pack,Personal Care,Always,14550,10350,No,No,1.003,28.73,Active
+PRD00908,Nivea Toothpaste 1000g,Personal Care,Nivea,26650,19650,Yes,No,0.199,26.21,Active
+PRD00909,Dettol Soap Bar Pack,Personal Care,Dettol,11600,8200,No,Yes,0.62,29.36,Active
+PRD00910,PZ Cussons Toothpaste Pack,Personal Care,PZ Cussons,12050,7500,No,Yes,0.891,37.79,Active
+PRD00911,Dettol Diapers 2000ml,Personal Care,Dettol,7450,4750,No,No,0.586,36.56,Active
+PRD00912,Vaseline Sanitary Pads 750g,Personal Care,Vaseline,11700,7250,No,Yes,0.785,38.15,Active
+PRD00913,Nivea Body Lotion 750ml,Personal Care,Nivea,8200,6050,No,Yes,0.892,26.51,Active
+PRD00914,PZ Cussons Sanitary Pads 330ml,Personal Care,PZ Cussons,10350,6500,Yes,Yes,0.28,37.11,Active
+PRD00915,Always Shaving Foam 350ml,Personal Care,Always,6100,3800,No,No,0.571,37.58,Active
+PRD00916,Pampers Shaving Foam Pack,Personal Care,Pampers,7700,4600,No,Yes,0.836,40.5,Active
+PRD00917,Colgate Shaving Foam 100g,Personal Care,Colgate,9100,6400,No,No,0.977,29.83,Active
+PRD00918,Pampers Toothpaste 500g,Personal Care,Pampers,3000,1900,No,Yes,0.977,37.29,Active
+PRD00919,Vaseline Sanitary Pads 1000g,Personal Care,Vaseline,10700,6600,No,Yes,0.972,38.48,Active
+PRD00920,Gillette Shampoo 330g,Personal Care,Gillette,10100,6200,No,No,0.711,38.74,Active
+PRD00921,Old Spice Sanitary Pads Pack,Personal Care,Old Spice,10300,6600,No,No,1.014,36.1,Active
+PRD00922,Always Shampoo Pack,Personal Care,Always,9850,7300,No,Yes,0.612,26.09,Active
+PRD00923,Colgate Shaving Foam 2000ml,Personal Care,Colgate,9250,6350,No,No,0.623,31.43,Active
+PRD00924,Gillette Diapers 350ml,Personal Care,Gillette,5950,3550,No,Yes,0.725,39.92,Active
+PRD00925,Old Spice Body Lotion 2000g,Personal Care,Old Spice,8350,6100,No,Yes,0.772,27.19,Active
+PRD00926,Nivea Toothpaste 400ml,Personal Care,Nivea,13250,9700,No,Yes,0.621,26.66,Active
+PRD00927,Nivea Body Lotion Pack,Personal Care,Nivea,6600,4300,No,Yes,0.969,34.81,Active
+PRD00928,Nivea Soap Bar 1000ml,Personal Care,Nivea,11850,8800,No,Yes,0.653,25.79,Active
+PRD00929,Gillette Shaving Foam Pack,Personal Care,Gillette,17000,11700,No,Yes,0.681,31.1,Active
+PRD00930,PZ Cussons Soap Bar Pack (Family),Personal Care,PZ Cussons,12600,8250,No,Yes,0.864,34.72,Active
+PRD00931,Unilever Diapers 1000ml,Personal Care,Unilever,4400,3000,No,Yes,0.89,31.3,Active
+PRD00932,Unilever Shaving Foam Pack,Personal Care,Unilever,14550,9850,No,Yes,0.786,32.41,Active
+PRD00933,PZ Cussons Body Lotion 250g,Personal Care,PZ Cussons,21100,13050,Yes,No,0.251,38.25,Active
+PRD00934,Vaseline Body Lotion 350ml,Personal Care,Vaseline,12300,8650,No,Yes,0.588,29.58,Active
+PRD00935,Vaseline Diapers Pack,Personal Care,Vaseline,4250,2900,No,No,0.797,32.01,Active
+PRD00936,Always Shampoo Pack (Premium),Personal Care,Always,6250,4200,No,No,0.957,32.63,Active
+PRD00937,Vaseline Shampoo 500ml,Personal Care,Vaseline,11350,7350,No,No,0.575,35.13,Active
+PRD00938,Unilever Diapers Pack,Personal Care,Unilever,10100,6400,No,Yes,0.63,36.55,Active
+PRD00939,Pampers Shampoo 250g,Personal Care,Pampers,5750,4050,No,Yes,0.683,29.7,Active
+PRD00940,Pampers Shaving Foam Pack (Mini),Personal Care,Pampers,10600,6300,No,Yes,0.762,40.39,Active
+PRD00941,Old Spice Toothpaste 100g,Personal Care,Old Spice,9350,5650,No,Yes,1.007,39.53,Active
+PRD00942,Always Body Lotion 500g,Personal Care,Always,2650,1800,No,Yes,0.697,32.65,Active
+PRD00943,Nivea Shampoo Pack,Personal Care,Nivea,15400,10150,No,No,1.012,34.23,Active
+PRD00944,Always Deodorant 1500ml,Personal Care,Always,19000,12150,No,Yes,1.028,35.93,Active
+PRD00945,Gillette Toothpaste Pack,Personal Care,Gillette,11300,7550,No,No,0.784,33.31,Active
+PRD00946,Old Spice Sanitary Pads Pack (Value),Personal Care,Old Spice,7700,4550,No,Yes,0.577,40.69,Active
+PRD00947,Old Spice Toothpaste 300g,Personal Care,Old Spice,14050,8700,No,No,0.822,37.95,Active
+PRD00948,Dettol Toothpaste 100g,Personal Care,Dettol,5850,3850,No,Yes,0.924,34.36,Active
+PRD00949,Colgate Diapers Pack,Personal Care,Colgate,14000,9300,No,Yes,0.817,33.47,Active
+PRD00950,Colgate Shampoo 350g,Personal Care,Colgate,5300,3600,No,Yes,0.732,32.14,Active
+PRD00951,Pampers Body Lotion 250g,Personal Care,Pampers,6200,4150,No,Yes,0.792,32.85,Active
+PRD00952,Dettol Deodorant Pack (New),Personal Care,Dettol,8450,5000,No,Yes,0.599,40.76,Active
+PRD00953,Dettol Shaving Foam 750ml,Personal Care,Dettol,12600,8750,No,Yes,0.597,30.71,Active
+PRD00954,PZ Cussons Shaving Foam 350ml,Personal Care,PZ Cussons,14750,8750,No,Yes,0.807,40.78,Active
+PRD00955,Unilever Deodorant 1500ml,Personal Care,Unilever,9400,6400,No,Yes,0.846,32.06,Active
+PRD00956,Always Sanitary Pads 400g,Personal Care,Always,11250,7350,No,Yes,0.936,34.71,Active
+PRD00957,Gillette Body Lotion 1000ml,Personal Care,Gillette,9150,6450,No,Yes,0.829,29.76,Active
+PRD00958,Nivea Body Lotion Pack (Plus),Personal Care,Nivea,8500,5500,No,No,0.905,35.17,Active
+PRD00959,Unilever Shaving Foam Pack (Original),Personal Care,Unilever,8350,5700,No,Yes,0.688,32.0,Active
+PRD00960,Pampers Soap Bar 200ml,Personal Care,Pampers,12900,8600,No,No,1.011,33.22,Active
+PRD00961,Unilever Sanitary Pads 2000ml,Personal Care,Unilever,6500,4500,No,Yes,0.979,30.73,Active
+PRD00962,PZ Cussons Sanitary Pads 300g,Personal Care,PZ Cussons,4850,3350,No,Yes,0.741,30.61,Active
+PRD00963,Old Spice Sanitary Pads 750g,Personal Care,Old Spice,3550,2450,No,No,0.649,31.04,Active
+PRD00964,Unilever Shaving Foam Pack (New),Personal Care,Unilever,7650,5150,No,Yes,0.826,32.7,Active
+PRD00965,Vaseline Toothpaste 400ml,Personal Care,Vaseline,14350,8800,No,Yes,0.896,38.7,Active
+PRD00966,Colgate Deodorant 2000g,Personal Care,Colgate,36800,26300,Yes,Yes,0.145,28.55,Active
+PRD00967,PZ Cussons Shaving Foam 100g,Personal Care,PZ Cussons,13750,8100,No,Yes,0.747,41.01,Active
+PRD00968,Dettol Diapers Pack (Value),Personal Care,Dettol,2800,1800,No,No,0.998,35.72,Active
+PRD00969,PZ Cussons Diapers 1000ml,Personal Care,PZ Cussons,26300,17300,Yes,Yes,0.248,34.18,Active
+PRD00970,Pampers Deodorant Pack,Personal Care,Pampers,22300,15250,Yes,Yes,0.164,31.62,Active
+PRD00971,Old Spice Diapers 200ml,Personal Care,Old Spice,13550,8100,No,No,0.957,40.08,Active
+PRD00972,Pampers Body Lotion Pack,Personal Care,Pampers,18950,11150,No,Yes,0.597,41.04,Active
+PRD00973,Nivea Sanitary Pads 2000ml,Personal Care,Nivea,13400,8100,Yes,Yes,0.246,39.72,Active
+PRD00974,Dettol Soap Bar 300g,Personal Care,Dettol,18200,12350,No,No,0.766,32.03,Active
+PRD00975,Always Toothpaste 330g,Personal Care,Always,6950,4700,No,Yes,0.736,32.31,Active
+PRD00976,Pampers Diapers Pack,Personal Care,Pampers,12150,7250,No,No,0.899,40.47,Active
+PRD00977,Gillette Diapers 100ml,Personal Care,Gillette,6500,3850,No,No,0.891,40.53,Active
+PRD00978,Vaseline Sanitary Pads 1000ml,Personal Care,Vaseline,8950,6200,No,No,0.767,30.45,Active
+PRD00979,Pampers Deodorant 330g,Personal Care,Pampers,6650,4200,No,Yes,0.678,37.14,Active
+PRD00980,Pampers Diapers 2000ml,Personal Care,Pampers,6600,3950,No,Yes,0.936,40.06,Active
+PRD00981,Gillette Diapers 100ml (Single),Personal Care,Gillette,13050,8400,No,Yes,0.71,35.45,Active
+PRD00982,PZ Cussons Body Lotion Pack,Personal Care,PZ Cussons,8150,5250,No,Yes,0.836,35.39,Active
+PRD00983,Old Spice Shampoo 750g,Personal Care,Old Spice,14600,9700,No,Yes,0.807,33.67,Active
+PRD00984,Gillette Sanitary Pads 2000g,Personal Care,Gillette,12350,8200,No,Yes,0.575,33.45,Active
+PRD00985,Old Spice Toothpaste 500ml,Personal Care,Old Spice,5400,3550,No,No,0.574,34.49,Active
+PRD00986,Gillette Body Lotion Pack,Personal Care,Gillette,3900,2900,No,Yes,0.718,25.96,Active
+PRD00987,Old Spice Diapers 330ml,Personal Care,Old Spice,28300,16900,Yes,Yes,0.152,40.24,Active
+PRD00988,Gillette Deodorant Pack,Personal Care,Gillette,5400,3200,No,Yes,0.703,40.69,Active
+PRD00989,Dettol Sanitary Pads Pack,Personal Care,Dettol,9400,6950,No,No,0.983,26.15,Active
+PRD00990,Colgate Body Lotion 300ml,Personal Care,Colgate,10350,6400,No,Yes,0.789,38.34,Active
+PRD00991,Always Shaving Foam 100g,Personal Care,Always,12350,7400,No,No,0.816,40.11,Active
+PRD00992,Vaseline Shampoo 1500ml,Personal Care,Vaseline,7850,5000,No,Yes,0.932,36.45,Active
+PRD00993,PZ Cussons Shampoo Pack,Personal Care,PZ Cussons,15350,9250,Yes,No,0.14,39.74,Active
+PRD00994,PZ Cussons Sanitary Pads Pack,Personal Care,PZ Cussons,7700,4700,No,No,0.707,38.94,Active
+PRD00995,Unilever Diapers 250g,Personal Care,Unilever,5500,3850,No,Yes,0.851,30.23,Active
+PRD00996,Dettol Deodorant 300g,Personal Care,Dettol,10050,6200,No,No,1.036,38.38,Active
+PRD00997,Always Sanitary Pads 250ml,Personal Care,Always,4950,3450,No,Yes,0.661,29.87,Active
+PRD00998,Colgate Shaving Foam Pack,Personal Care,Colgate,8800,5300,No,Yes,0.775,39.76,Active
+PRD00999,Dettol Diapers 250g,Personal Care,Dettol,12300,7450,No,No,0.982,39.51,Active
+PRD01000,Vaseline Sanitary Pads Pack,Personal Care,Vaseline,7350,5050,No,Yes,0.786,31.55,Active
+PRD01001,Gillette Body Lotion Pack (Plus),Personal Care,Gillette,11300,6850,No,No,0.913,39.47,Active
+PRD01002,Pringles Cookies Pack 100g,Snacks,Pringles,15950,11100,Yes,No,0.312,30.5,Active
+PRD01003,Pringles Chips Pack 400g,Snacks,Pringles,2000,1450,No,Yes,1.289,28.19,Active
+PRD01004,Mars Chocolate 2000g,Snacks,Mars,6950,4800,No,No,1.186,31.18,Active
+PRD01005,Mars Chocolate 350g,Snacks,Mars,4100,3000,No,Yes,1.202,27.04,Active
+PRD01006,KitKat Pretzels Pack 750g,Snacks,KitKat,6500,4350,No,Yes,1.059,33.17,Active
+PRD01007,Azam Nuts Pack 330g,Snacks,Azam,9400,5900,No,Yes,0.985,37.47,Active
+PRD01008,Doritos Nuts 2000g,Snacks,Doritos,9850,6550,No,Yes,1.309,33.6,Active
+PRD01009,Azam Crisps Pack 500g,Snacks,Azam,4550,2950,No,No,1.458,35.4,Active
+PRD01010,Pringles Pretzels Pack 250g,Snacks,Pringles,7450,5400,No,No,1.346,27.35,Discontinued
+PRD01011,Doritos Pretzels Pack 500g,Snacks,Doritos,9300,6050,No,Yes,1.466,35.09,Active
+PRD01012,KitKat Chocolate Pack 100g,Snacks,KitKat,11200,7650,No,Yes,1.411,31.81,Active
+PRD01013,Pringles Nuts 350g,Snacks,Pringles,4700,3450,No,Yes,1.191,27.09,Active
+PRD01014,Lay's Nuts Pack 1000g,Snacks,Lay's,5250,3550,No,No,1.032,32.79,Active
+PRD01015,Bakhresa Crisps Pack 500g,Snacks,Bakhresa,4150,2550,No,No,1.164,38.88,Active
+PRD01016,Lay's Chips 500g,Snacks,Lay's,5200,3450,No,Yes,1.279,33.3,Active
+PRD01017,Simba Crisps Pack 250g,Snacks,Simba,4500,2800,No,No,1.437,37.89,Active
+PRD01018,Bakhresa Biscuits 1000g,Snacks,Bakhresa,2300,1550,No,Yes,1.288,33.03,Active
+PRD01019,Azam Chocolate Pack 300g,Snacks,Azam,7500,5050,No,Yes,1.198,32.55,Active
+PRD01020,Doritos Biscuits 500g,Snacks,Doritos,12850,8650,No,No,1.597,32.5,Active
+PRD01021,Simba Chips 330g,Snacks,Simba,7900,4800,No,No,1.641,39.4,Active
+PRD01022,Pringles Popcorn 1000g,Snacks,Pringles,7050,4300,Yes,No,0.204,38.7,Active
+PRD01023,Azam Chocolate 500g,Snacks,Azam,12050,7700,No,No,1.643,35.96,Active
+PRD01024,KitKat Nuts 500g,Snacks,KitKat,6050,4250,No,Yes,1.438,29.82,Active
+PRD01025,KitKat Pretzels 100g,Snacks,KitKat,9800,5950,No,Yes,1.533,39.2,Active
+PRD01026,Azam Crisps Pack 2000g,Snacks,Azam,8850,5350,No,Yes,1.68,39.4,Active
+PRD01027,Simba Popcorn Pack 400g,Snacks,Simba,9950,6000,No,Yes,1.679,39.85,Active
+PRD01028,Bakhresa Chocolate Pack 750g,Snacks,Bakhresa,10050,6800,No,Yes,1.025,32.31,Active
+PRD01029,KitKat Pretzels 330g,Snacks,KitKat,5150,3100,No,Yes,1.271,39.42,Active
+PRD01030,Pringles Popcorn Pack 500g,Snacks,Pringles,7850,5300,No,No,1.341,32.18,Discontinued
+PRD01031,Doritos Popcorn 100g,Snacks,Doritos,5550,3950,No,Yes,1.382,29.14,Active
+PRD01032,Pringles Cookies Pack 400g,Snacks,Pringles,10400,7300,No,No,0.918,29.66,Active
+PRD01033,Bakhresa Popcorn 2000g,Snacks,Bakhresa,3450,2200,No,Yes,1.276,35.94,Active
+PRD01034,KitKat Nuts 750g,Snacks,KitKat,8950,6100,No,Yes,1.234,31.59,Active
+PRD01035,Pringles Crisps 750g,Snacks,Pringles,10000,7150,No,No,1.103,28.53,Active
+PRD01036,Pringles Biscuits Pack 350g,Snacks,Pringles,13100,7950,No,No,1.097,39.43,Active
+PRD01037,Bakhresa Biscuits 350g,Snacks,Bakhresa,6150,4400,No,Yes,1.111,28.24,Active
+PRD01038,Oreo Cookies 250g,Snacks,Oreo,12050,8250,No,Yes,1.309,31.71,Active
+PRD01039,Cadbury Nuts Pack 300g,Snacks,Cadbury,7300,4650,No,No,1.0,36.61,Active
+PRD01040,Simba Biscuits Pack 200g,Snacks,Simba,3850,2800,No,Yes,1.596,27.18,Active
+PRD01041,KitKat Cookies Pack 200g,Snacks,KitKat,4850,3500,No,Yes,1.416,27.88,Active
+PRD01042,Pringles Cookies 100g,Snacks,Pringles,3950,2450,No,Yes,1.67,37.44,Active
+PRD01043,Lay's Chocolate 400g,Snacks,Lay's,2150,1300,No,No,1.19,38.76,Discontinued
+PRD01044,Azam Crisps 300g,Snacks,Azam,5100,3050,No,No,0.959,39.77,Active
+PRD01045,Azam Chocolate 750g,Snacks,Azam,2350,1600,No,No,1.63,31.63,Active
+PRD01046,Azam Nuts 500g,Snacks,Azam,4350,2850,No,No,1.201,34.48,Active
+PRD01047,Oreo Pretzels Pack 330g,Snacks,Oreo,5550,3750,No,No,1.015,32.18,Active
+PRD01048,Lay's Biscuits 350g,Snacks,Lay's,4600,3300,No,No,1.615,27.98,Active
+PRD01049,Doritos Crisps 2000g,Snacks,Doritos,2800,1950,Yes,No,0.424,30.05,Active
+PRD01050,Azam Popcorn 100g,Snacks,Azam,6450,4050,No,Yes,1.361,37.13,Active
+PRD01051,Bakhresa Nuts 300g,Snacks,Bakhresa,8650,5350,No,Yes,1.133,38.16,Active
+PRD01052,Oreo Cookies Pack 750g,Snacks,Oreo,4800,3050,No,No,1.004,36.46,Active
+PRD01053,Azam Popcorn Pack 400g,Snacks,Azam,6050,3950,No,No,1.15,34.36,Active
+PRD01054,Bakhresa Cookies 750g,Snacks,Bakhresa,8250,5000,No,No,1.228,39.66,Active
+PRD01055,Doritos Pretzels Pack 400g,Snacks,Doritos,6600,4100,No,Yes,1.499,38.22,Active
+PRD01056,Cadbury Crisps 400g,Snacks,Cadbury,5800,3750,No,Yes,1.537,35.13,Active
+PRD01057,Lay's Crisps 100g,Snacks,Lay's,4150,2600,No,No,1.237,37.8,Active
+PRD01058,Bakhresa Chocolate 200g,Snacks,Bakhresa,6750,4700,No,Yes,1.49,30.06,Active
+PRD01059,Doritos Popcorn Pack 250g,Snacks,Doritos,2100,1550,No,Yes,1.126,27.17,Active
+PRD01060,Mars Biscuits 250g,Snacks,Mars,10900,7550,No,Yes,1.54,30.68,Active
+PRD01061,Doritos Chips 330g,Snacks,Doritos,2900,2050,No,Yes,1.033,28.6,Active
+PRD01062,Pringles Pretzels 330g,Snacks,Pringles,13250,9100,No,Yes,1.404,31.34,Active
+PRD01063,Simba Biscuits 250g,Snacks,Simba,3250,2000,No,Yes,1.501,39.0,Active
+PRD01064,KitKat Cookies 250g,Snacks,KitKat,2750,1950,No,Yes,1.491,28.37,Active
+PRD01065,Cadbury Popcorn Pack 1000g,Snacks,Cadbury,3950,2750,No,Yes,1.256,30.73,Active
+PRD01066,Lay's Popcorn Pack 100g,Snacks,Lay's,14600,10700,Yes,Yes,0.291,26.78,Active
+PRD01067,Azam Cookies 200g,Snacks,Azam,1700,1050,No,No,1.124,39.66,Active
+PRD01068,Doritos Pretzels 250g,Snacks,Doritos,5100,3500,No,No,0.96,31.56,Active
+PRD01069,Mars Cookies Pack 330g,Snacks,Mars,3450,2100,No,No,1.48,38.58,Active
+PRD01070,Bakhresa Cookies 250g,Snacks,Bakhresa,10000,6750,No,Yes,1.241,32.7,Active
+PRD01071,Simba Popcorn Pack 750g,Snacks,Simba,10350,7450,No,Yes,1.459,28.18,Active
+PRD01072,Bakhresa Nuts Pack 300g,Snacks,Bakhresa,3800,2750,No,Yes,1.007,27.03,Active
+PRD01073,Cadbury Chips 750g,Snacks,Cadbury,8600,5950,No,Yes,1.384,30.78,Active
+PRD01074,Mars Chocolate Pack 350g,Snacks,Mars,13250,9600,Yes,No,0.361,27.63,Active
+PRD01075,Bakhresa Pretzels Pack 750g,Snacks,Bakhresa,8900,6500,No,Yes,1.562,27.01,Active
+PRD01076,Simba Cookies Pack 300g,Snacks,Simba,4550,3250,No,Yes,0.916,28.56,Active
+PRD01077,Bakhresa Chips 250g,Snacks,Bakhresa,9250,5800,No,Yes,1.142,37.5,Active
+PRD01078,Bakhresa Biscuits 330g,Snacks,Bakhresa,5250,3200,No,Yes,0.997,39.17,Active
+PRD01079,Simba Chips 500g,Snacks,Simba,8050,4950,No,Yes,1.64,38.68,Active
+PRD01080,Mars Chips 250g,Snacks,Mars,3700,2250,No,Yes,1.255,38.99,Active
+PRD01081,Mars Pretzels 250g,Snacks,Mars,2600,1550,No,Yes,0.972,39.88,Active
+PRD01082,Azam Cookies 330g,Snacks,Azam,2650,1950,No,Yes,1.214,26.76,Active
+PRD01083,KitKat Popcorn Pack 2000g,Snacks,KitKat,6850,4350,No,Yes,0.961,36.69,Active
+PRD01084,Lay's Cookies Pack 250g,Snacks,Lay's,4900,3150,No,Yes,1.202,35.34,Active
+PRD01085,Mars Cookies Pack 1500g,Snacks,Mars,11300,7900,No,Yes,1.16,30.23,Active
+PRD01086,Mars Pretzels 1000g,Snacks,Mars,1200,850,No,No,1.404,27.28,Discontinued
+PRD01087,Bakhresa Nuts 1500g,Snacks,Bakhresa,11250,8000,No,No,1.649,28.78,Active
+PRD01088,Pringles Popcorn 750g,Snacks,Pringles,14850,9600,No,No,1.204,35.35,Active
+PRD01089,Mars Chocolate Pack 100g,Snacks,Mars,3650,2550,No,Yes,1.279,29.69,Active
+PRD01090,Cadbury Nuts 200g,Snacks,Cadbury,5700,3600,No,Yes,1.614,36.49,Active
+PRD01091,Oreo Biscuits 300g,Snacks,Oreo,2950,1900,No,Yes,1.448,35.57,Active
+PRD01092,Doritos Nuts Pack 1500g,Snacks,Doritos,10800,6850,No,Yes,1.573,36.41,Active
+PRD01093,Bakhresa Biscuits Pack 1500g,Snacks,Bakhresa,6000,4350,No,Yes,1.157,27.66,Active
+PRD01094,Lay's Chips 2000g,Snacks,Lay's,9700,6150,No,Yes,1.325,36.81,Active
+PRD01095,Oreo Nuts Pack 330g,Snacks,Oreo,3250,2150,No,Yes,1.479,34.41,Active
+PRD01096,Cadbury Biscuits 200g,Snacks,Cadbury,2900,2000,No,No,1.566,31.24,Active
+PRD01097,Mars Chocolate 400g,Snacks,Mars,5850,3600,No,Yes,1.105,38.48,Active
+PRD01098,Pringles Popcorn 500g,Snacks,Pringles,8900,5850,No,Yes,1.399,34.29,Active
+PRD01099,Azam Chocolate 250g,Snacks,Azam,8500,5200,No,No,1.221,38.59,Active
+PRD01100,KitKat Chips Pack 1000g,Snacks,KitKat,18050,12900,Yes,Yes,0.432,28.43,Active
+PRD01101,Doritos Chips Pack 100g,Snacks,Doritos,7100,5000,No,No,1.078,29.28,Active
+PRD01102,KitKat Cookies 250g (Mini),Snacks,KitKat,10250,6700,No,Yes,1.08,34.54,Active
+PRD01103,Oreo Crisps 250g,Snacks,Oreo,7200,5050,No,Yes,1.13,30.14,Active
+PRD01104,KitKat Pretzels 1500g,Snacks,KitKat,4750,3200,No,No,1.61,32.85,Active
+PRD01105,Pringles Cookies Pack 100g (Plus),Snacks,Pringles,9400,5950,No,Yes,1.468,36.79,Active
+PRD01106,Azam Nuts Pack 350g,Snacks,Azam,9150,5800,No,No,1.441,36.53,Active
+PRD01107,Azam Nuts Pack 1000g,Snacks,Azam,10000,6500,No,Yes,1.591,34.75,Active
+PRD01108,Doritos Nuts 400g,Snacks,Doritos,9400,5800,No,Yes,1.325,38.21,Active
+PRD01109,KitKat Chocolate Pack 350g,Snacks,KitKat,1400,900,No,No,1.451,35.53,Active
+PRD01110,Doritos Cookies Pack 300g,Snacks,Doritos,3500,2450,No,No,1.669,29.69,Active
+PRD01111,Simba Pretzels Pack 2000g,Snacks,Simba,9600,6900,No,No,1.188,27.87,Active
+PRD01112,Oreo Pretzels Pack 1500g,Snacks,Oreo,9250,6150,No,Yes,1.196,33.59,Active
+PRD01113,Doritos Biscuits 400g,Snacks,Doritos,6350,4250,No,Yes,1.488,33.45,Discontinued
+PRD01114,Lay's Cookies Pack 300g,Snacks,Lay's,11750,7900,No,Yes,1.214,32.68,Active
+PRD01115,KitKat Chocolate 1000g,Snacks,KitKat,6300,3950,No,Yes,1.214,37.36,Active
+PRD01116,Lay's Pretzels Pack 250g,Snacks,Lay's,1800,1200,No,No,1.19,34.47,Active
+PRD01117,KitKat Chips Pack 500g,Snacks,KitKat,5050,3450,No,No,1.637,31.92,Active
+PRD01118,Pringles Chips 250g,Snacks,Pringles,3150,2100,No,Yes,1.461,33.3,Active
+PRD01119,Lay's Biscuits 200g,Snacks,Lay's,7700,4800,No,Yes,0.976,37.88,Active
+PRD01120,Simba Chips Pack 330g,Snacks,Simba,6450,4450,No,No,1.066,31.26,Active
+PRD01121,Oreo Chocolate 200g,Snacks,Oreo,9300,6800,No,No,0.912,26.75,Active
+PRD01122,Simba Chocolate Pack 350g,Snacks,Simba,10500,7600,No,No,0.948,27.51,Active
+PRD01123,Simba Popcorn 750g,Snacks,Simba,7750,4700,No,No,1.085,39.52,Active
+PRD01124,Lay's Pretzels 400g,Snacks,Lay's,7250,5150,No,Yes,1.107,28.83,Active
+PRD01125,Mars Pretzels 100g,Snacks,Mars,5100,3150,No,No,1.614,37.86,Active
+PRD01126,Bakhresa Pretzels 350g,Snacks,Bakhresa,11100,7000,No,Yes,1.161,37.07,Active
+PRD01127,Doritos Popcorn Pack 300g,Snacks,Doritos,7050,4450,No,Yes,1.415,36.61,Active
+PRD01128,Azam Nuts 200g,Snacks,Azam,12850,8100,No,Yes,1.3,36.82,Discontinued
+PRD01129,Oreo Chocolate 250g,Snacks,Oreo,10400,6350,No,Yes,1.504,38.91,Active
+PRD01130,Doritos Nuts Pack 100g,Snacks,Doritos,7850,5300,No,No,1.161,32.55,Active
+PRD01131,Simba Biscuits 1000g,Snacks,Simba,15850,10700,No,No,1.281,32.57,Discontinued
+PRD01132,Azam Chips 1000g,Snacks,Azam,7500,4550,No,Yes,1.435,39.07,Active
+PRD01133,Doritos Chocolate 100g,Snacks,Doritos,6050,4100,No,No,0.919,32.06,Active
+PRD01134,Pringles Chips Pack 400g (Original),Snacks,Pringles,2250,1550,No,No,1.524,31.81,Active
+PRD01135,Lay's Nuts 500g,Snacks,Lay's,8600,5750,No,Yes,1.606,33.4,Active
+PRD01136,Oreo Cookies 330g,Snacks,Oreo,8550,5150,No,Yes,1.229,39.58,Active
+PRD01137,Doritos Nuts 330g,Snacks,Doritos,9400,5950,No,No,1.391,36.95,Active
+PRD01138,Lay's Crisps Pack 300g,Snacks,Lay's,2050,1300,No,Yes,1.432,37.49,Active
+PRD01139,Lay's Popcorn Pack 250g,Snacks,Lay's,3250,2350,No,Yes,0.932,28.13,Active
+PRD01140,Lay's Chocolate Pack 400g,Snacks,Lay's,22500,14550,Yes,Yes,0.272,35.27,Active
+PRD01141,Cadbury Crisps Pack 750g,Snacks,Cadbury,6300,4000,No,No,1.128,36.23,Active
+PRD01142,Lay's Popcorn Pack 330g,Snacks,Lay's,11300,8100,No,Yes,1.411,28.3,Active
+PRD01143,Azam Crisps 300g (Family),Snacks,Azam,12100,7600,Yes,Yes,0.247,37.34,Active
+PRD01144,Mars Nuts 750g,Snacks,Mars,6200,3900,No,Yes,1.591,36.95,Active
+PRD01145,Lay's Biscuits Pack 200g,Snacks,Lay's,12000,8750,No,No,0.999,26.98,Active
+PRD01146,Lay's Pretzels Pack 500g,Snacks,Lay's,4250,2650,No,Yes,1.188,37.56,Active
+PRD01147,Simba Cookies 400g,Snacks,Simba,9600,6400,No,Yes,1.456,33.54,Active
+PRD01148,Azam Cookies 1000g,Snacks,Azam,6050,3900,No,No,1.545,35.86,Active
+PRD01149,Azam Popcorn Pack 300g,Snacks,Azam,6700,4150,No,Yes,1.481,37.95,Active
+PRD01150,Lay's Nuts Pack 100g,Snacks,Lay's,4700,3350,No,Yes,1.0,29.1,Active
+PRD01151,Oreo Crisps 500g,Snacks,Oreo,6700,4800,No,No,1.251,28.69,Active
+PRD01152,Oreo Popcorn Pack 400g,Snacks,Oreo,3350,2200,No,Yes,1.229,34.58,Active
+PRD01153,Lay's Crisps Pack 2000g,Snacks,Lay's,5450,3500,No,Yes,1.268,35.52,Active
+PRD01154,Azam Popcorn 400g,Snacks,Azam,7400,4500,No,Yes,1.315,39.22,Active
+PRD01155,Cadbury Pretzels 350g,Snacks,Cadbury,5050,3200,Yes,Yes,0.379,36.32,Active
+PRD01156,Azam Crisps Pack 250g,Snacks,Azam,9550,6650,No,Yes,1.425,30.53,Active
+PRD01157,Mars Crisps 1000g,Snacks,Mars,8100,5450,No,No,1.008,32.94,Active
+PRD01158,Simba Nuts Pack 250g,Snacks,Simba,2550,1600,No,No,1.637,37.81,Active
+PRD01159,Mars Chips Pack 1000g,Snacks,Mars,2750,1900,No,Yes,1.01,30.2,Active
+PRD01160,Lay's Nuts 100g,Snacks,Lay's,3650,2600,No,Yes,1.262,28.92,Active
+PRD01161,Lay's Crisps Pack 330g,Snacks,Lay's,7450,5350,No,No,0.936,28.43,Active
+PRD01162,Bakhresa Pretzels 2000g,Snacks,Bakhresa,11300,8150,No,No,1.446,27.9,Active
+PRD01163,Oreo Popcorn 330g,Snacks,Oreo,6600,4000,No,No,1.647,39.17,Active
+PRD01164,Simba Nuts 2000g,Snacks,Simba,3200,2250,No,No,1.51,29.32,Active
+PRD01165,Lay's Pretzels 750g,Snacks,Lay's,11200,7350,No,Yes,1.454,34.19,Active
+PRD01166,KitKat Cookies Pack 750g,Snacks,KitKat,5050,3050,No,Yes,1.104,39.19,Active
+PRD01167,Mars Chocolate Pack 750g,Snacks,Mars,13300,9350,No,Yes,1.306,29.81,Active
+PRD01168,Oreo Nuts 400g,Snacks,Oreo,12050,8250,No,Yes,0.93,31.48,Active
+PRD01169,Mars Popcorn Pack 100g,Snacks,Mars,5600,3800,No,No,1.348,31.93,Active
+PRD01170,Oreo Nuts Pack 350g,Snacks,Oreo,10850,6550,No,No,1.273,39.53,Active
+PRD01171,KitKat Pretzels 350g,Snacks,KitKat,2650,1750,No,Yes,1.066,34.67,Active
+PRD01172,Pringles Nuts 330g,Snacks,Pringles,6000,3850,No,Yes,1.432,35.59,Active
+PRD01173,Simba Pretzels 100g,Snacks,Simba,1850,1300,No,Yes,1.608,30.62,Active
+PRD01174,KitKat Chocolate Pack 250g,Snacks,KitKat,6800,5000,No,No,1.03,26.76,Active
+PRD01175,Lay's Cookies Pack 350g,Snacks,Lay's,2550,1750,No,Yes,0.92,30.85,Active
+PRD01176,KitKat Popcorn Pack 200g,Snacks,KitKat,4250,3100,No,No,0.964,26.78,Active
+PRD01177,Pringles Nuts Pack 350g,Snacks,Pringles,6950,4400,No,Yes,1.669,36.36,Active
+PRD01178,Oreo Chips 2000g,Snacks,Oreo,10900,7650,No,No,1.285,29.92,Active
+PRD01179,Mars Nuts 250g,Snacks,Mars,8000,5500,No,No,1.361,31.42,Active
+PRD01180,Pringles Chips Pack 330g,Snacks,Pringles,4800,3150,No,No,0.911,34.06,Active
+PRD01181,Azam Chips 400g,Snacks,Azam,8100,5450,No,No,1.109,32.78,Active
+PRD01182,Cadbury Crisps Pack 330g,Snacks,Cadbury,4850,3300,No,No,1.168,32.37,Active
+PRD01183,Lay's Biscuits 2000g,Snacks,Lay's,7900,5450,No,Yes,1.144,31.21,Active
+PRD01184,Cadbury Popcorn 1000g,Snacks,Cadbury,4800,3450,No,No,1.179,27.69,Active
+PRD01185,Simba Nuts Pack 100g,Snacks,Simba,3500,2150,No,Yes,1.067,38.18,Active
+PRD01186,Mars Crisps Pack 250g,Snacks,Mars,12100,8000,No,No,1.154,33.76,Active
+PRD01187,Pringles Biscuits Pack 300g,Snacks,Pringles,9600,6800,No,Yes,1.637,29.35,Active
+PRD01188,Cadbury Chocolate 100g,Snacks,Cadbury,9100,5500,No,Yes,1.222,39.34,Discontinued
+PRD01189,Azam Pretzels Pack 200g,Snacks,Azam,8550,5850,No,Yes,1.126,31.35,Active
+PRD01190,Pringles Cookies Pack 300g,Snacks,Pringles,2500,1800,No,Yes,0.979,27.0,Active
+PRD01191,FreshMart Apple Pack 200g,Fruits,FreshMart,2650,2050,No,No,1.111,23.42,Active
+PRD01192,MtwaraCitrus Banana Pack 300g,Fruits,MtwaraCitrus,14950,10350,Yes,No,0.33,30.75,Active
+PRD01193,SunRipe Watermelon Pack 200g,Fruits,SunRipe,4800,3500,No,Yes,0.789,26.82,Active
+PRD01194,MtwaraCitrus Apple 100g,Fruits,MtwaraCitrus,4250,3350,No,Yes,0.788,20.98,Active
+PRD01195,FreshMart Mango 400g,Fruits,FreshMart,9500,7600,No,No,0.935,20.12,Active
+PRD01196,TropiFruit Banana 300g,Fruits,TropiFruit,2950,2150,No,No,1.114,26.85,Active
+PRD01197,TropiFruit Pineapple 400g,Fruits,TropiFruit,2950,2250,No,Yes,0.701,24.18,Active
+PRD01198,FreshMart Papaya 400g,Fruits,FreshMart,5600,3850,No,Yes,1.258,31.32,Active
+PRD01199,FreshMart Watermelon 400g,Fruits,FreshMart,8150,5950,Yes,Yes,0.244,27.15,Active
+PRD01200,TropiFruit Avocado Pack 1000g,Fruits,TropiFruit,7000,5150,No,No,0.799,26.33,Active
+PRD01201,SunRipe Mango 100g,Fruits,SunRipe,5700,4150,No,Yes,1.121,27.58,Active
+PRD01202,LocalFarm Papaya 350g,Fruits,LocalFarm,5800,4200,No,Yes,0.824,27.2,Active
+PRD01203,MtwaraCitrus Watermelon Pack 200g,Fruits,MtwaraCitrus,7400,5500,No,Yes,0.798,25.71,Active
+PRD01204,TropiFruit Papaya Pack 400g,Fruits,TropiFruit,5500,3750,No,No,0.708,31.52,Active
+PRD01205,LocalFarm Banana Pack 250g,Fruits,LocalFarm,3750,2950,No,Yes,1.009,21.78,Active
+PRD01206,SunRipe Pineapple Pack 500g,Fruits,SunRipe,5550,3800,No,Yes,1.26,31.22,Active
+PRD01207,TropiFruit Mango Pack 1500g,Fruits,TropiFruit,7600,5600,No,Yes,0.7,26.04,Active
+PRD01208,LocalFarm Pineapple 750g,Fruits,LocalFarm,10550,7400,No,No,1.247,30.09,Active
+PRD01209,MtwaraCitrus Mango Pack 750g,Fruits,MtwaraCitrus,5050,3650,No,Yes,0.837,27.58,Active
+PRD01210,MtwaraCitrus Orange 200g,Fruits,MtwaraCitrus,4950,3750,No,Yes,0.999,24.47,Active
+PRD01211,TropiFruit Apple 250g,Fruits,TropiFruit,2950,2050,No,Yes,1.004,30.16,Active
+PRD01212,MtwaraCitrus Pineapple Pack 100g,Fruits,MtwaraCitrus,5800,4550,No,No,1.273,21.79,Active
+PRD01213,LocalFarm Apple Pack 500g,Fruits,LocalFarm,5100,3750,No,No,1.218,26.63,Active
+PRD01214,MtwaraCitrus Orange 1000g,Fruits,MtwaraCitrus,7450,5500,No,Yes,1.165,25.96,Active
+PRD01215,MtwaraCitrus Pineapple 330g,Fruits,MtwaraCitrus,4400,3350,No,Yes,1.177,23.55,Active
+PRD01216,TropiFruit Avocado 200g,Fruits,TropiFruit,3650,2650,No,Yes,0.785,28.02,Active
+PRD01217,FreshMart Banana Pack 1500g,Fruits,FreshMart,4350,3100,No,No,1.115,29.07,Active
+PRD01218,MtwaraCitrus Mango Pack 1500g,Fruits,MtwaraCitrus,6000,4550,No,Yes,1.207,24.56,Active
+PRD01219,FreshMart Banana Pack 2000g,Fruits,FreshMart,6000,4350,No,Yes,0.837,27.7,Active
+PRD01220,LocalFarm Apple Pack 300g,Fruits,LocalFarm,4950,3450,No,Yes,0.904,30.18,Active
+PRD01221,MtwaraCitrus Banana 200g,Fruits,MtwaraCitrus,7650,6100,Yes,No,0.263,20.18,Active
+PRD01222,MtwaraCitrus Watermelon Pack 100g,Fruits,MtwaraCitrus,5350,4200,No,Yes,1.157,21.4,Active
+PRD01223,SunRipe Orange Pack 500g,Fruits,SunRipe,2400,1850,No,No,0.723,23.29,Active
+PRD01224,FreshMart Pineapple 200g,Fruits,FreshMart,8000,5650,No,Yes,1.075,29.37,Active
+PRD01225,LocalFarm Papaya Pack 250g,Fruits,LocalFarm,4550,3350,No,No,0.88,26.32,Active
+PRD01226,TropiFruit Pineapple Pack 100g,Fruits,TropiFruit,5300,4050,No,No,1.291,23.41,Active
+PRD01227,MtwaraCitrus Watermelon 350g,Fruits,MtwaraCitrus,5550,3950,No,No,1.177,28.74,Active
+PRD01228,LocalFarm Mango Pack 330g,Fruits,LocalFarm,7100,5250,No,Yes,1.268,25.78,Active
+PRD01229,SunRipe Orange 250g,Fruits,SunRipe,5000,4000,No,No,0.946,20.01,Active
+PRD01230,LocalFarm Orange Pack 300g,Fruits,LocalFarm,5700,4550,No,Yes,0.854,20.18,Active
+PRD01231,FreshMart Mango Pack 200g,Fruits,FreshMart,1800,1250,No,No,1.142,29.62,Active
+PRD01232,MtwaraCitrus Avocado Pack 2000g,Fruits,MtwaraCitrus,5200,3900,No,Yes,0.716,24.95,Active
+PRD01233,FreshMart Mango Pack 330g,Fruits,FreshMart,5300,4000,No,Yes,1.276,24.92,Active
+PRD01234,TropiFruit Banana 330g,Fruits,TropiFruit,3500,2600,No,No,1.206,26.27,Active
+PRD01235,MtwaraCitrus Avocado Pack 500g,Fruits,MtwaraCitrus,4200,3250,No,No,0.894,22.74,Active
+PRD01236,SunRipe Orange 350g,Fruits,SunRipe,5700,4150,No,Yes,0.814,27.28,Active
+PRD01237,FreshMart Apple 100g,Fruits,FreshMart,7300,5150,No,No,1.16,29.36,Active
+PRD01238,FreshMart Banana Pack 1500g (Premium),Fruits,FreshMart,8500,6450,No,No,1.268,23.99,Active
+PRD01239,FreshMart Papaya 750g,Fruits,FreshMart,4800,3750,No,No,0.747,21.9,Active
+PRD01240,MtwaraCitrus Papaya 400g,Fruits,MtwaraCitrus,3800,2850,No,Yes,0.816,25.17,Active
+PRD01241,SunRipe Watermelon 1000g,Fruits,SunRipe,2700,2050,No,No,1.297,24.7,Active
+PRD01242,MtwaraCitrus Avocado Pack 200g,Fruits,MtwaraCitrus,5500,4300,No,No,0.954,21.74,Active
+PRD01243,TropiFruit Papaya Pack 400g (Max),Fruits,TropiFruit,6450,4700,No,No,0.998,27.27,Active
+PRD01244,FreshMart Avocado Pack 400g,Fruits,FreshMart,6950,5100,No,Yes,1.045,26.39,Active
+PRD01245,FreshMart Watermelon 300g,Fruits,FreshMart,12200,9750,Yes,Yes,0.196,20.13,Active
+PRD01246,LocalFarm Orange 250g,Fruits,LocalFarm,6400,4350,No,No,1.011,31.71,Active
+PRD01247,LocalFarm Orange Pack 500g,Fruits,LocalFarm,6850,4800,No,No,0.883,29.57,Active
+PRD01248,LocalFarm Apple 100g,Fruits,LocalFarm,7150,5350,No,Yes,0.802,25.08,Active
+PRD01249,FreshMart Papaya Pack 500g,Fruits,FreshMart,3900,2850,No,No,0.93,26.74,Active
+PRD01250,TropiFruit Avocado Pack 330g,Fruits,TropiFruit,4900,3850,No,No,1.006,21.77,Active
+PRD01251,TropiFruit Orange Pack 100g,Fruits,TropiFruit,2550,1850,No,Yes,0.797,28.41,Active
+PRD01252,SunRipe Pineapple 300g,Fruits,SunRipe,4500,3500,No,No,0.766,22.45,Active
+PRD01253,MtwaraCitrus Banana 1000g,Fruits,MtwaraCitrus,3850,2800,No,Yes,1.121,27.25,Active
+PRD01254,SunRipe Pineapple Pack 250g,Fruits,SunRipe,9900,6750,Yes,Yes,0.216,31.75,Active
+PRD01255,TropiFruit Banana 330g (Max),Fruits,TropiFruit,4400,3250,No,Yes,0.757,25.78,Active
+PRD01256,FreshMart Pineapple Pack 300g,Fruits,FreshMart,4600,3550,No,No,0.746,22.86,Active
+PRD01257,FreshMart Avocado Pack 200g,Fruits,FreshMart,5300,3950,No,Yes,1.16,25.13,Active
+PRD01258,MtwaraCitrus Mango Pack 300g,Fruits,MtwaraCitrus,2600,1850,No,No,0.941,29.05,Active
+PRD01259,SunRipe Pineapple 2000g,Fruits,SunRipe,5950,4050,No,No,0.894,31.66,Active
+PRD01260,MtwaraCitrus Banana Pack 2000g,Fruits,MtwaraCitrus,4650,3550,Yes,No,0.334,24.08,Active
+PRD01261,FreshMart Avocado 400g,Fruits,FreshMart,3350,2450,No,Yes,0.846,26.55,Active
+PRD01262,LocalFarm Mango Pack 1000g,Fruits,LocalFarm,2300,1800,No,Yes,1.03,21.15,Active
+PRD01263,FreshMart Avocado 330g,Fruits,FreshMart,6600,4650,No,No,1.147,29.59,Active
+PRD01264,TropiFruit Mango 200g,Fruits,TropiFruit,6700,5150,No,Yes,0.721,23.19,Active
+PRD01265,MtwaraCitrus Apple 1000g,Fruits,MtwaraCitrus,4550,3400,No,Yes,1.093,24.91,Discontinued
+PRD01266,FreshMart Apple Pack 500g,Fruits,FreshMart,5000,3650,No,Yes,1.232,27.13,Active
+PRD01267,SunRipe Watermelon 350g,Fruits,SunRipe,4000,2850,No,Yes,1.224,28.75,Discontinued
+PRD01268,LocalFarm Avocado 300g,Fruits,LocalFarm,4700,3450,No,No,0.844,26.29,Active
+PRD01269,TropiFruit Watermelon 400g,Fruits,TropiFruit,5600,4150,No,Yes,1.239,25.68,Active
+PRD01270,SunRipe Watermelon 1500g,Fruits,SunRipe,2000,1400,No,No,1.113,29.65,Active
+PRD01271,SunRipe Pineapple Pack 100g,Fruits,SunRipe,3500,2500,No,No,0.855,28.01,Active
+PRD01272,SunRipe Pineapple Pack 1000g,Fruits,SunRipe,3750,2850,No,Yes,1.194,24.59,Active
+PRD01273,LocalFarm Avocado Pack 750g,Fruits,LocalFarm,5500,4300,No,Yes,0.844,21.63,Active
+PRD01274,LocalFarm Apple Pack 100g,Fruits,LocalFarm,11150,8200,Yes,No,0.168,26.61,Discontinued
+PRD01275,TropiFruit Mango Pack 750g,Fruits,TropiFruit,5500,4250,No,Yes,0.966,23.02,Active
+PRD01276,LocalFarm Orange 200g,Fruits,LocalFarm,3100,2150,Yes,No,0.161,30.18,Active
+PRD01277,FreshMart Orange Pack 350g,Fruits,FreshMart,7750,6200,No,Yes,1.146,20.07,Active
+PRD01278,FreshMart Papaya 330g,Fruits,FreshMart,7350,5450,No,No,0.855,25.84,Active
+PRD01279,TropiFruit Mango 500g,Fruits,TropiFruit,9450,7200,No,No,0.923,23.65,Active
+PRD01280,FreshMart Watermelon 330g,Fruits,FreshMart,5650,4050,No,Yes,1.244,27.91,Active
+PRD01281,FreshMart Watermelon 500g,Fruits,FreshMart,5000,3500,No,Yes,1.167,29.88,Active
+PRD01282,FreshMart Papaya Pack 500g (New),Fruits,FreshMart,9550,6550,No,Yes,0.996,31.44,Active
+PRD01283,SunRipe Orange Pack 200g,Fruits,SunRipe,6900,4800,Yes,Yes,0.157,30.15,Active
+PRD01284,FreshMart Apple 1500g,Fruits,FreshMart,9250,6750,Yes,No,0.179,27.16,Active
+PRD01285,FreshMart Watermelon Pack 400g,Fruits,FreshMart,3300,2650,No,No,0.795,20.16,Discontinued
+PRD01286,SunRipe Watermelon 2000g,Fruits,SunRipe,11500,8800,Yes,Yes,0.287,23.48,Active
+PRD01287,MtwaraCitrus Apple 300g,Fruits,MtwaraCitrus,2250,1650,No,Yes,1.197,26.88,Active
+PRD01288,SunRipe Orange 250g (Family),Fruits,SunRipe,6650,4900,No,No,0.753,26.68,Active
+PRD01289,SunRipe Watermelon 2000g (Plus),Fruits,SunRipe,8250,6300,No,No,0.826,23.67,Active
+PRD01290,MtwaraCitrus Watermelon 350g (Twin),Fruits,MtwaraCitrus,3250,2300,No,No,1.245,29.44,Active
+PRD01291,SunRipe Banana 500g,Fruits,SunRipe,6800,4850,No,No,1.223,28.93,Active
+PRD01292,MtwaraCitrus Apple 2000g,Fruits,MtwaraCitrus,2400,1700,No,Yes,1.288,28.77,Active
+PRD01293,LocalFarm Papaya Pack 2000g,Fruits,LocalFarm,5950,4150,No,Yes,1.167,30.52,Active
+PRD01294,TropiFruit Orange 500g,Fruits,TropiFruit,5000,3750,No,Yes,1.006,25.45,Active
+PRD01295,LocalFarm Mango 200g,Fruits,LocalFarm,13000,10200,Yes,Yes,0.248,21.56,Active
+PRD01296,MtwaraCitrus Papaya 400g (Premium),Fruits,MtwaraCitrus,4300,3450,No,Yes,0.794,20.12,Active
+PRD01297,MtwaraCitrus Apple 200g,Fruits,MtwaraCitrus,4550,3200,No,Yes,0.885,29.5,Active
+PRD01298,SunRipe Watermelon Pack 400g,Fruits,SunRipe,7550,6000,No,No,0.988,20.41,Active
+PRD01299,FreshMart Apple 200g,Fruits,FreshMart,9450,7300,No,No,1.11,22.7,Active
+PRD01300,FreshMart Papaya Pack 1500g,Fruits,FreshMart,3350,2500,No,Yes,1.268,25.89,Active
+PRD01301,SunRipe Banana Pack 2000g,Fruits,SunRipe,3650,2600,No,No,1.152,29.37,Active
+PRD01302,MtwaraCitrus Papaya 1500g,Fruits,MtwaraCitrus,6000,4200,No,Yes,1.194,30.02,Active
+PRD01303,TropiFruit Papaya 400g,Fruits,TropiFruit,2350,1700,No,Yes,0.951,27.47,Active
+PRD01304,SunRipe Apple 350g,Fruits,SunRipe,6800,5200,No,Yes,1.128,23.79,Active
+PRD01305,FreshMart Papaya 350g,Fruits,FreshMart,3000,2400,No,No,0.731,20.34,Active
+PRD01306,FreshMart Mango 100g,Fruits,FreshMart,2600,1800,No,Yes,0.921,30.71,Active
+PRD01307,MtwaraCitrus Watermelon 400g,Fruits,MtwaraCitrus,7900,5500,No,Yes,0.732,30.61,Active
+PRD01308,LocalFarm Watermelon Pack 500g,Fruits,LocalFarm,5450,3800,No,Yes,1.256,30.67,Active
+PRD01309,SunRipe Pineapple 300g (Premium),Fruits,SunRipe,6350,4500,No,Yes,0.701,28.82,Active
+PRD01310,TropiFruit Banana 1000g,Fruits,TropiFruit,5550,4050,No,Yes,1.027,27.36,Active
+PRD01311,TropiFruit Pineapple Pack 250g,Fruits,TropiFruit,6900,5450,No,No,0.878,21.15,Active
+PRD01312,SunRipe Mango 1500g,Fruits,SunRipe,7000,5150,No,No,0.951,26.26,Active
+PRD01313,LocalFarm Orange 350g,Fruits,LocalFarm,5700,4500,No,No,0.707,21.33,Active
+PRD01314,FreshMart Orange 250g,Fruits,FreshMart,5300,4250,No,No,1.105,20.05,Active
+PRD01315,LocalFarm Papaya Pack 750g,Fruits,LocalFarm,6350,5000,No,Yes,0.881,21.43,Active
+PRD01316,SunRipe Banana Pack 100g,Fruits,SunRipe,5550,4100,No,Yes,0.788,26.22,Active
+PRD01317,MtwaraCitrus Papaya Pack 2000g,Fruits,MtwaraCitrus,9950,7950,No,Yes,0.733,20.01,Active
+PRD01318,TropiFruit Pineapple Pack 400g,Fruits,TropiFruit,5750,4450,No,Yes,0.963,22.55,Active
+PRD01319,LocalFarm Avocado Pack 350g,Fruits,LocalFarm,2550,1950,No,No,1.151,24.01,Active
+PRD01320,SunRipe Orange Pack 500g (Max),Fruits,SunRipe,5250,3850,Yes,Yes,0.162,26.27,Active
+PRD01321,MtwaraCitrus Watermelon Pack 250g,Fruits,MtwaraCitrus,1600,1150,No,No,1.258,29.36,Active
+PRD01322,LocalFarm Pineapple Pack 500g,Fruits,LocalFarm,5100,4050,No,No,0.872,21.01,Active
+PRD01323,TropiFruit Mango 400g,Fruits,TropiFruit,3750,2950,No,Yes,1.003,21.78,Active
+PRD01324,SunRipe Orange 200g,Fruits,SunRipe,6800,4700,No,No,0.963,30.95,Active
+PRD01325,TropiFruit Pineapple Pack 350g,Fruits,TropiFruit,8950,6750,Yes,Yes,0.194,24.56,Active
+PRD01326,FreshMart Banana Pack 750g,Fruits,FreshMart,15350,11650,Yes,Yes,0.214,24.01,Active
+PRD01327,LocalFarm Banana 100g,Fruits,LocalFarm,2100,1550,No,No,1.067,25.88,Active
+PRD01328,SunRipe Banana 1000g,Fruits,SunRipe,2550,1900,No,Yes,1.045,25.84,Active
+PRD01329,FreshMart Avocado 400g (Value),Fruits,FreshMart,12450,8550,Yes,Yes,0.334,31.43,Active
+PRD01330,TropiFruit Watermelon Pack 300g,Fruits,TropiFruit,3450,2400,No,Yes,1.214,30.6,Active
+PRD01331,FreshMart Watermelon Pack 2000g,Fruits,FreshMart,11200,7700,Yes,No,0.189,31.14,Active
+PRD01332,TropiFruit Banana Pack 750g,Fruits,TropiFruit,6050,4600,No,Yes,0.83,23.77,Active
+PRD01333,TropiFruit Watermelon 330g,Fruits,TropiFruit,5950,4500,No,No,1.1,24.12,Active
+PRD01334,MtwaraCitrus Watermelon Pack 400g,Fruits,MtwaraCitrus,8150,6050,No,Yes,1.224,25.46,Active
+PRD01335,FreshMart Pineapple Pack 350g,Fruits,FreshMart,5950,4350,No,No,1.057,27.21,Active
+PRD01336,GreenField Onion Bunch 100g,Vegetables,GreenField,5050,3850,No,Yes,1.305,23.99,Active
+PRD01337,FreshMart Okra Bunch 200g,Vegetables,FreshMart,1600,1250,No,Yes,1.241,22.0,Active
+PRD01338,ShambaFresh Okra 330g,Vegetables,ShambaFresh,2550,1750,No,No,0.98,30.51,Active
+PRD01339,ShambaFresh Tomato Bunch 500g,Vegetables,ShambaFresh,2700,1800,No,No,1.17,33.22,Active
+PRD01340,LocalFarm Spinach Bunch 500g,Vegetables,LocalFarm,2650,2050,No,Yes,1.411,22.39,Active
+PRD01341,Mbegani Okra 350g,Vegetables,Mbegani,2850,2200,No,Yes,1.366,22.52,Active
+PRD01342,ShambaFresh Okra 400g,Vegetables,ShambaFresh,2900,2250,No,No,0.969,22.36,Discontinued
+PRD01343,Mbegani Okra 400g,Vegetables,Mbegani,1650,1200,No,No,1.107,26.69,Active
+PRD01344,LocalFarm Capsicum Bunch 400g,Vegetables,LocalFarm,3050,2200,No,Yes,0.975,27.46,Active
+PRD01345,FreshMart Potato 400g,Vegetables,FreshMart,1850,1350,No,No,0.786,28.37,Active
+PRD01346,ShambaFresh Carrot 350g,Vegetables,ShambaFresh,2850,2050,No,No,1.384,28.16,Active
+PRD01347,FreshMart Tomato Bunch 330g,Vegetables,FreshMart,2450,1750,No,No,0.822,28.88,Active
+PRD01348,LocalFarm Potato 500g,Vegetables,LocalFarm,1600,1150,No,Yes,1.382,27.99,Active
+PRD01349,FreshMart Carrot Bunch 350g,Vegetables,FreshMart,1450,1050,No,No,1.426,27.12,Active
+PRD01350,LocalFarm Potato 1000g,Vegetables,LocalFarm,3000,2050,No,Yes,1.3,31.27,Active
+PRD01351,FreshMart Cabbage 400g,Vegetables,FreshMart,2700,1900,No,Yes,0.806,30.43,Active
+PRD01352,LocalFarm Okra Bunch 350g,Vegetables,LocalFarm,4900,3750,No,Yes,0.979,23.17,Active
+PRD01353,ShambaFresh Cabbage 400g,Vegetables,ShambaFresh,2300,1600,No,Yes,0.896,31.12,Active
+PRD01354,LocalFarm Carrot Bunch 500g,Vegetables,LocalFarm,3950,2900,No,No,1.044,26.58,Active
+PRD01355,GreenField Potato Bunch 2000g,Vegetables,GreenField,6050,4450,No,Yes,1.302,26.43,Discontinued
+PRD01356,Mbegani Cabbage Bunch 2000g,Vegetables,Mbegani,4250,3250,No,Yes,1.41,24.11,Active
+PRD01357,FreshMart Onion Bunch 200g,Vegetables,FreshMart,3350,2300,No,No,1.397,31.79,Active
+PRD01358,ShambaFresh Cabbage Bunch 100g,Vegetables,ShambaFresh,3250,2400,No,Yes,1.146,25.62,Active
+PRD01359,FreshMart Capsicum 350g,Vegetables,FreshMart,1300,900,No,Yes,0.851,32.63,Active
+PRD01360,LocalFarm Capsicum 330g,Vegetables,LocalFarm,1250,900,No,Yes,1.29,27.91,Active
+PRD01361,FreshMart Carrot Bunch 500g,Vegetables,FreshMart,3650,2550,Yes,No,0.277,30.36,Active
+PRD01362,LocalFarm Cabbage 2000g,Vegetables,LocalFarm,3150,2400,No,Yes,0.931,24.31,Active
+PRD01363,Mbegani Capsicum Bunch 300g,Vegetables,Mbegani,4750,3350,No,No,1.265,29.43,Active
+PRD01364,GreenField Carrot Bunch 330g,Vegetables,GreenField,10900,8250,Yes,No,0.332,24.48,Active
+PRD01365,GreenField Potato 350g,Vegetables,GreenField,3200,2150,No,Yes,0.964,32.03,Active
+PRD01366,ShambaFresh Okra 100g,Vegetables,ShambaFresh,4100,2750,Yes,Yes,0.241,33.16,Active
+PRD01367,ShambaFresh Tomato Bunch 200g,Vegetables,ShambaFresh,4400,3400,No,No,0.837,22.17,Active
+PRD01368,ShambaFresh Spinach 500g,Vegetables,ShambaFresh,4950,3750,No,No,1.287,24.66,Active
+PRD01369,ShambaFresh Spinach 400g,Vegetables,ShambaFresh,3850,2900,No,No,0.977,24.2,Active
+PRD01370,GreenField Okra 500g,Vegetables,GreenField,2850,2200,No,Yes,1.324,22.73,Active
+PRD01371,FreshMart Potato 300g,Vegetables,FreshMart,2600,1900,No,Yes,0.981,26.1,Active
+PRD01372,FreshMart Carrot 100g,Vegetables,FreshMart,5050,3900,No,Yes,1.036,23.27,Active
+PRD01373,GreenField Spinach Bunch 2000g,Vegetables,GreenField,1350,1000,No,Yes,1.167,27.53,Active
+PRD01374,ShambaFresh Cabbage Bunch 750g,Vegetables,ShambaFresh,4250,3000,No,Yes,0.841,29.01,Active
+PRD01375,GreenField Spinach 1000g,Vegetables,GreenField,5800,4050,No,Yes,0.988,30.29,Active
+PRD01376,GreenField Tomato 200g,Vegetables,GreenField,1950,1350,No,No,1.03,31.86,Active
+PRD01377,Mbegani Potato 750g,Vegetables,Mbegani,4900,3650,Yes,Yes,0.261,25.51,Active
+PRD01378,FreshMart Okra Bunch 400g,Vegetables,FreshMart,2750,1950,No,Yes,0.821,29.41,Active
+PRD01379,ShambaFresh Carrot Bunch 1000g,Vegetables,ShambaFresh,4100,3000,No,Yes,1.236,26.29,Active
+PRD01380,Mbegani Onion Bunch 200g,Vegetables,Mbegani,4450,3450,Yes,Yes,0.285,22.41,Active
+PRD01381,Mbegani Okra 500g,Vegetables,Mbegani,3500,2500,No,No,1.097,28.32,Active
+PRD01382,FreshMart Tomato 500g,Vegetables,FreshMart,1600,1150,No,No,1.247,28.71,Active
+PRD01383,GreenField Okra 350g,Vegetables,GreenField,2450,1900,No,Yes,0.845,21.78,Active
+PRD01384,FreshMart Tomato 100g,Vegetables,FreshMart,2500,1700,No,Yes,1.358,31.93,Active
+PRD01385,FreshMart Spinach 300g,Vegetables,FreshMart,2900,2000,No,Yes,1.343,31.04,Active
+PRD01386,ShambaFresh Okra Bunch 300g,Vegetables,ShambaFresh,2400,1650,No,No,1.164,30.99,Active
+PRD01387,FreshMart Carrot Bunch 750g,Vegetables,FreshMart,2650,1800,No,No,0.849,32.12,Active
+PRD01388,Mbegani Cabbage 1000g,Vegetables,Mbegani,3150,2450,No,Yes,1.089,21.69,Active
+PRD01389,FreshMart Okra Bunch 2000g,Vegetables,FreshMart,2400,1750,No,No,0.951,26.58,Active
+PRD01390,ShambaFresh Spinach 300g,Vegetables,ShambaFresh,3650,2850,No,Yes,1.372,22.48,Active
+PRD01391,Mbegani Tomato Bunch 2000g,Vegetables,Mbegani,4450,3150,No,Yes,1.188,28.9,Active
+PRD01392,LocalFarm Capsicum 1000g,Vegetables,LocalFarm,2300,1750,No,Yes,1.08,23.62,Active
+PRD01393,ShambaFresh Onion 350g,Vegetables,ShambaFresh,5450,3800,No,Yes,0.993,30.42,Active
+PRD01394,FreshMart Okra 1000g,Vegetables,FreshMart,4600,3250,Yes,Yes,0.263,29.27,Active
+PRD01395,Mbegani Tomato 200g,Vegetables,Mbegani,4050,3150,No,No,1.111,22.67,Active
+PRD01396,Mbegani Carrot Bunch 1000g,Vegetables,Mbegani,2750,2050,No,Yes,0.78,25.26,Active
+PRD01397,LocalFarm Spinach 250g,Vegetables,LocalFarm,2700,1900,No,Yes,0.813,30.05,Active
+PRD01398,LocalFarm Tomato 100g,Vegetables,LocalFarm,3600,2700,No,No,0.928,24.53,Active
+PRD01399,FreshMart Spinach 200g,Vegetables,FreshMart,5000,3700,No,Yes,1.36,26.3,Active
+PRD01400,GreenField Carrot Bunch 2000g,Vegetables,GreenField,1900,1250,No,No,0.964,33.37,Active
+PRD01401,ShambaFresh Capsicum 350g,Vegetables,ShambaFresh,2500,1750,No,No,1.016,30.82,Active
+PRD01402,FreshMart Okra 330g,Vegetables,FreshMart,4800,3650,Yes,No,0.252,23.84,Discontinued
+PRD01403,Mbegani Carrot Bunch 1500g,Vegetables,Mbegani,3750,2850,No,Yes,0.879,23.58,Active
+PRD01404,ShambaFresh Capsicum 300g,Vegetables,ShambaFresh,5600,4200,Yes,Yes,0.284,25.17,Active
+PRD01405,ShambaFresh Okra 1500g,Vegetables,ShambaFresh,4350,3300,Yes,No,0.343,23.93,Active
+PRD01406,ShambaFresh Carrot 1500g,Vegetables,ShambaFresh,3550,2700,No,Yes,0.813,23.59,Active
+PRD01407,Mbegani Capsicum 500g,Vegetables,Mbegani,4950,3250,No,Yes,0.773,34.41,Active
+PRD01408,GreenField Capsicum 350g,Vegetables,GreenField,2100,1500,No,No,0.861,27.43,Active
+PRD01409,GreenField Onion 750g,Vegetables,GreenField,4300,2950,No,Yes,1.227,31.1,Active
+PRD01410,ShambaFresh Okra Bunch 300g (Value),Vegetables,ShambaFresh,3300,2400,No,Yes,1.223,26.67,Active
+PRD01411,LocalFarm Okra Bunch 300g,Vegetables,LocalFarm,2050,1400,No,Yes,0.803,32.04,Active
+PRD01412,Mbegani Carrot Bunch 500g,Vegetables,Mbegani,3200,2450,No,Yes,1.18,22.96,Active
+PRD01413,ShambaFresh Okra Bunch 2000g,Vegetables,ShambaFresh,3700,2850,No,No,0.989,22.71,Active
+PRD01414,ShambaFresh Cabbage Bunch 300g,Vegetables,ShambaFresh,4100,3000,No,Yes,1.351,27.1,Active
+PRD01415,Mbegani Onion 2000g,Vegetables,Mbegani,6150,4150,No,No,1.064,32.87,Active
+PRD01416,ShambaFresh Okra 500g,Vegetables,ShambaFresh,7800,5750,Yes,Yes,0.247,26.17,Active
+PRD01417,GreenField Tomato 330g,Vegetables,GreenField,4250,2850,No,Yes,0.978,33.35,Active
+PRD01418,ShambaFresh Cabbage 200g,Vegetables,ShambaFresh,3500,2550,No,Yes,1.204,26.64,Active
+PRD01419,Mbegani Okra 250g,Vegetables,Mbegani,1650,1100,No,No,1.341,32.22,Active
+PRD01420,ShambaFresh Potato Bunch 330g,Vegetables,ShambaFresh,3050,2050,No,No,1.181,33.06,Active
+PRD01421,ShambaFresh Capsicum Bunch 400g,Vegetables,ShambaFresh,4350,3250,No,No,1.311,25.22,Active
+PRD01422,GreenField Spinach 1500g,Vegetables,GreenField,5300,3750,No,Yes,1.112,29.39,Active
+PRD01423,Mbegani Potato 400g,Vegetables,Mbegani,5450,3600,No,No,0.971,34.27,Active
+PRD01424,LocalFarm Tomato Bunch 330g,Vegetables,LocalFarm,6100,4750,Yes,Yes,0.255,22.0,Active
+PRD01425,LocalFarm Spinach 500g,Vegetables,LocalFarm,4650,3050,No,Yes,1.401,34.35,Active
+PRD01426,Mbegani Spinach Bunch 500g,Vegetables,Mbegani,4950,3850,No,Yes,1.402,21.92,Active
+PRD01427,LocalFarm Carrot Bunch 1000g,Vegetables,LocalFarm,3550,2650,No,Yes,1.265,25.33,Active
+PRD01428,FreshMart Spinach Bunch 100g,Vegetables,FreshMart,8150,5450,Yes,No,0.259,33.19,Active
+PRD01429,ShambaFresh Potato Bunch 300g,Vegetables,ShambaFresh,1600,1200,No,Yes,1.2,24.34,Active
+PRD01430,ShambaFresh Capsicum Bunch 100g,Vegetables,ShambaFresh,1950,1500,No,Yes,1.235,22.43,Active
+PRD01431,Mbegani Okra Bunch 400g,Vegetables,Mbegani,4450,3450,No,Yes,0.803,22.83,Active
+PRD01432,Mbegani Okra 350g (Max),Vegetables,Mbegani,1400,950,No,No,0.879,30.8,Active
+PRD01433,FreshMart Carrot 400g,Vegetables,FreshMart,3100,2150,No,Yes,1.091,30.65,Active
+PRD01434,FreshMart Tomato Bunch 330g (New),Vegetables,FreshMart,4300,2900,No,No,1.021,32.61,Active
+PRD01435,GreenField Capsicum Bunch 330g,Vegetables,GreenField,3600,2750,No,No,1.033,23.58,Active
+PRD01436,FreshMart Tomato 750g,Vegetables,FreshMart,9200,7050,Yes,Yes,0.295,23.22,Active
+PRD01437,FreshMart Cabbage Bunch 300g,Vegetables,FreshMart,3050,2400,No,No,0.878,22.11,Active
+PRD01438,GreenField Carrot Bunch 100g,Vegetables,GreenField,5350,4050,No,No,0.974,23.87,Active
+PRD01439,ShambaFresh Tomato 1500g,Vegetables,ShambaFresh,1500,1100,No,Yes,0.892,27.34,Active
+PRD01440,GreenField Onion 250g,Vegetables,GreenField,6200,4350,Yes,Yes,0.376,29.89,Active
+PRD01441,ShambaFresh Onion Bunch 100g,Vegetables,ShambaFresh,2750,1950,No,Yes,1.371,29.17,Active
+PRD01442,ShambaFresh Onion Bunch 500g,Vegetables,ShambaFresh,2500,1750,No,Yes,1.025,29.47,Active
+PRD01443,Mbegani Potato 100g,Vegetables,Mbegani,8500,6550,Yes,No,0.302,23.12,Active
+PRD01444,GreenField Carrot Bunch 350g,Vegetables,GreenField,4500,3200,No,Yes,0.991,29.07,Active
+PRD01445,Mbegani Carrot 500g,Vegetables,Mbegani,1900,1250,No,Yes,0.955,33.59,Active
+PRD01446,LocalFarm Carrot 750g,Vegetables,LocalFarm,4100,3150,No,No,0.979,22.73,Active
+PRD01447,GreenField Cabbage Bunch 330g,Vegetables,GreenField,4100,2900,No,No,1.32,29.46,Active
+PRD01448,LocalFarm Carrot 330g,Vegetables,LocalFarm,3150,2450,No,Yes,0.859,21.69,Active
+PRD01449,GreenField Cabbage Bunch 200g,Vegetables,GreenField,2100,1500,No,Yes,0.792,27.92,Active
+PRD01450,FreshMart Tomato Bunch 200g,Vegetables,FreshMart,3250,2350,No,Yes,0.81,28.02,Active
+PRD01451,Mbegani Carrot Bunch 100g,Vegetables,Mbegani,3100,2050,No,Yes,0.999,33.88,Active
+PRD01452,ShambaFresh Onion 2000g,Vegetables,ShambaFresh,1750,1250,No,No,0.811,27.9,Active
+PRD01453,ShambaFresh Carrot 400g,Vegetables,ShambaFresh,10350,7950,Yes,Yes,0.287,23.01,Active
+PRD01454,LocalFarm Potato Bunch 250g,Vegetables,LocalFarm,2850,1900,No,No,1.038,33.94,Active
+PRD01455,Mbegani Capsicum Bunch 500g,Vegetables,Mbegani,1750,1200,No,Yes,1.057,31.4,Active
+PRD01456,Mbegani Potato Bunch 300g,Vegetables,Mbegani,3200,2350,No,No,0.905,27.11,Active
+PRD01457,FreshMart Onion 250g,Vegetables,FreshMart,3850,2950,No,No,1.276,23.17,Active
+PRD01458,Mbegani Carrot Bunch 750g,Vegetables,Mbegani,1600,1150,No,Yes,1.406,27.27,Active
+PRD01459,Mbegani Tomato Bunch 250g,Vegetables,Mbegani,4000,2800,No,Yes,1.234,29.9,Active
+PRD01460,Mbegani Capsicum 300g,Vegetables,Mbegani,1300,950,No,Yes,1.022,27.84,Active
+PRD01461,LocalFarm Tomato Bunch 750g,Vegetables,LocalFarm,2950,2250,No,No,0.825,24.23,Active
+PRD01462,GreenField Cabbage Bunch 250g,Vegetables,GreenField,3050,2200,No,Yes,0.992,27.76,Active
+PRD01463,LocalFarm Onion 350g,Vegetables,LocalFarm,9850,6550,Yes,Yes,0.248,33.66,Active
+PRD01464,FreshMart Potato 1000g,Vegetables,FreshMart,3550,2650,No,No,1.14,25.49,Active
+PRD01465,ShambaFresh Spinach Bunch 400g,Vegetables,ShambaFresh,2350,1600,No,Yes,0.778,31.6,Active
+PRD01466,GreenField Cabbage 200g,Vegetables,GreenField,5200,3500,No,Yes,1.03,32.35,Active
+PRD01467,FreshMart Carrot 300g,Vegetables,FreshMart,4550,3150,No,Yes,0.977,31.13,Active
+PRD01468,GreenField Tomato Bunch 400g,Vegetables,GreenField,2600,1800,No,Yes,1.262,31.61,Active
+PRD01469,Mbegani Okra Bunch 400g (Premium),Vegetables,Mbegani,1700,1150,No,Yes,1.165,32.52,Active
+PRD01470,ShambaFresh Cabbage 200g (Original),Vegetables,ShambaFresh,1700,1200,No,Yes,1.418,29.33,Active
+PRD01471,FreshMart Potato Bunch 500g,Vegetables,FreshMart,2850,2000,No,Yes,0.813,30.13,Active
+PRD01472,ShambaFresh Tomato Bunch 100g,Vegetables,ShambaFresh,3600,2400,No,Yes,1.249,33.47,Active
+PRD01473,GreenField Cabbage Bunch 300g,Vegetables,GreenField,4800,3600,No,Yes,0.875,24.59,Active
+PRD01474,Mbegani Onion 330g,Vegetables,Mbegani,3650,2650,No,No,1.182,27.96,Active
+PRD01475,GreenField Onion Bunch 350g,Vegetables,GreenField,4700,3150,No,Yes,1.21,32.47,Active
+PRD01476,ShambaFresh Cabbage 500g,Vegetables,ShambaFresh,3550,2600,No,No,1.341,26.35,Active
+PRD01477,ShambaFresh Okra 1000g,Vegetables,ShambaFresh,2250,1700,No,No,1.154,23.51,Active
+PRD01478,FreshMart Onion Bunch 2000g,Vegetables,FreshMart,3150,2400,No,Yes,0.788,23.63,Active
+PRD01479,FreshMart Capsicum 250g,Vegetables,FreshMart,2500,1800,No,Yes,0.876,27.29,Active
+PRD01480,LocalFarm Cabbage Bunch 500g,Vegetables,LocalFarm,3650,2500,No,No,0.945,31.91,Active
+PRD01481,GreenField Tomato 100g,Vegetables,GreenField,2750,2050,No,Yes,0.876,25.09,Active
+PRD01482,ShambaFresh Onion Bunch 500g (Mini),Vegetables,ShambaFresh,4900,3250,No,Yes,1.198,33.83,Active
+PRD01483,FreshMart Onion 400g,Vegetables,FreshMart,2650,1800,No,Yes,1.264,32.73,Active
+PRD01484,LocalFarm Capsicum Bunch 500g,Vegetables,LocalFarm,1700,1300,No,Yes,1.102,23.07,Active
+PRD01485,GreenField Potato 1000g,Vegetables,GreenField,3750,2600,No,Yes,1.311,30.02,Active
+PRD01486,GreenField Spinach Bunch 350g,Vegetables,GreenField,4150,3250,No,No,1.234,22.04,Active
+PRD01487,FreshMart Cabbage Bunch 2000g,Vegetables,FreshMart,3050,2100,No,No,1.17,31.36,Active
+PRD01488,FreshMart Spinach 330g,Vegetables,FreshMart,3450,2400,No,Yes,1.087,30.97,Active
+PRD01489,LocalFarm Onion 1000g,Vegetables,LocalFarm,4400,3400,No,No,0.993,22.5,Active
+PRD01490,LocalFarm Cabbage Bunch 250g,Vegetables,LocalFarm,3950,2600,No,Yes,1.082,34.22,Active
+PRD01491,LocalFarm Capsicum Bunch 2000g,Vegetables,LocalFarm,2000,1400,No,Yes,0.851,29.82,Active
+PRD01492,FreshMart Onion Bunch 1000g,Vegetables,FreshMart,2650,2050,No,Yes,0.88,23.39,Active
+PRD01493,LocalFarm Onion 350g (Original),Vegetables,LocalFarm,3700,2450,No,No,0.796,33.12,Active
+PRD01494,GreenField Cabbage Bunch 330g (Plus),Vegetables,GreenField,2350,1800,No,Yes,1.174,23.56,Active
+PRD01495,GreenField Tomato 350g,Vegetables,GreenField,2150,1500,No,Yes,1.322,29.18,Discontinued
+PRD01496,GreenField Capsicum 500g,Vegetables,GreenField,4900,3450,No,No,1.196,29.83,Active
+PRD01497,GreenField Cabbage Bunch 2000g,Vegetables,GreenField,4500,3500,No,Yes,1.004,21.81,Discontinued
+PRD01498,GreenField Tomato Bunch 400g (New),Vegetables,GreenField,4000,2950,No,No,0.851,26.25,Active
+PRD01499,Mbegani Capsicum Bunch 500g (Premium),Vegetables,Mbegani,4550,3350,No,No,0.92,25.98,Active
+PRD01500,ShambaFresh Tomato Bunch 400g,Vegetables,ShambaFresh,2300,1750,No,Yes,1.076,24.92,Active

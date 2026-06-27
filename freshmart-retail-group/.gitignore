@@ -1,0 +1,64 @@
+# FreshMart Retail Group — .gitignore
+# =============================================================================
+# Standard Python ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# =============================================================================
+# Project-specific notes
+# =============================================================================
+# The CSV files in data/ are the DELIVERABLE — they should be committed
+# to the repo so reviewers can use them without re-running the generator.
+# Total dataset size is ~67 MB; the largest file (fact_sales.csv) is
+# ~63 MB, which is under GitHub's 100 MB per-file limit but pushing the
+# recommended limit. If you prefer to keep CSVs out of Git, uncomment
+# the lines below and instead provide a download link in the README.
+#
+# data/*.csv
+# !data/README.md
+#
+# The generation script and validator ARE committed (in scripts/), so the
+# dataset is fully reproducible even if the CSVs are excluded.

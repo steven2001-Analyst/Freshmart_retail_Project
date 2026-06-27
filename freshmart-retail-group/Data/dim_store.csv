@@ -1,0 +1,46 @@
+store_id,store_name,city,region,store_segment,opening_date,square_feet,status
+STR001,FreshMart Dodoma 001,Dodoma,Dodoma,Supermarket,2021-05-18,2424,Active
+STR002,FreshMart Mwanza 002,Mwanza,Mwanza,Hypermarket,2019-05-01,4254,Active
+STR003,FreshMart Dar es Salaam 003,Dar es Salaam,Dar es Salaam,Mini-Mart,2021-04-28,371,Active
+STR004,FreshMart Dodoma 004,Dodoma,Dodoma,Express,2015-02-27,702,Active
+STR005,FreshMart Mtwara 005,Mtwara,Mtwara,Express,2015-07-14,983,Active
+STR006,FreshMart Tanga 006,Tanga,Tanga,Express,2018-12-10,823,Active
+STR007,FreshMart Dar es Salaam 007,Dar es Salaam,Dar es Salaam,Express,2015-10-23,404,Active
+STR008,FreshMart Dodoma 008,Dodoma,Dodoma,Supermarket,2017-04-17,1638,Active
+STR009,FreshMart Iringa 009,Iringa,Iringa,Supermarket,2018-08-09,2189,Active
+STR010,FreshMart Mbeya 010,Mbeya,Mbeya,Supermarket,2016-08-02,2388,Active
+STR011,FreshMart Dar es Salaam 011,Dar es Salaam,Dar es Salaam,Supermarket,2015-10-14,1293,Active
+STR012,FreshMart Dar es Salaam 012,Dar es Salaam,Dar es Salaam,Supermarket,2020-06-01,1209,Active
+STR013,FreshMart Tabora 013,Tabora,Tabora,Supermarket,2020-12-03,1485,Active
+STR014,FreshMart Mwanza 014,Mwanza,Mwanza,Mini-Mart,2017-02-01,287,Active
+STR015,FreshMart Mbeya 015,Mbeya,Mbeya,Express,2020-06-19,903,Active
+STR016,FreshMart Mbeya 016,Mbeya,Mbeya,Supermarket,2018-01-06,2371,Active
+STR017,FreshMart Mwanza 017,Mwanza,Mwanza,Mini-Mart,2019-08-28,288,Active
+STR018,FreshMart Singida 018,Singida,Singida,Supermarket,2018-04-24,1645,Active
+STR019,FreshMart Arusha 019,Arusha,Arusha,Supermarket,2018-04-22,2316,Active
+STR020,FreshMart Mbeya 020,Mbeya,Mbeya,Mini-Mart,2016-08-27,211,Active
+STR021,FreshMart Kigoma 021,Kigoma,Kigoma,Supermarket,2015-06-24,2474,Active
+STR022,FreshMart Mwanza 022,Mwanza,Mwanza,Mini-Mart,2020-08-07,351,Active
+STR023,FreshMart Dar es Salaam 023,Dar es Salaam,Dar es Salaam,Supermarket,2019-03-22,2007,Active
+STR024,FreshMart Morogoro 024,Morogoro,Morogoro,Mini-Mart,2017-09-18,197,Active
+STR025,FreshMart Moshi 025,Moshi,Kilimanjaro,Mini-Mart,2016-02-14,362,Active
+STR026,FreshMart Dar es Salaam 026,Dar es Salaam,Dar es Salaam,Supermarket,2015-06-30,2013,Active
+STR027,FreshMart Dar es Salaam 027,Dar es Salaam,Dar es Salaam,Hypermarket,2020-09-30,2902,Active
+STR028,FreshMart Dar es Salaam 028,Dar es Salaam,Dar es Salaam,Supermarket,2017-01-06,1212,Active
+STR029,FreshMart Dar es Salaam 029,Dar es Salaam,Dar es Salaam,Supermarket,2015-09-15,1791,Active
+STR030,FreshMart Tanga 030,Tanga,Tanga,Express,2016-08-05,620,Active
+STR031,FreshMart Mtwara 031,Mtwara,Mtwara,Hypermarket,2015-05-13,4428,Active
+STR032,FreshMart Arusha 032,Arusha,Arusha,Supermarket,2019-07-04,2361,Active
+STR033,FreshMart Mwanza 033,Mwanza,Mwanza,Supermarket,2018-05-04,2143,Active
+STR034,FreshMart Arusha 034,Arusha,Arusha,Express,2018-09-09,594,Active
+STR035,FreshMart Singida 035,Singida,Singida,Supermarket,2018-03-31,2183,Active
+STR036,FreshMart Morogoro 036,Morogoro,Morogoro,Express,2015-07-24,799,Active
+STR037,FreshMart Moshi 037,Moshi,Kilimanjaro,Express,2019-10-21,972,Active
+STR038,FreshMart Mbeya 038,Mbeya,Mbeya,Supermarket,2020-06-06,1286,Active
+STR039,FreshMart Dodoma 039,Dodoma,Dodoma,Supermarket,2018-07-29,2157,Active
+STR040,FreshMart Dar es Salaam 040,Dar es Salaam,Dar es Salaam,Supermarket,2015-05-08,2221,Closed
+STR041,FreshMart Morogoro 041,Morogoro,Morogoro,Supermarket,2016-08-24,1928,Active
+STR042,FreshMart Dar es Salaam 042,Dar es Salaam,Dar es Salaam,Mini-Mart,2018-02-09,227,Active
+STR043,FreshMart Morogoro 043,Morogoro,Morogoro,Supermarket,2016-11-22,1403,Active
+STR044,FreshMart Mwanza 044,Mwanza,Mwanza,Mini-Mart,2021-04-08,232,Active
+STR045,FreshMart Tabora 045,Tabora,Tabora,Supermarket,2015-05-08,1570,Active
